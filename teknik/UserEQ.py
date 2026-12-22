@@ -153,7 +153,7 @@ def compensation(value):
         frequencies = [50.0 * (240.0 ** (i / 200.0)) for i in range(201)]
         mean_db = sum(20 * math.log10(abs(response(f, composed))) for f in frequencies) / len(frequencies)
         if mean_db > 0.0:
-            peak = math.ceil((mean_db + 1.5) * 10) / 10
+            peak = min(4.0, math.ceil((mean_db + 1.5) * 10) / 10)
     preamp = s['preamp_db'] if s['enabled'] else 0.0
     return preamp - peak
 

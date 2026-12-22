@@ -237,10 +237,10 @@ class SystemEqEngine(private val context: Context) {
             }
             dp.setPreEqAllChannelsTo(preEq)
 
-            // Loudness-matched headroom: compensate by mean band gain + 1.5 dB safety margin
-            // instead of worst-case peak, so volume stays balanced when toggling the app ON/OFF.
+            // Loudness-matched headroom capped at -4.0 dB so midrange stays full & punchy;
+            // the -0.5 dB (20:1) limiter handles transient peaks cleanly.
             val meanDb = composed.average().coerceAtLeast(0.0)
-            val autoHeadroom = if (s.autoHeadroom && meanDb > 0.0) -(meanDb + 1.5) else 0.0
+            val autoHeadroom = if (s.autoHeadroom && meanDb > 0.0) -(meanDb + 1.5).coerceAtMost(4.0) else 0.0
             val preamp = if (s.enabled) s.preampDb else 0.0
             dp.setInputGainAllChannelsTo((preamp + autoHeadroom + s.outputGainDb).toFloat())
 

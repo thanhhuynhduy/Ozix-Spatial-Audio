@@ -123,7 +123,7 @@ double auto_headroom_compensation_db(const Settings& raw, ProcessingMode mode) {
         }
         const double mean_db = sum_db / static_cast<double>(kSteps + 1);
         if (mean_db > 0.0) {
-            headroom = std::ceil((mean_db + 1.5) * 10.0) / 10.0;
+            headroom = std::min(4.0, std::ceil((mean_db + 1.5) * 10.0) / 10.0);
         }
     }
     const double preamp = s.enabled ? s.preamp_db : 0.0;
