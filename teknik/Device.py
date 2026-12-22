@@ -35,8 +35,15 @@ def headset_serial(sink):
 def incarnation(sink):
     return (sink['name'],str(sink['index']),str(sink.get('properties',{}).get('object.serial','')))
 
+def is_stereo_alsa(sink):
+    return sink.get('name','').startswith('alsa_output.') and sink.get('channel_map')==STEREO
+
 def mode(sink):
-    return 'analog' if sink.get('name')==os.environ.get('OZIX_ANALOG_SINK') and sink.get('properties',{}).get('device.bus')=='pci' else PRODUCTS[usb_product(sink)]
+    if sink.get('name')==os.environ.get('OZIX_ANALOG_SINK') and sink.get('properties',{}).get('device.bus')=='pci':
+        return 'analog'
+    pid=usb_product(sink)
+    if pid:return PRODUCTS[pid]
+    return 'usb' if sink.get('properties',{}).get('device.bus')=='usb' else 'analog'
 
 def physical(data=None,current=None):
     if data is None:
@@ -50,17 +57,27 @@ def physical(data=None,current=None):
     candidates=[s for s in data['sinks'] if usb_product(s) and s.get('channel_map')==STEREO]
     if current is not None:
         serial=headset_serial(current)
-        candidates=[s for s in candidates if (headset_serial(s)==serial if serial else s['name']==current['name'])]
+        if serial:
+            candidates=[s for s in candidates if headset_serial(s)==serial]
+        else:
+            candidates=[s for s in data['sinks'] if is_stereo_alsa(s) and s['name']==current['name']]
     elif len({headset_serial(s) or s['name'] for s in candidates})>1:
         selected=[s for s in candidates if s['name']==data.get('default_sink')]
         if len(selected)==1:
             serial=headset_serial(selected[0])
             candidates=[s for s in candidates if (headset_serial(s)==serial if serial else s['name']==selected[0]['name'])]
         else:raise SelectionError('ambiguous','Multiple BlackShark headsets found. Select the intended headset in sound settings.')
-    if not candidates:raise SelectionError('missing','No supported stereo Razer output found (USB 1532:057d / 057c / 058c).')
+    if not candidates and current is None:
+        stereo=[s for s in data['sinks'] if is_stereo_alsa(s)]
+        default_match=[s for s in stereo if s['name']==data.get('default_sink')]
+        usb_stereo=[s for s in stereo if s.get('properties',{}).get('device.bus')=='usb']
+        if default_match:candidates=default_match
+        elif len(usb_stereo)==1:candidates=usb_stereo
+        elif stereo:candidates=[stereo[0]]
+    if not candidates:raise SelectionError('missing','No supported stereo audio output found.')
     wired=[s for s in candidates if usb_product(s)=='057c']
     candidates=wired or candidates
-    if len(candidates)!=1:raise SelectionError('ambiguous','Multiple BlackShark outputs found. Check the stereo profile in sound settings.')
+    if len(candidates)!=1:raise SelectionError('ambiguous','Multiple stereo outputs found. Check the stereo profile in sound settings.')
     return candidates[0]
 
 def monitor(sink):

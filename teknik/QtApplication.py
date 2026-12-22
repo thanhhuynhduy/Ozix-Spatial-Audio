@@ -718,6 +718,7 @@ class Window(QWidget, Controller):
         top.addSpacing(14)
         top.addWidget(QLabel('Preset'))
         self.preset_combo = QComboBox()
+        self.preset_combo.setPlaceholderText('Custom')
         self.preset_combo.currentIndexChanged.connect(self._on_preset_selected)
         _style_combo_popup(self.preset_combo)
         top.addWidget(self.preset_combo, 1)
@@ -987,19 +988,21 @@ class Window(QWidget, Controller):
         for _, label, _ in entries:
             self.preset_combo.addItem(label)
         cur_gains = self.value()['gains_db']
+        def quantize(gains):
+            return [round(v * sl.step_scale) / sl.step_scale for v, sl in zip(gains, self.eq_sliders)]
+        cur_q = quantize(cur_gains)
         selected = -1
         for i, (kind, _, data) in enumerate(entries):
-            if kind == 'flat' and cur_gains == [0.0] * 10:
+            if kind == 'flat' and cur_q == [0.0] * 10:
                 selected = i
                 break
-            if kind == 'builtin' and cur_gains == list(data):
+            if kind == 'builtin' and cur_q == quantize(data):
                 selected = i
                 break
-            if kind == 'user' and data['gains_db'] == cur_gains:
+            if kind == 'user' and cur_q == quantize(data['gains_db']):
                 selected = i
                 break
-        if selected >= 0:
-            self.preset_combo.setCurrentIndex(selected)
+        self.preset_combo.setCurrentIndex(selected)
         del blocker
         self.del_preset_btn.setEnabled(selected >= 0 and entries[selected][0] == 'user')
 

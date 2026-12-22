@@ -193,6 +193,8 @@ def build_rpm(stage):
     with tarfile.open(tarball, 'w:gz') as tf:
         tf.add(prefix, arcname=f'{PKG_NAME}-{VERSION}')
     spec = f"""%global debug_package %{{nil}}
+%global _enable_debug_packages 0
+%global __os_install_post %{{nil}}
 Name:           {PKG_NAME}
 Version:        {VERSION}
 Release:        {RELEASE}%{{?dist}}
