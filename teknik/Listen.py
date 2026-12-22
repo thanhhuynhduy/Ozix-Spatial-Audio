@@ -238,18 +238,20 @@ def main(argv=None):
         if isinstance(error,RouteError):
             print('Check: '+error.details['code']+'; expected='+str(error.details['expected'])+'; observed='+str(error.details['observed']),file=sys.stderr,flush=True)
     finally:
+        # Restore the original system default sink BEFORE stopping the virtual filter
+        # so PipeWire does not switch to an arbitrary fallback output on teardown.
+        if sys.platform=='linux' and previous_default_sink:
+            try:
+                cur_sinks={s['name'] for s in Device.listing('sinks')}
+                if previous_default_sink in cur_sinks and previous_default_sink!=SINK:
+                    Device.run(['pactl','set-default-sink',previous_default_sink])
+            except Exception:
+                pass
         for process in reversed(children):stop(process)
         for handle in handles:
             if not handle.closed:handle.close()
         silent=folder/'startup-silence.f32le'
         if silent.exists():silent.unlink()
-        if sys.platform=='linux' and previous_default_sink:
-            try:
-                cur_sinks={s['name'] for s in Device.listing('sinks')}
-                if previous_default_sink in cur_sinks and Device.run(['pactl','get-default-sink']).strip()==SINK:
-                    Device.run(['pactl','set-default-sink',previous_default_sink])
-            except Exception:
-                pass
         if sys.platform=='linux':
             try:report['after_cleanup']=Device.snapshot()
             except Exception as error:report['cleanup_read_error']=str(error)

@@ -111,22 +111,23 @@ double auto_headroom_compensation_db(const Settings& raw, ProcessingMode mode) {
     if (!any_active) return 0.0;
     const auto composed = effective_gains_db(s);
     const bool any_positive = std::any_of(composed.begin(), composed.end(), [](double v) { return v > 0.0; });
-    double peak = 0.0;
+    double headroom = 0.0;
     if (s.auto_headroom && any_positive) {
-        auto update_peak = [&](double f) {
-            peak = std::max(peak, composite_response_db(f, composed, mode));
-        };
-        update_peak(0.0);
-        update_peak(24000.0);
-        for (double f : kClassicFrequencies) update_peak(f);
-        for (int i = 0; i <= 2048; ++i) {
-            const double f = 5.0 * std::pow(4800.0, static_cast<double>(i) / 2048.0);
-            update_peak(f);
+        // Loudness-matched headroom: mean EQ response across 50 Hz - 12 kHz + 1.5 dB margin.
+        // Matches teknik/UserEQ.py; linked stereo limiter handles transient peaks smoothly.
+        double sum_db = 0.0;
+        constexpr int kSteps = 200;
+        for (int i = 0; i <= kSteps; ++i) {
+            const double f = 50.0 * std::pow(240.0, static_cast<double>(i) / static_cast<double>(kSteps));
+            sum_db += composite_response_db(f, composed, mode);
         }
-        peak = std::ceil((peak + 0.05) * 10.0) / 10.0;
+        const double mean_db = sum_db / static_cast<double>(kSteps + 1);
+        if (mean_db > 0.0) {
+            headroom = std::ceil((mean_db + 1.5) * 10.0) / 10.0;
+        }
     }
     const double preamp = s.enabled ? s.preamp_db : 0.0;
-    return preamp - peak;
+    return preamp - headroom;
 }
 
 std::array<double, kNumInputChannels> channel_linear_gains(const Settings& raw) {

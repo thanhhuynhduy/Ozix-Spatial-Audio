@@ -147,9 +147,13 @@ def compensation(value):
         return 0.0
     peak = 0.0
     if s['auto_headroom'] and any(v > 0 for v in composed):
-        frequencies = [0.0, 24000.0] + FREQUENCIES + [5 * (4800 ** (i / 2048)) for i in range(2049)]
-        peak = max(0.0, max(20 * math.log10(abs(response(f, composed))) for f in frequencies))
-        peak = math.ceil((peak + 0.05) * 10) / 10
+        # Loudness-matched headroom: compensate by mean boost across 50 Hz - 12 kHz
+        # plus a 1.5 dB safety margin, letting the linked stereo limiter handle transients.
+        # Avoids severe volume drop (e.g. -23.5 dB) and sudden loudness spikes on bypass/exit.
+        frequencies = [50.0 * (240.0 ** (i / 200.0)) for i in range(201)]
+        mean_db = sum(20 * math.log10(abs(response(f, composed))) for f in frequencies) / len(frequencies)
+        if mean_db > 0.0:
+            peak = math.ceil((mean_db + 1.5) * 10) / 10
     preamp = s['preamp_db'] if s['enabled'] else 0.0
     return preamp - peak
 

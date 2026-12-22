@@ -14,14 +14,14 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 - **8-channel FIR spatial renderer** at 48 kHz using sixteen 16,384-tap paths from the measured **THX Hammerhead V3 8ch** loopback model (`teknik/model/ir_thx_hammerhead/`).
 - **Live Spatial ON/OFF bypass** switching cleanly between 7.1 virtual surround and dry stereo `FL/FR`.
 - **Measured THX 2.0.1.21 enhancement curves**: Bass Boost, Sound Normalization, and Vocal Clarity (linearly scaled by `level / 55.0`).
-- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and Auto EQ Headroom.
+- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and **Loudness-Matched Auto EQ Headroom** (`-(mean 50 Hz–12 kHz) - 1.5 dB` so volume stays balanced when toggling/exiting).
 - **7.1 per-channel calibration** (`FL`, `FR`, `FC`, `LFE`, `RL`, `RR`, `SL`, `SR`), **Center Reference Boost (+4 dB)**, and **Distance** surround trim (`0..100`).
 - **Two processing modes**:
   - **Classic (7.1 FIR)** — `Q=1.4`, linked stereo look-ahead limiter (~1.65 ms delay, `0.95` ceiling).
   - **Music Mode** — two-octave EQ (`37/64 Hz` low bands), streaming peak guard (222-frame delay, `±0.92` clamp).
 
 ### Linux (PipeWire + Qt)
-- Virtual 7.1 sink (`blackshark.spatial.app`) routing **all default desktop audio** through Ozix.
+- Virtual 7.1 sink (`blackshark.spatial.app`) routing **all default desktop audio** through Ozix — automatically starts & sets as default output when opening the GUI (when background service is disabled), and restores the original default sink **before** tearing down the filter on exit.
 - **Dynamic stereo device detection** in `teknik/Device.py` (prioritizes Razer USB `1532:057d / 057c / 058c`, automatically falls back to default/USB/PCI stereo ALSA outputs).
 - Systemd user service (`ozix-spatial-audio.service`) with clean timeout handling and `.deb` / `.rpm` packaging (`packaging/build_packages.py`).
 - Fixed RPM packaging to preserve `1777` on `/opt/ozix-spatial-audio/teknik/sessions` and preserve SHA-256 binary integrity against `MANIFEST.json`.

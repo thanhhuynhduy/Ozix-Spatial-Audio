@@ -43,7 +43,7 @@ void test_config_math() {
 
     double comp_classic = auto_headroom_compensation_db(s, ProcessingMode::Classic);
     double comp_music = auto_headroom_compensation_db(s, ProcessingMode::Music);
-    assert(comp_classic < -15.0);
+    assert(comp_classic < -10.0 && comp_classic > -16.0);
     assert(approx(comp_music, 0.0, 1e-6));
 
     auto ch = channel_linear_gains(s);

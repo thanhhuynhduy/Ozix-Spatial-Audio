@@ -237,13 +237,15 @@ class SystemEqEngine(private val context: Context) {
             }
             dp.setPreEqAllChannelsTo(preEq)
 
-            val maxPositive = composed.maxOrNull()?.coerceAtLeast(0.0) ?: 0.0
-            val autoHeadroom = if (s.autoHeadroom && maxPositive > 0.0) -(maxPositive + 0.5) else 0.0
+            // Loudness-matched headroom: compensate by mean band gain + 1.5 dB safety margin
+            // instead of worst-case peak, so volume stays balanced when toggling the app ON/OFF.
+            val meanDb = composed.average().coerceAtLeast(0.0)
+            val autoHeadroom = if (s.autoHeadroom && meanDb > 0.0) -(meanDb + 1.5) else 0.0
             val preamp = if (s.enabled) s.preampDb else 0.0
             dp.setInputGainAllChannelsTo((preamp + autoHeadroom + s.outputGainDb).toFloat())
 
             val limiter = DynamicsProcessing.Limiter(
-                true, true, 0, 2.0f, 80.0f, 20.0f, -0.5f, 0.0f
+                true, true, 0, 1.5f, 80.0f, 20.0f, -0.5f, 0.0f
             )
             dp.setLimiterAllChannelsTo(limiter)
         }.onFailure { err ->

@@ -358,6 +358,8 @@ class Window(QWidget, Controller):
 
         if not self.preview:
             self.attach_tray()
+            if not getattr(self, '_service_active', False) and not self.child:
+                self.start()
             self.root.after(300, self.poll)
 
     def _apply_style(self):

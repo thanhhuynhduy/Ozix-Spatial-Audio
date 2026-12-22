@@ -12,6 +12,9 @@
 - **Cleanup:** Removed unused `zero_buf_` field in `OzixEngine` and updated `.gitignore` for CMake/Gradle build outputs.
 
 ### Linux (`teknik/` & `packaging/`)
+- Switched Auto Headroom across **Linux (`UserEQ.py`), C++ (`config.cpp`), and Android (`SystemEqEngine.kt`)** from worst-case sine peak (`-23.5 dB`) to loudness-matched mean EQ compensation (`-(mean 50 Hz–12 kHz) - 1.5 dB` = `-14.4 dB` on Music + Enhancements), matching bypass loudness and preventing sudden volume spikes when exiting or bypassing.
+- Auto-started the Linux audio engine when opening the Qt GUI (if the headless systemd service is inactive) and fixed `Listen.py` teardown to restore the original system default sink **before** stopping the virtual PipeWire filter.
+- Rebuilt `dist/ozix-spatial-audio_1.0.0_amd64.deb` and `dist/ozix-spatial-audio-1.0.0-1.fc44.x86_64.rpm`.
 - Fixed RPM packaging to preserve `chmod 1777` on `/opt/ozix-spatial-audio/teknik/sessions` and disabled RPM debuginfo/stripping (`__os_install_post`) so `libozix_limiter.so` and `libozix_music_limiter.so` pass `MANIFEST.json` SHA-256 integrity checks.
 - Added timeout fallback message in `Application.apply()` when the background service fails to confirm settings.
 - Fixed EQ preset dropdown matching in `QtApplication._refresh_presets()` by comparing quantized slider steps (`0.5 dB`) and displaying `Custom` placeholder instead of falling back to `Default (Flat)`.
