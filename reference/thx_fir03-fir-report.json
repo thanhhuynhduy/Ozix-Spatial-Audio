@@ -1,0 +1,82 @@
+{
+  "capture_sha256": "a4df4660ff95f8138bebe3dcc04b6e335af7a82b25a878b32a822f0edb8baabd",
+  "source_sha256": "edb8e738896b50000c7d8e5e43c462aeb670a647a65ef8c716f64e253d937f56",
+  "recorder_alignment_frames": -101,
+  "intentional_model_prefix_frames": 1024,
+  "gate_checks": [
+    {
+      "name": "pre_gate",
+      "repeat_error": 0.00022627880845626553,
+      "error_vs_pre_gate": 0.0,
+      "cross_ear_ratios": [
+        0.46920515149366454,
+        0.4731712590478363
+      ],
+      "accepted": true
+    },
+    {
+      "name": "middle_gate",
+      "repeat_error": 0.0002268278092168488,
+      "error_vs_pre_gate": 0.0001975744139235762,
+      "cross_ear_ratios": [
+        0.4692047627772897,
+        0.4731719964189449
+      ],
+      "accepted": true
+    },
+    {
+      "name": "final_gate",
+      "repeat_error": 0.0002010692165920328,
+      "error_vs_pre_gate": 0.00024290864546625698,
+      "cross_ear_ratios": [
+        0.4692059415493427,
+        0.47317095536255677
+      ],
+      "accepted": true
+    }
+  ],
+  "tap_count": 16384,
+  "sample_rate": 48000,
+  "scope": "Only this unchanged stereo session at -60 dBFS; no perceptual or universal equivalence claim.",
+  "qualified": true,
+  "frequency_boundary_policy": "DC/Nyquist unexcited; cubic smooth extrapolation from neighboring measured bins. No accuracy claim at those boundaries.",
+  "truncation": [
+    {
+      "input": 0,
+      "discarded_energy_fraction": 3.8228711108447565e-05
+    },
+    {
+      "input": 1,
+      "discarded_energy_fraction": 3.8422788503965144e-05
+    }
+  ],
+  "heldout": [
+    {
+      "name": "heldout_noise",
+      "relative_error": 0.004467948706586641,
+      "per_ear_relative_error": [
+        0.004464430731078989,
+        0.004471486270140463
+      ],
+      "maximum_absolute_error": 1.9791255056809454e-05,
+      "captured_peak": 0.00404287688434124,
+      "policy": "No validation-specific delay, gain correction, coefficient fitting or parameter selection."
+    },
+    {
+      "name": "heldout_sweep",
+      "relative_error": 0.012505406515649626,
+      "per_ear_relative_error": [
+        0.011551469013290456,
+        0.013760231672208306
+      ],
+      "maximum_absolute_error": 8.31884506178977e-05,
+      "captured_peak": 0.004570662975311279,
+      "policy": "No validation-specific delay, gain correction, coefficient fitting or parameter selection."
+    }
+  ],
+  "model": {
+    "file": "models\\thx_fir03_2x2.npz",
+    "sha256": "7f77d68184740c8ff5926a88eccb7e914de7c2460d46adc5e5ddb2bb894d0131",
+    "array_order": "tap, output ear [L,R], input [L,R]"
+  }
+}

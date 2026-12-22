@@ -1,0 +1,219 @@
+{
+  "sha256": {
+    "a": "e13f8a07a2ca91196447f7458cdc8d85d09322d0d333604e408851647b7771bb",
+    "b": "d67370140179d3bcb597580bdb356933ca8a3e5645a2f3b1e3e22ce1a926b823"
+  },
+  "offsets": {
+    "a": 17242,
+    "b": 16282
+  },
+  "steady_periods": [
+    {
+      "delay_frames": 7.952466557825097e-06,
+      "integer_error": 0.01890448741493138,
+      "fractional_error": 0.018904485325314694,
+      "gain_vs_reference": 0.9997618661305445,
+      "fractional_gain_corrected_error": 0.018907487930260983,
+      "period": 2,
+      "per_ear": [
+        {
+          "delay_frames": 2.4423510989930016e-05,
+          "integer_error": 0.019304558619105436,
+          "fractional_error": 0.019304539212814865,
+          "gain_vs_reference": 0.9997813055855276,
+          "fractional_gain_corrected_error": 0.01930752286397334
+        },
+        {
+          "delay_frames": -8.564324531095246e-06,
+          "integer_error": 0.01849646165613352,
+          "fractional_error": 0.01849645917193395,
+          "gain_vs_reference": 0.9997424598114105,
+          "fractional_gain_corrected_error": 0.018499430468433862
+        }
+      ],
+      "residual_bands": [
+        {
+          "hz": [
+            0,
+            200
+          ],
+          "residual_energy_share": 0.005236970713122917,
+          "relative_error": 0.007350877920660121
+        },
+        {
+          "hz": [
+            200,
+            2000
+          ],
+          "residual_energy_share": 0.26769960851654956,
+          "relative_error": 0.02470974073479815
+        },
+        {
+          "hz": [
+            2000,
+            10000
+          ],
+          "residual_energy_share": 0.31651252306132555,
+          "relative_error": 0.01432267809031754
+        },
+        {
+          "hz": [
+            10000,
+            20000
+          ],
+          "residual_energy_share": 0.29681979012924425,
+          "relative_error": 0.02081315714355691
+        },
+        {
+          "hz": [
+            20000,
+            24001
+          ],
+          "residual_energy_share": 0.11373110757975768,
+          "relative_error": 0.0572218628960441
+        }
+      ]
+    },
+    {
+      "delay_frames": 7.954153565011241e-06,
+      "integer_error": 0.0189045011742801,
+      "fractional_error": 0.018904499077020836,
+      "gain_vs_reference": 0.9997618595249493,
+      "fractional_gain_corrected_error": 0.018907501728023007,
+      "period": 6,
+      "per_ear": [
+        {
+          "delay_frames": 2.446188577284728e-05,
+          "integer_error": 0.019304585745040157,
+          "fractional_error": 0.01930456629597448,
+          "gain_vs_reference": 0.9997813071330353,
+          "fractional_gain_corrected_error": 0.019307549942446572
+        },
+        {
+          "delay_frames": -8.547162806450279e-06,
+          "integer_error": 0.0184964626129142,
+          "fractional_error": 0.01849646012997605,
+          "gain_vs_reference": 0.999742445119596,
+          "fractional_gain_corrected_error": 0.01849943149403229
+        }
+      ],
+      "residual_bands": [
+        {
+          "hz": [
+            0,
+            200
+          ],
+          "residual_energy_share": 0.00523697204275833,
+          "relative_error": 0.007350877844162417
+        },
+        {
+          "hz": [
+            200,
+            2000
+          ],
+          "residual_energy_share": 0.26769960777103335,
+          "relative_error": 0.024709749587166336
+        },
+        {
+          "hz": [
+            2000,
+            10000
+          ],
+          "residual_energy_share": 0.31651252216151265,
+          "relative_error": 0.014322682230658893
+        },
+        {
+          "hz": [
+            10000,
+            20000
+          ],
+          "residual_energy_share": 0.2968197913790639,
+          "relative_error": 0.02081319362335049
+        },
+        {
+          "hz": [
+            20000,
+            24001
+          ],
+          "residual_energy_share": 0.11373110664563163,
+          "relative_error": 0.05722226507458689
+        }
+      ]
+    }
+  ],
+  "endpoint_volume_unchanged": {
+    "a": true,
+    "b": true
+  },
+  "endpoint_snapshots": {
+    "a": [
+      {
+        "name": "Headphones (Razer Hammerhead V3)",
+        "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+        "volume_scalar": 0.20068992674350739,
+        "volume_db": -23.625,
+        "mute": false,
+        "registry_endpoint_format": {
+          "rate": 48000,
+          "channels": 2,
+          "bits": 16,
+          "channel_mask": "0x3",
+          "subformat_tag": 1,
+          "note": "Registry shared format; capture client uses float32 conversion"
+        }
+      },
+      {
+        "name": "Speakers (7.1 Surround Sound)",
+        "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+        "volume_scalar": 0.20068992674350739,
+        "volume_db": -24.302555084228516,
+        "mute": false,
+        "registry_endpoint_format": {
+          "rate": 48000,
+          "channels": 8,
+          "bits": 16,
+          "channel_mask": "0x63f",
+          "subformat_tag": 1,
+          "note": "Registry shared format; capture client uses float32 conversion"
+        }
+      }
+    ],
+    "b": [
+      {
+        "name": "Headphones (Razer Hammerhead V3)",
+        "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+        "volume_scalar": 0.20068992674350739,
+        "volume_db": -23.625,
+        "mute": false,
+        "registry_endpoint_format": {
+          "rate": 48000,
+          "channels": 2,
+          "bits": 16,
+          "channel_mask": "0x3",
+          "subformat_tag": 1,
+          "note": "Registry shared format; capture client uses float32 conversion"
+        }
+      },
+      {
+        "name": "Speakers (7.1 Surround Sound)",
+        "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+        "volume_scalar": 0.20068992674350739,
+        "volume_db": -24.302555084228516,
+        "mute": false,
+        "registry_endpoint_format": {
+          "rate": 48000,
+          "channels": 8,
+          "bits": 16,
+          "channel_mask": "0x63f",
+          "subformat_tag": 1,
+          "note": "Registry shared format; capture client uses float32 conversion"
+        }
+      }
+    ]
+  },
+  "interpretation_limits": [
+    "No process restart or hardware clock measurement performed.",
+    "Stream recreation is associated with a changed response; exact internal DSP mechanism remains unknown.",
+    "Nominal 48 kHz formats and no observed drift cannot exclude every internal sample-rate converter."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "utc": "2026-12-22T09:40:42.189333+00:00",
+  "sha256": "d8a4574fe8304054160fda5feaf4fd98d7f3e1653b5b1d7eb585bfd6008ab665",
+  "source_file": "thx_fir05_source.wav",
+  "source_sha256": "2de4e2ee9344be9fafa9cf6f299a06ccaf6117e18021fc37a5b3109afb1fe453",
+  "rate": 48000,
+  "format": "float32",
+  "channel_mask": "0x3",
+  "requested_input_channels": 2,
+  "source_peak": 0.0010000000474974513,
+  "peak": 0.004565162118524313,
+  "clipping_samples": 0,
+  "flags": [],
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "endpoints_before": [
+    {
+      "name": "Speakers (THX Spatial)",
+      "id": "{0.0.0.00000000}.{0a093511-57ae-41ad-943a-0c928e2b4e9a}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.918092727661133,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.313016891479492,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "endpoints_after": [
+    {
+      "name": "Speakers (THX Spatial)",
+      "id": "{0.0.0.00000000}.{0a093511-57ae-41ad-943a-0c928e2b4e9a}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.918092727661133,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.313016891479492,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "initial_qualification": {
+    "phase": "qualification",
+    "gate": {
+      "accepted": true,
+      "repeat_errors": [
+        0.0009249651338905096,
+        0.000925325439311564
+      ],
+      "cross_ear_ratios": [
+        0.4696332812309265,
+        0.4724717438220978
+      ],
+      "offset": 923,
+      "thresholds": {
+        "minimum_cross_ear_ratio": 0.03,
+        "maximum_repeat_error": 0.005,
+        "maximum_peak": 0.05
+      }
+    },
+    "flags": []
+  },
+  "schedule_start_output_frame": 578880,
+  "segments": [
+    {
+      "name": "pre_gate",
+      "start": 2753280,
+      "frames": 432000,
+      "period": 144000
+    },
+    {
+      "name": "settle_before_train",
+      "start": 3185280,
+      "frames": 48000
+    },
+    {
+      "name": "train_0",
+      "start": 3233280,
+      "frames": 368640,
+      "period": 61440,
+      "repeats": 6,
+      "input_channel": 0
+    },
+    {
+      "name": "train_tail_0",
+      "start": 3601920,
+      "frames": 48000
+    },
+    {
+      "name": "train_1",
+      "start": 3649920,
+      "frames": 368640,
+      "period": 61440,
+      "repeats": 6,
+      "input_channel": 1
+    },
+    {
+      "name": "train_tail_1",
+      "start": 4018560,
+      "frames": 48000
+    },
+    {
+      "name": "middle_gate",
+      "start": 4066560,
+      "frames": 432000,
+      "period": 144000
+    },
+    {
+      "name": "settle_before_validation",
+      "start": 4498560,
+      "frames": 48000
+    },
+    {
+      "name": "heldout_noise",
+      "start": 4546560,
+      "frames": 240000,
+      "seed": 990182
+    },
+    {
+      "name": "heldout_sweep",
+      "start": 4786560,
+      "frames": 240000
+    },
+    {
+      "name": "final_gate",
+      "start": 5026560,
+      "frames": 432000,
+      "period": 144000
+    },
+    {
+      "name": "final_tail",
+      "start": 5458560,
+      "frames": 48000
+    }
+  ],
+  "warmup_frames": 2753280,
+  "training_seed": 73191,
+  "gate_seed": 20261222,
+  "heldout_noise_seed": 990182,
+  "policy": "No settings or stream activation changes after qualification; fit only if all recorded gate checks pass."
+}

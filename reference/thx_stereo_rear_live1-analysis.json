@@ -1,0 +1,195 @@
+{
+  "sha256": "956c0299c2e4ae4e3053458f9879f0a9e8989452809e4b433ba90d342f4953ad",
+  "events": [
+    {
+      "utc": "2026-12-22T09:13:24.266Z",
+      "action": "rear_right_gain_change",
+      "capture": "thx_stereo_rear_live1",
+      "requested": -12,
+      "observed_committed": -6,
+      "source_seconds": 21.128801
+    },
+    {
+      "utc": "2026-12-22T09:14:19.445Z",
+      "action": "rear_right_restore_zero",
+      "capture": "thx_stereo_rear_live1",
+      "source_seconds": 76.307801
+    }
+  ],
+  "periods": [
+    {
+      "period": 1,
+      "start_seconds": 0.0,
+      "error_vs_period1": 0.0,
+      "peak": 0.0014076000079512596,
+      "rms_left_input": [
+        0.0004172521491974074,
+        0.0002058042964021408
+      ],
+      "rms_right_input": [
+        0.000206639977138763,
+        0.00041810123816954695
+      ]
+    },
+    {
+      "period": 2,
+      "start_seconds": 5.0,
+      "error_vs_period1": 0.0005837057907918916,
+      "peak": 0.0014076000079512596,
+      "rms_left_input": [
+        0.0004172519806516041,
+        0.0002058036431366549
+      ],
+      "rms_right_input": [
+        0.00020663997674791513,
+        0.000418102204170131
+      ]
+    },
+    {
+      "period": 3,
+      "start_seconds": 10.0,
+      "error_vs_period1": 0.0005817818671998253,
+      "peak": 0.001407599775120616,
+      "rms_left_input": [
+        0.00041725166732919233,
+        0.00020580364298861033
+      ],
+      "rms_right_input": [
+        0.00020663997679478937,
+        0.0004181018904455784
+      ]
+    },
+    {
+      "period": 4,
+      "start_seconds": 15.0,
+      "error_vs_period1": 0.0005294877379108469,
+      "peak": 0.0014076000079512596,
+      "rms_left_input": [
+        0.0004172520398396977,
+        0.00020580364299482688
+      ],
+      "rms_right_input": [
+        0.00020663997695768258,
+        0.00041810211535802815
+      ]
+    },
+    {
+      "period": 5,
+      "start_seconds": 20.0,
+      "error_vs_period1": 0.48421156189524484,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.0005504833158436134,
+        0.0002675284275292374
+      ],
+      "rms_right_input": [
+        0.00031131397888314063,
+        0.0006429873882344018
+      ]
+    },
+    {
+      "period": 6,
+      "start_seconds": 25.0,
+      "error_vs_period1": 0.552972447246446,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.0006426096586806694,
+        0.00031075418998737213
+      ],
+      "rms_right_input": [
+        0.00031131397882084433,
+        0.0006429867983114112
+      ]
+    },
+    {
+      "period": 7,
+      "start_seconds": 30.0,
+      "error_vs_period1": 0.5529728927835688,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.000642610241971343,
+        0.00031075419046093874
+      ],
+      "rms_right_input": [
+        0.00031131397943805103,
+        0.000642986720712468
+      ]
+    },
+    {
+      "period": 8,
+      "start_seconds": 35.0,
+      "error_vs_period1": 0.5529734051026359,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.0006426105281908493,
+        0.00031075419006993565
+      ],
+      "rms_right_input": [
+        0.00031131397878568994,
+        0.0006429873226821091
+      ]
+    },
+    {
+      "period": 9,
+      "start_seconds": 40.0,
+      "error_vs_period1": 0.5529729993265993,
+      "peak": 0.0022564122918993235,
+      "rms_left_input": [
+        0.000642610263337672,
+        0.00031075419035390603
+      ],
+      "rms_right_input": [
+        0.0003113139788409905,
+        0.0006429867485814704
+      ]
+    },
+    {
+      "period": 10,
+      "start_seconds": 45.0,
+      "error_vs_period1": 0.5529732274990593,
+      "peak": 0.002256658859550953,
+      "rms_left_input": [
+        0.0006426101146818379,
+        0.0003107541909349451
+      ],
+      "rms_right_input": [
+        0.0003113139797293372,
+        0.0006429871161898863
+      ]
+    },
+    {
+      "period": 11,
+      "start_seconds": 50.0,
+      "error_vs_period1": 0.5529732942861761,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.0006426106299603659,
+        0.0003107541897545351
+      ],
+      "rms_right_input": [
+        0.0003113139787275063,
+        0.0006429873447400764
+      ]
+    },
+    {
+      "period": 12,
+      "start_seconds": 55.0,
+      "error_vs_period1": 0.552973875230184,
+      "peak": 0.002256412524729967,
+      "rms_left_input": [
+        0.0006426106573223801,
+        0.00031075419023937975
+      ],
+      "rms_right_input": [
+        0.00031131397868558295,
+        0.000642987195612676
+      ]
+    }
+  ],
+  "alignment_frames": 15802,
+  "limits": [
+    "UI events have timing uncertainty; discard periods spanning changes.",
+    "A null result is inconclusive without an effective channel-specific positive control.",
+    "Nonzero calibration sensitivity alone does not identify a unique internal upmix structure."
+  ]
+}

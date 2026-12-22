@@ -1,0 +1,13 @@
+{
+  "known_fixed_delay": 0.25,
+  "recovered_fixed_delay": 0.24999999091763253,
+  "known_drift_ppm": 2,
+  "recovered_drift_ppm": 2.0000016768640716,
+  "local_delays": [
+    0.06438307304353669,
+    0.16038316402664038,
+    0.25638325059314554,
+    0.35238331248628646
+  ],
+  "scope": "Sensitivity validation on tapered synthetic multitone; not a hardware clock calibration."
+}

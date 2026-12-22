@@ -1,0 +1,42 @@
+{
+  "capture_sha256": "4d1aec8a812d8fde7b3a9d377a0bbc4c54864b24921459e6577c0abb11a9a089",
+  "source_sha256": "549940a23a436bad142a26e4a98c6d2dd340ebaceddf17c9ede5986490da977e",
+  "recorder_alignment_frames": -101,
+  "intentional_model_prefix_frames": 1024,
+  "gate_checks": [
+    {
+      "name": "pre_gate",
+      "repeat_error": 0.0002215683511422156,
+      "error_vs_pre_gate": 0.0,
+      "cross_ear_ratios": [
+        0.46922433762611665,
+        0.4732149371806005
+      ],
+      "accepted": true
+    },
+    {
+      "name": "middle_gate",
+      "repeat_error": 0.00022627121031028888,
+      "error_vs_pre_gate": 0.007909226700717873,
+      "cross_ear_ratios": [
+        0.46930646136203497,
+        0.4732252382398472
+      ],
+      "accepted": false
+    },
+    {
+      "name": "final_gate",
+      "repeat_error": 0.00020960702125810183,
+      "error_vs_pre_gate": 0.007909164005108996,
+      "cross_ear_ratios": [
+        0.46930607847237105,
+        0.4732243498441226
+      ],
+      "accepted": false
+    }
+  ],
+  "tap_count": 16384,
+  "sample_rate": 48000,
+  "scope": "Only this unchanged stereo session at -60 dBFS; no perceptual or universal equivalence claim.",
+  "qualified": false
+}

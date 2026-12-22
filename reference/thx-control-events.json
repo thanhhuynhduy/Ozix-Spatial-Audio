@@ -1,0 +1,45 @@
+[
+  {
+    "utc": "2026-12-22T09:10:53.133Z",
+    "action": "master_off",
+    "capture": "thx_silence_toggle1"
+  },
+  {
+    "utc": "2026-12-22T09:11:13.898Z",
+    "action": "master_on_restored",
+    "capture": "thx_silence_toggle1"
+  },
+  {
+    "utc": "2026-12-22T09:11:56.397Z",
+    "action": "master_off",
+    "capture": "thx_low_toggle1"
+  },
+  {
+    "utc": "2026-12-22T09:12:02.680Z",
+    "action": "master_on_restored",
+    "capture": "thx_low_toggle1"
+  },
+  {
+    "utc": "2026-12-22T09:13:24.266Z",
+    "action": "rear_right_gain_change",
+    "capture": "thx_stereo_rear_live1",
+    "requested": -12,
+    "observed_committed": -6
+  },
+  {
+    "utc": "2026-12-22T09:14:19.445Z",
+    "action": "rear_right_restore_zero",
+    "capture": "thx_stereo_rear_live1"
+  },
+  {
+    "utc": "2026-12-22T09:14:44.943Z",
+    "action": "rear_right_gain_change",
+    "observed_committed": -6,
+    "capture": "thx_rear_positive1"
+  },
+  {
+    "utc": "2026-12-22T09:15:13.315Z",
+    "action": "rear_right_restore_zero",
+    "capture": "thx_rear_positive1"
+  }
+]

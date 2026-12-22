@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-22T08:41:12.065663+00:00",
+  "windows_build": "26200.7623",
+  "windows_release": "25H2",
+  "windows_edition": "Windows 11 Pro",
+  "architecture": "AMD64",
+  "razer_app_name": "7.1 Surround Sound",
+  "razer_app_version": "1.0.1.21 (installed product registry)",
+  "license_or_trial_state": "Surround toggle usable; license/trial expiry not verified. UI advertises upgrade to THX Spatial Audio.",
+  "headset_model": "Razer Hammerhead V3 Wired Earbuds",
+  "usb_vid_pid": "1532:058C",
+  "dac_firmware": null,
+  "usb_connection": {
+    "type": "USB-A male to USB-C female adapter",
+    "source": "user confirmed",
+    "brand_model": null,
+    "hub_chain": "not verified"
+  },
+  "render_endpoint": "Speakers (7.1 Surround Sound)",
+  "capture_endpoint": "Headphones (Razer Hammerhead V3) [WASAPI loopback]",
+  "endpoints_after_route_test": [
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -23.625,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Speakers (7.1 Surround Sound)",
+      "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -24.302555084228516,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "razer_mode": "ENABLE SURROUND SOUND on at start and restored on at end",
+  "eq": "No EQ exposed on inspected 7.1 Surround Sound main page",
+  "virtual_speakers": "No calibration controls exposed on inspected main page",
+  "mic_controls": "Not measured; no microphone stream opened",
+  "system_volume": "See endpoint snapshots; captured after initial six runs, not historical proof",
+  "app_volume": "No application volume setting changed; exact per-run session level not recorded",
+  "razer_volume": "No separate volume exposed on inspected main page",
+  "driver_and_capture_tools": {
+    "7.1 Surround Sound driver": "4.10.42.816, provider Razer",
+    "Razer device setup wizard": "2.3.0.809 (not DAC firmware)",
+    "python": "3.15.2",
+    "PyAudioWPatch": "0.2.12.9",
+    "numpy": "2.5.5",
+    "pycaw": "20260927",
+    "comtypes": "1.5.0",
+    "PortAudio": "19.7.0-devel"
+  },
+  "unverified": [
+    "THX/Synapse installation not found in inspected app/uninstall inventories; not a disk-wide absence proof",
+    "Windows enhancements, communications ducking, per-app volume and APO chain not fully inspected",
+    "Actual input channel mask at driver boundary not independently confirmed",
+    "DAC firmware and adapter brand/model unavailable"
+  ],
+  "capture_route_status": "Physical loopback responds to surround on/off/on; virtual loopback is digital zero. Static FIR fitting blocked pending repeatability investigation."
+}

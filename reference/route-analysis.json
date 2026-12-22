@@ -1,0 +1,121 @@
+{
+  "captures": {
+    "off1_physical": {
+      "sha256": "351e14711dc400af2e872740e08a64e1fe4ebb08d44eb5c516dec9a1aac657b7",
+      "frames": 277920,
+      "peak": 0.03162277117371559
+    },
+    "off1_virtual": {
+      "sha256": "997811fdb495d258d0bcb57026c6e8e8d21c303aec9ccee1984fd4907e655b7a",
+      "frames": 278880,
+      "peak": 0.0
+    },
+    "off2_physical": {
+      "sha256": "104d15242a369a01d4da2c1bc696d0809f3d0589b979b4401898db4acbc7a787",
+      "frames": 278400,
+      "peak": 0.03162277117371559
+    },
+    "off2_virtual": {
+      "sha256": "699d80db0ce513a5a50402762e835fe2b21f3ba87bfed70472cda480354f096f",
+      "frames": 279360,
+      "peak": 0.0
+    },
+    "off3_physical": {
+      "sha256": "6763505b6c8d6d9c758448c085aaf2fb86f89ae89cb8af7c98681778d0fabc6e",
+      "frames": 278400,
+      "peak": 0.03162277117371559
+    },
+    "off3_virtual": {
+      "sha256": "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+      "frames": 278400,
+      "peak": 0.0
+    },
+    "on1_physical": {
+      "sha256": "891b8db5a7d53206540e0e985940a3a4fd2cee837ac0b0006886d867a74b2f0b",
+      "frames": 277920,
+      "peak": 0.044494710862636566
+    },
+    "on1_virtual": {
+      "sha256": "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+      "frames": 278400,
+      "peak": 0.0
+    },
+    "on2_physical": {
+      "sha256": "0704c0622dd3597a97878a25969606b563bc5812d27195c214adab182f35606b",
+      "frames": 278400,
+      "peak": 0.044355928897857666
+    },
+    "on2_virtual": {
+      "sha256": "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+      "frames": 278400,
+      "peak": 0.0
+    },
+    "on3_physical": {
+      "sha256": "acf83548d785ae6c00aa138342d5e3147b5a49acd6d407029be870a1d2757e94",
+      "frames": 278880,
+      "peak": 0.044618912041187286
+    },
+    "on3_virtual": {
+      "sha256": "997811fdb495d258d0bcb57026c6e8e8d21c303aec9ccee1984fd4907e655b7a",
+      "frames": 278880,
+      "peak": 0.0
+    }
+  },
+  "comparisons": {
+    "off1_physical_vs_source": {
+      "alignment_frames": 16463,
+      "alignment_seconds": 0.34297916666666667,
+      "relative_waveform_error": 3.760096092237115e-05
+    },
+    "off2_physical_vs_source": {
+      "alignment_frames": 16943,
+      "alignment_seconds": 0.3529791666666667,
+      "relative_waveform_error": 3.7598646893363524e-05
+    },
+    "off3_physical_vs_source": {
+      "alignment_frames": 16463,
+      "alignment_seconds": 0.34297916666666667,
+      "relative_waveform_error": 3.761922594703102e-05
+    },
+    "on1_physical_vs_source": {
+      "alignment_frames": 16282,
+      "alignment_seconds": 0.33920833333333333,
+      "relative_waveform_error": 0.8528258341976607
+    },
+    "on2_physical_vs_source": {
+      "alignment_frames": 17242,
+      "alignment_seconds": 0.35920833333333335,
+      "relative_waveform_error": 0.8528346473806881
+    },
+    "on3_physical_vs_source": {
+      "alignment_frames": 17242,
+      "alignment_seconds": 0.35920833333333335,
+      "relative_waveform_error": 0.852803741963408
+    },
+    "off1_physical_vs_on1": {
+      "alignment_frames": 181,
+      "relative_waveform_difference": 1.0570344492295136
+    },
+    "off2_physical_vs_on1": {
+      "alignment_frames": 661,
+      "relative_waveform_difference": 1.0570344492301322
+    },
+    "off3_physical_vs_on1": {
+      "alignment_frames": 181,
+      "relative_waveform_difference": 1.0570344492324053
+    },
+    "on2_physical_vs_on1": {
+      "alignment_frames": 960,
+      "relative_waveform_difference": 0.02484572549553668
+    },
+    "on3_physical_vs_on1": {
+      "alignment_frames": 960,
+      "relative_waveform_difference": 0.018599008961283463
+    }
+  },
+  "limits": [
+    "Alignment includes capture start offset; it is not measured DSP latency.",
+    "Only FL/FR excitation; channel mask at application input is not independently verified.",
+    "Waveform differences do not establish acoustic calibration or perceptual equivalence."
+  ]
+}

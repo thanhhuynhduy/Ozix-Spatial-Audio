@@ -1,0 +1,206 @@
+{
+  "capture_sha256": "67f412267bd1b20c4dd5f8c4f17b681757839de7ce0eee5713c721332cf499da",
+  "source_sha256": "189b29a989c01187a46efc844fa9dcf8fd8881c57ef4e6c3fcdaa1acb8983bf1",
+  "recorder_alignment_frames": 379,
+  "intentional_model_prefix_frames": 1024,
+  "full_capture_peak": 0.549335777759552,
+  "schedule_peak": 0.0033536450937390327,
+  "gate_checks": [
+    {
+      "name": "pre_gate",
+      "repeat_error": 0.00020887633123645562,
+      "error_vs_pre_gate": 0.0,
+      "cross_ear_ratios": [
+        0.4837510776382735,
+        0.4833269464572817
+      ],
+      "lfe_to_fl_ratio": 1.264813092578707,
+      "accepted": true
+    },
+    {
+      "name": "middle_gate",
+      "repeat_error": 0.00020310844804534423,
+      "error_vs_pre_gate": 0.000197953108729768,
+      "cross_ear_ratios": [
+        0.4837514559219263,
+        0.4833274687231098
+      ],
+      "lfe_to_fl_ratio": 1.26481407158927,
+      "accepted": true
+    },
+    {
+      "name": "final_gate",
+      "repeat_error": 0.00020492091151819576,
+      "error_vs_pre_gate": 0.00019069392968411707,
+      "cross_ear_ratios": [
+        0.4837522460911501,
+        0.48332755723450455
+      ],
+      "lfe_to_fl_ratio": 1.2648161420090553,
+      "accepted": true
+    }
+  ],
+  "tap_count": 16384,
+  "sample_rate": 48000,
+  "channel_names": [
+    "FL",
+    "FR",
+    "FC",
+    "LFE",
+    "RL",
+    "RR",
+    "SL",
+    "SR"
+  ],
+  "channel_mask": "0x63f",
+  "qualified": true,
+  "truncation": [
+    {
+      "channel": 0,
+      "name": "FL",
+      "discarded_energy_fraction": 0.0003350687803793269
+    },
+    {
+      "channel": 1,
+      "name": "FR",
+      "discarded_energy_fraction": 0.0004166955980428366
+    },
+    {
+      "channel": 2,
+      "name": "FC",
+      "discarded_energy_fraction": 0.00015443187341273397
+    },
+    {
+      "channel": 3,
+      "name": "LFE",
+      "discarded_energy_fraction": 0.00013587528959700416
+    },
+    {
+      "channel": 4,
+      "name": "RL",
+      "discarded_energy_fraction": 0.0005453850593669921
+    },
+    {
+      "channel": 5,
+      "name": "RR",
+      "discarded_energy_fraction": 0.0004401650147613675
+    },
+    {
+      "channel": 6,
+      "name": "SL",
+      "discarded_energy_fraction": 0.0003812916267759546
+    },
+    {
+      "channel": 7,
+      "name": "SR",
+      "discarded_energy_fraction": 0.0003766600947222551
+    }
+  ],
+  "heldout": [
+    {
+      "name": "heldout_noise_8ch",
+      "relative_error": 0.011789267937831369,
+      "per_ear_relative_error": [
+        0.01175697889721496,
+        0.011821550356743028
+      ],
+      "maximum_absolute_error": 3.788713649203286e-05
+    },
+    {
+      "name": "heldout_sweep_8ch",
+      "relative_error": 0.04700340832319042,
+      "per_ear_relative_error": [
+        0.04943317738487107,
+        0.04491638317652928
+      ],
+      "maximum_absolute_error": 0.0001841841541840145
+    }
+  ],
+  "channel_summary": [
+    {
+      "channel": 0,
+      "name": "FL",
+      "left_peak_tap": 1023,
+      "right_peak_tap": 1036,
+      "itd_frames_R_minus_L": 13,
+      "left_rms": 0.008703982611508482,
+      "right_rms": 0.004214063208087264,
+      "ild_db_L_minus_R": 6.300339385886798
+    },
+    {
+      "channel": 1,
+      "name": "FR",
+      "left_peak_tap": 1036,
+      "right_peak_tap": 1023,
+      "itd_frames_R_minus_L": -13,
+      "left_rms": 0.004215818135440679,
+      "right_rms": 0.008705260550841289,
+      "ild_db_L_minus_R": -6.297998129107587
+    },
+    {
+      "channel": 2,
+      "name": "FC",
+      "left_peak_tap": 1029,
+      "right_peak_tap": 1029,
+      "itd_frames_R_minus_L": 0,
+      "left_rms": 0.010876823500872759,
+      "right_rms": 0.010876750127115949,
+      "ild_db_L_minus_R": 5.8594175365498695e-05
+    },
+    {
+      "channel": 3,
+      "name": "LFE",
+      "left_peak_tap": 724,
+      "right_peak_tap": 724,
+      "itd_frames_R_minus_L": 0,
+      "left_rms": 0.011036978091452532,
+      "right_rms": 0.011036988523049107,
+      "ild_db_L_minus_R": -8.209462139562933e-06
+    },
+    {
+      "channel": 4,
+      "name": "RL",
+      "left_peak_tap": 1019,
+      "right_peak_tap": 1047,
+      "itd_frames_R_minus_L": 28,
+      "left_rms": 0.00811916075571257,
+      "right_rms": 0.002208855609110627,
+      "ild_db_L_minus_R": 11.306876259247273
+    },
+    {
+      "channel": 5,
+      "name": "RR",
+      "left_peak_tap": 1047,
+      "right_peak_tap": 1019,
+      "itd_frames_R_minus_L": -28,
+      "left_rms": 0.0022123602737236835,
+      "right_rms": 0.008119651009552666,
+      "ild_db_L_minus_R": -11.293630235863983
+    },
+    {
+      "channel": 6,
+      "name": "SL",
+      "left_peak_tap": 1021,
+      "right_peak_tap": 1044,
+      "itd_frames_R_minus_L": 23,
+      "left_rms": 0.008801475634384945,
+      "right_rms": 0.0022856541041560226,
+      "ild_db_L_minus_R": 11.710899665321747
+    },
+    {
+      "channel": 7,
+      "name": "SR",
+      "left_peak_tap": 1044,
+      "right_peak_tap": 1021,
+      "itd_frames_R_minus_L": -23,
+      "left_rms": 0.002286991189674024,
+      "right_rms": 0.00880290424544177,
+      "ild_db_L_minus_R": -11.707229724942675
+    }
+  ],
+  "model": {
+    "file": "models\\thx_8ch_fir02_8x2.npz",
+    "sha256": "4dbf8061554c2e4328be3e3cb62ff67e9a0a4102ce54efcda9b9a6b22c2b6492",
+    "array_order": "tap, output ear [L,R], input [FL,FR,FC,LFE,RL,RR,SL,SR]"
+  }
+}

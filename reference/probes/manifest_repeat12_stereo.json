@@ -1,0 +1,16 @@
+{
+  "id": "route_lr_seed1532058_repeat12_stereo",
+  "seed": 1532058,
+  "repeats": 12,
+  "period_frames": 240000,
+  "sha256": "c867baaf8116c4e9fab2fba3fcea141b30852fb90662155f645c9b35a092a37d",
+  "rate": 48000,
+  "format": "float32",
+  "mask": "0x3",
+  "channel_order": [
+    "FL",
+    "FR"
+  ],
+  "purpose": "Preliminary route gate only; not the full spec corpus",
+  "peak_dbfs": -30
+}

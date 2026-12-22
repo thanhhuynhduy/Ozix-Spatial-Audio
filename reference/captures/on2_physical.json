@@ -1,0 +1,4690 @@
+{
+  "device": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "statuses": [],
+  "callbacks": [
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.2642568,
+        "current_time": 391.2542568,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.27425939999995,
+        "current_time": 391.26425939999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.28338229999997,
+        "current_time": 391.2733823,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.29359089999997,
+        "current_time": 391.2835909,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.3037791,
+        "current_time": 391.2937791,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.31344029999997,
+        "current_time": 391.3034403,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.32445559999996,
+        "current_time": 391.3144556,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.33450719999996,
+        "current_time": 391.32450719999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.34390729999996,
+        "current_time": 391.33390729999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.353663,
+        "current_time": 391.343663,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.3627684,
+        "current_time": 391.3527684,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.37438999999995,
+        "current_time": 391.36438999999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.38349189999997,
+        "current_time": 391.3734919,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.39353229999995,
+        "current_time": 391.38353229999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.40357939999996,
+        "current_time": 391.39357939999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4126247,
+        "current_time": 391.4026247,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.42267389999995,
+        "current_time": 391.41267389999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4327246,
+        "current_time": 391.4227246,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4433497,
+        "current_time": 391.4333497,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4525543,
+        "current_time": 391.4425543,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4625872,
+        "current_time": 391.4525872,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4726523,
+        "current_time": 391.4626523,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.4836964,
+        "current_time": 391.4736964,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.49276629999997,
+        "current_time": 391.4827663,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.5027406,
+        "current_time": 391.4927406,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.5134544,
+        "current_time": 391.5034544,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.52350079999997,
+        "current_time": 391.5135008,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.5336046,
+        "current_time": 391.5236046,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.54253689999996,
+        "current_time": 391.53253689999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.5526711,
+        "current_time": 391.5426711,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.56265809999996,
+        "current_time": 391.5526581,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.57487929999996,
+        "current_time": 391.5648793,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.58371569999997,
+        "current_time": 391.5737157,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.5928601,
+        "current_time": 391.5828601,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.60425569999995,
+        "current_time": 391.59425569999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.6129747,
+        "current_time": 391.6029747,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.622575,
+        "current_time": 391.612575,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.6326928,
+        "current_time": 391.6226928,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.6441981,
+        "current_time": 391.6341981,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.653714,
+        "current_time": 391.643714,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.6637849,
+        "current_time": 391.6537849,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.67397569999997,
+        "current_time": 391.6639757,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.68367329999995,
+        "current_time": 391.67367329999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.693722,
+        "current_time": 391.683722,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.7027632,
+        "current_time": 391.6927632,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.71346459999995,
+        "current_time": 391.70346459999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.7244742,
+        "current_time": 391.7144742,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.73359339999996,
+        "current_time": 391.72359339999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.74264439999996,
+        "current_time": 391.73264439999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.7537016,
+        "current_time": 391.7437016,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.76277969999995,
+        "current_time": 391.75277969999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.7738012,
+        "current_time": 391.7638012,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.78454519999997,
+        "current_time": 391.7745452,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.7942387,
+        "current_time": 391.7842387,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.8028008,
+        "current_time": 391.7928008,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.81275459999995,
+        "current_time": 391.80275459999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.8225308,
+        "current_time": 391.8125308,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.83359429999996,
+        "current_time": 391.82359429999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.84365319999995,
+        "current_time": 391.83365319999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.8527448,
+        "current_time": 391.8427448,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.8638211,
+        "current_time": 391.8538211,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.8735478,
+        "current_time": 391.8635478,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.88386999999994,
+        "current_time": 391.87386999999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.89280859999997,
+        "current_time": 391.8828086,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.90306669999995,
+        "current_time": 391.89306669999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.91285159999995,
+        "current_time": 391.90285159999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9232537,
+        "current_time": 391.9132537,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.93289639999995,
+        "current_time": 391.92289639999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.94342479999995,
+        "current_time": 391.93342479999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9544016,
+        "current_time": 391.9444016,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9645003,
+        "current_time": 391.9545003,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9725274,
+        "current_time": 391.9625274,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9837718,
+        "current_time": 391.9737718,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 391.9937922,
+        "current_time": 391.9837922,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.0028294,
+        "current_time": 391.9928294,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.01351409999995,
+        "current_time": 392.00351409999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.02250069999997,
+        "current_time": 392.0125007,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.03264459999997,
+        "current_time": 392.0226446,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.0426796,
+        "current_time": 392.0326796,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.05274529999997,
+        "current_time": 392.0427453,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.06384429999997,
+        "current_time": 392.0538443,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.0735112,
+        "current_time": 392.0635112,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.0826863,
+        "current_time": 392.0726863,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.09273779999995,
+        "current_time": 392.08273779999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.10279199999997,
+        "current_time": 392.092792,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.11386619999996,
+        "current_time": 392.10386619999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.123902,
+        "current_time": 392.113902,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.13350039999995,
+        "current_time": 392.12350039999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.14355889999996,
+        "current_time": 392.13355889999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.15260889999996,
+        "current_time": 392.14260889999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.16269639999996,
+        "current_time": 392.15269639999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.17293589999997,
+        "current_time": 392.1629359,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.1835835,
+        "current_time": 392.1735835,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.1926038,
+        "current_time": 392.1826038,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2026941,
+        "current_time": 392.1926941,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2137714,
+        "current_time": 392.2037714,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.22379229999996,
+        "current_time": 392.21379229999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2325787,
+        "current_time": 392.2225787,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.24363659999995,
+        "current_time": 392.23363659999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.25369609999996,
+        "current_time": 392.24369609999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2639152,
+        "current_time": 392.2539152,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2725073,
+        "current_time": 392.2625073,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.2835472,
+        "current_time": 392.2735472,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.29258589999995,
+        "current_time": 392.28258589999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.302648,
+        "current_time": 392.292648,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3125191,
+        "current_time": 392.3025191,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3225564,
+        "current_time": 392.3125564,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3326889,
+        "current_time": 392.3226889,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3444494,
+        "current_time": 392.3344494,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.35351269999995,
+        "current_time": 392.34351269999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3636008,
+        "current_time": 392.3536008,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.37259159999996,
+        "current_time": 392.3625916,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.38370169999996,
+        "current_time": 392.37370169999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.3938563,
+        "current_time": 392.3838563,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.40309629999996,
+        "current_time": 392.39309629999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4127201,
+        "current_time": 392.4027201,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.42383459999996,
+        "current_time": 392.4138346,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4337746,
+        "current_time": 392.4237746,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4433117,
+        "current_time": 392.4333117,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4528822,
+        "current_time": 392.4428822,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4625956,
+        "current_time": 392.4525956,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4726247,
+        "current_time": 392.4626247,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.4833678,
+        "current_time": 392.4733678,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.494424,
+        "current_time": 392.484424,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5026532,
+        "current_time": 392.4926532,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5127214,
+        "current_time": 392.5027214,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5237514,
+        "current_time": 392.5137514,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.53365549999995,
+        "current_time": 392.52365549999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.54373539999995,
+        "current_time": 392.53373539999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.55375069999997,
+        "current_time": 392.5437507,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.56373429999996,
+        "current_time": 392.5537343,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5726534,
+        "current_time": 392.5626534,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5828817,
+        "current_time": 392.5728817,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.5939224,
+        "current_time": 392.5839224,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.60341739999996,
+        "current_time": 392.59341739999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.61552389999997,
+        "current_time": 392.6055239,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.62360379999996,
+        "current_time": 392.61360379999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.63397089999995,
+        "current_time": 392.62397089999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.64408199999997,
+        "current_time": 392.634082,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.6527389,
+        "current_time": 392.6427389,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.6628136,
+        "current_time": 392.6528136,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.67384469999996,
+        "current_time": 392.66384469999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.68403689999997,
+        "current_time": 392.6740369,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.69253729999997,
+        "current_time": 392.6825373,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.7025764,
+        "current_time": 392.6925764,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.71264249999996,
+        "current_time": 392.70264249999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.7236873,
+        "current_time": 392.7136873,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.73284559999996,
+        "current_time": 392.72284559999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.7436653,
+        "current_time": 392.7336653,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.7526929,
+        "current_time": 392.7426929,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.7638308,
+        "current_time": 392.7538308,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.77382339999997,
+        "current_time": 392.7638234,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.78441469999996,
+        "current_time": 392.77441469999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.79394199999996,
+        "current_time": 392.78394199999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.8044463,
+        "current_time": 392.7944463,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.8135246,
+        "current_time": 392.8035246,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.82255829999997,
+        "current_time": 392.8125583,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.8326699,
+        "current_time": 392.8226699,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.84271279999996,
+        "current_time": 392.83271279999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.85277599999995,
+        "current_time": 392.84277599999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.86317749999995,
+        "current_time": 392.85317749999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.8726913,
+        "current_time": 392.8626913,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.88464869999996,
+        "current_time": 392.87464869999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.89271709999997,
+        "current_time": 392.8827171,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.9027721,
+        "current_time": 392.8927721,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.9139634,
+        "current_time": 392.9039634,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.92376459999997,
+        "current_time": 392.9137646,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.93349159999997,
+        "current_time": 392.9234916,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.9425328,
+        "current_time": 392.9325328,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.9526171,
+        "current_time": 392.9426171,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.96268,
+        "current_time": 392.95268,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.97276029999995,
+        "current_time": 392.96276029999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.9829498,
+        "current_time": 392.9729498,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 392.99264289999996,
+        "current_time": 392.9826429,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.00269959999997,
+        "current_time": 392.9926996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.01278529999996,
+        "current_time": 393.00278529999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.02344259999995,
+        "current_time": 393.01344259999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.03358399999996,
+        "current_time": 393.02358399999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.0442796,
+        "current_time": 393.0342796,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.0528998,
+        "current_time": 393.0428998,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.0644486,
+        "current_time": 393.0544486,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.0744628,
+        "current_time": 393.0644628,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.08411859999995,
+        "current_time": 393.07411859999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.0936959,
+        "current_time": 393.0836959,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.10373539999995,
+        "current_time": 393.09373539999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1137971,
+        "current_time": 393.1037971,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1238191,
+        "current_time": 393.1138191,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.13376309999995,
+        "current_time": 393.12376309999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1435946,
+        "current_time": 393.1335946,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.15263,
+        "current_time": 393.14263,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1626852,
+        "current_time": 393.1526852,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1737379,
+        "current_time": 393.1637379,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.18435999999997,
+        "current_time": 393.17436,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.1940186,
+        "current_time": 393.1840186,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.20383339999995,
+        "current_time": 393.19383339999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.21395559999996,
+        "current_time": 393.2039556,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.22258039999997,
+        "current_time": 393.2125804,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.2336939,
+        "current_time": 393.2236939,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.24327969999996,
+        "current_time": 393.23327969999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.2525695,
+        "current_time": 393.2425695,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.26263209999996,
+        "current_time": 393.25263209999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.27269309999997,
+        "current_time": 393.2626931,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.2843933,
+        "current_time": 393.2743933,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.2944794,
+        "current_time": 393.2844794,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.30266459999996,
+        "current_time": 393.29266459999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.3127368,
+        "current_time": 393.3027368,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.3237701,
+        "current_time": 393.3137701,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.3337168,
+        "current_time": 393.3237168,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.34480169999995,
+        "current_time": 393.33480169999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.35382159999995,
+        "current_time": 393.34382159999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.36338989999996,
+        "current_time": 393.35338989999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.37339579999997,
+        "current_time": 393.3633958,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.3829292,
+        "current_time": 393.3729292,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.39546229999996,
+        "current_time": 393.3854623,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.40252419999996,
+        "current_time": 393.39252419999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.41260559999995,
+        "current_time": 393.40260559999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.4226472,
+        "current_time": 393.4126472,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.43270889999997,
+        "current_time": 393.4227089,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.44274889999997,
+        "current_time": 393.4327489,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.45284929999997,
+        "current_time": 393.4428493,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.4643748,
+        "current_time": 393.4543748,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.4744232,
+        "current_time": 393.4644232,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.484518,
+        "current_time": 393.474518,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.4925548,
+        "current_time": 393.4825548,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.50260149999997,
+        "current_time": 393.4926015,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.51367309999995,
+        "current_time": 393.50367309999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.5227189,
+        "current_time": 393.5127189,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.5328351,
+        "current_time": 393.5228351,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.54344829999997,
+        "current_time": 393.5334483,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.55348389999995,
+        "current_time": 393.54348389999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.5636125,
+        "current_time": 393.5536125,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.5736298,
+        "current_time": 393.5636298,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.5833871,
+        "current_time": 393.5733871,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.59438939999995,
+        "current_time": 393.58438939999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.6044318,
+        "current_time": 393.5944318,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.6124946,
+        "current_time": 393.6024946,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.6235453,
+        "current_time": 393.6135453,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.63366229999997,
+        "current_time": 393.6236623,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.64276209999997,
+        "current_time": 393.6327621,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.65280099999995,
+        "current_time": 393.64280099999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.6628897,
+        "current_time": 393.6528897,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.673526,
+        "current_time": 393.663526,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.68259859999995,
+        "current_time": 393.67259859999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.6927199,
+        "current_time": 393.6827199,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.70277189999996,
+        "current_time": 393.69277189999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.7138597,
+        "current_time": 393.7038597,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.7238604,
+        "current_time": 393.7138604,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.7328983,
+        "current_time": 393.7228983,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.7444031,
+        "current_time": 393.7344031,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.75348599999995,
+        "current_time": 393.74348599999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.76359479999996,
+        "current_time": 393.7535948,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.7736127,
+        "current_time": 393.7636127,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.78462229999997,
+        "current_time": 393.7746223,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.79265569999995,
+        "current_time": 393.78265569999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.80275889999996,
+        "current_time": 393.79275889999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8128182,
+        "current_time": 393.8028182,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8232321,
+        "current_time": 393.8132321,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8329422,
+        "current_time": 393.8229422,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8437864,
+        "current_time": 393.8337864,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.85358959999996,
+        "current_time": 393.8435896,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8636878,
+        "current_time": 393.8536878,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.8736765,
+        "current_time": 393.8636765,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.88486479999995,
+        "current_time": 393.87486479999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.89394969999995,
+        "current_time": 393.88394969999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.90445839999995,
+        "current_time": 393.89445839999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.91254469999996,
+        "current_time": 393.90254469999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.92359589999995,
+        "current_time": 393.91359589999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.9337045,
+        "current_time": 393.9237045,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.94275089999996,
+        "current_time": 393.9327509,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.95280809999997,
+        "current_time": 393.9428081,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.96287129999996,
+        "current_time": 393.95287129999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.9724922,
+        "current_time": 393.9624922,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.984093,
+        "current_time": 393.974093,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 393.9940961,
+        "current_time": 393.9840961,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.0035744,
+        "current_time": 393.9935744,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.01365549999997,
+        "current_time": 394.0036555,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.023687,
+        "current_time": 394.013687,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.03282529999996,
+        "current_time": 394.02282529999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.0433902,
+        "current_time": 394.0333902,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.05263579999996,
+        "current_time": 394.04263579999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.0637058,
+        "current_time": 394.0537058,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.07274759999996,
+        "current_time": 394.06274759999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.0828774,
+        "current_time": 394.0728774,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.0954088,
+        "current_time": 394.0854088,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.105468,
+        "current_time": 394.095468,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.11556809999996,
+        "current_time": 394.10556809999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.12358479999995,
+        "current_time": 394.11358479999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.13377949999995,
+        "current_time": 394.12377949999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.14281689999996,
+        "current_time": 394.13281689999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.1528259,
+        "current_time": 394.1428259,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.16286169999995,
+        "current_time": 394.15286169999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.1727623,
+        "current_time": 394.1627623,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.1833703,
+        "current_time": 394.1733703,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.19541919999995,
+        "current_time": 394.18541919999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.20549669999997,
+        "current_time": 394.1954967,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.21355869999996,
+        "current_time": 394.2035587,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.223594,
+        "current_time": 394.213594,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.23365409999997,
+        "current_time": 394.2236541,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.24266859999994,
+        "current_time": 394.23266859999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.25372309999995,
+        "current_time": 394.24372309999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.26279209999996,
+        "current_time": 394.25279209999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.27284729999997,
+        "current_time": 394.2628473,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.2850711,
+        "current_time": 394.2750711,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.29259629999996,
+        "current_time": 394.28259629999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.302643,
+        "current_time": 394.292643,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.3127249,
+        "current_time": 394.3027249,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.3227687,
+        "current_time": 394.3127687,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.3338609,
+        "current_time": 394.3238609,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.34396999999996,
+        "current_time": 394.33396999999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.35260079999995,
+        "current_time": 394.34260079999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.36266539999997,
+        "current_time": 394.3526654,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.37269469999995,
+        "current_time": 394.36269469999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.38280089999995,
+        "current_time": 394.37280089999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.3954867,
+        "current_time": 394.3854867,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4025433,
+        "current_time": 394.3925433,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4125995,
+        "current_time": 394.4025995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.42265449999996,
+        "current_time": 394.4126545,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4327897,
+        "current_time": 394.4227897,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4438211,
+        "current_time": 394.4338211,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4529361,
+        "current_time": 394.4429361,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.46450209999995,
+        "current_time": 394.45450209999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.47252019999996,
+        "current_time": 394.4625202,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.48413159999996,
+        "current_time": 394.47413159999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.4927082,
+        "current_time": 394.4827082,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.5037357,
+        "current_time": 394.4937357,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.51384549999995,
+        "current_time": 394.50384549999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.52383269999996,
+        "current_time": 394.51383269999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.5359426,
+        "current_time": 394.5259426,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.54368009999996,
+        "current_time": 394.53368009999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.5528109,
+        "current_time": 394.5428109,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.56391149999996,
+        "current_time": 394.55391149999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.5728903,
+        "current_time": 394.5628903,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.58446469999996,
+        "current_time": 394.57446469999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.59344969999995,
+        "current_time": 394.58344969999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.60251389999996,
+        "current_time": 394.5925139,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.6125628,
+        "current_time": 394.6025628,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.62258269999995,
+        "current_time": 394.61258269999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.6326931,
+        "current_time": 394.6226931,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.64271449999995,
+        "current_time": 394.63271449999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.6537735,
+        "current_time": 394.6437735,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.66383129999997,
+        "current_time": 394.6538313,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.6729708,
+        "current_time": 394.6629708,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.68373099999997,
+        "current_time": 394.673731,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.6933324,
+        "current_time": 394.6833324,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.70258029999997,
+        "current_time": 394.6925803,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.712627,
+        "current_time": 394.702627,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.7227091,
+        "current_time": 394.7127091,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.73276269999997,
+        "current_time": 394.7227627,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.7428276,
+        "current_time": 394.7328276,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.75322079999995,
+        "current_time": 394.74322079999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.76273899999995,
+        "current_time": 394.75273899999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.77278099999995,
+        "current_time": 394.76278099999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.78260789999996,
+        "current_time": 394.77260789999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.7927193,
+        "current_time": 394.7827193,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8027863,
+        "current_time": 394.7927863,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8128576,
+        "current_time": 394.8028576,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8238512,
+        "current_time": 394.8138512,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.83336089999995,
+        "current_time": 394.82336089999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8436705,
+        "current_time": 394.8336705,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.85271359999996,
+        "current_time": 394.84271359999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8627987,
+        "current_time": 394.8527987,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.87380149999996,
+        "current_time": 394.86380149999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8829186,
+        "current_time": 394.8729186,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.8926247,
+        "current_time": 394.8826247,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.90267209999996,
+        "current_time": 394.89267209999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.91274119999997,
+        "current_time": 394.9027412,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9237801,
+        "current_time": 394.9137801,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9339222,
+        "current_time": 394.9239222,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9434404,
+        "current_time": 394.9334404,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9525076,
+        "current_time": 394.9425076,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.96259339999995,
+        "current_time": 394.95259339999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9736441,
+        "current_time": 394.9636441,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.9837123,
+        "current_time": 394.9737123,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 394.99293939999995,
+        "current_time": 394.98293939999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.00540199999995,
+        "current_time": 394.99540199999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.01348579999996,
+        "current_time": 395.00348579999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.022518,
+        "current_time": 395.012518,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.0335631,
+        "current_time": 395.0235631,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.04259449999995,
+        "current_time": 395.03259449999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.05365859999995,
+        "current_time": 395.04365859999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.06270859999995,
+        "current_time": 395.05270859999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.0737491,
+        "current_time": 395.0637491,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.08601489999995,
+        "current_time": 395.07601489999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.0935811,
+        "current_time": 395.0835811,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.10267189999996,
+        "current_time": 395.09267189999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.1137409,
+        "current_time": 395.1037409,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.12378199999995,
+        "current_time": 395.11378199999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.13380759999995,
+        "current_time": 395.12380759999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.1433282,
+        "current_time": 395.1333282,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.15377479999995,
+        "current_time": 395.14377479999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.16384189999997,
+        "current_time": 395.1538419,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.17298889999995,
+        "current_time": 395.16298889999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.18378959999995,
+        "current_time": 395.17378959999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.1935079,
+        "current_time": 395.1835079,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2025478,
+        "current_time": 395.1925478,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2136245,
+        "current_time": 395.2036245,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.22265949999996,
+        "current_time": 395.2126595,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2327527,
+        "current_time": 395.2227527,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.24380699999995,
+        "current_time": 395.23380699999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2538214,
+        "current_time": 395.2438214,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.262751,
+        "current_time": 395.252751,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2734025,
+        "current_time": 395.2634025,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2844849,
+        "current_time": 395.2744849,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.2934941,
+        "current_time": 395.2834941,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.30355649999996,
+        "current_time": 395.29355649999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.31366469999995,
+        "current_time": 395.30366469999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.3226765,
+        "current_time": 395.3126765,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.33392299999997,
+        "current_time": 395.323923,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.3440377,
+        "current_time": 395.3340377,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.35261099999997,
+        "current_time": 395.342611,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.36366929999997,
+        "current_time": 395.3536693,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.37372539999996,
+        "current_time": 395.36372539999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.3842262,
+        "current_time": 395.3742262,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.39383489999994,
+        "current_time": 395.38383489999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.40384709999995,
+        "current_time": 395.39384709999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.4135866,
+        "current_time": 395.4035866,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.42262179999994,
+        "current_time": 395.41262179999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.4327032,
+        "current_time": 395.4227032,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.44293259999995,
+        "current_time": 395.43293259999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.4525265,
+        "current_time": 395.4425265,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.4625638,
+        "current_time": 395.4525638,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.47260639999996,
+        "current_time": 395.46260639999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.48266379999995,
+        "current_time": 395.47266379999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.49377159999995,
+        "current_time": 395.48377159999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5025326,
+        "current_time": 395.4925326,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5125809,
+        "current_time": 395.5025809,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5226181,
+        "current_time": 395.5126181,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5327946,
+        "current_time": 395.5227946,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5430522,
+        "current_time": 395.5330522,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5535607,
+        "current_time": 395.5435607,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.56362859999996,
+        "current_time": 395.55362859999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.57327979999997,
+        "current_time": 395.5632798,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5838478,
+        "current_time": 395.5738478,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.5939165,
+        "current_time": 395.5839165,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.6036319,
+        "current_time": 395.5936319,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.61371149999997,
+        "current_time": 395.6037115,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.6235991,
+        "current_time": 395.6135991,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.63369009999997,
+        "current_time": 395.6236901,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.64374449999997,
+        "current_time": 395.6337445,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.65410519999995,
+        "current_time": 395.64410519999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.6626348,
+        "current_time": 395.6526348,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.67366219999997,
+        "current_time": 395.6636622,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.6838443,
+        "current_time": 395.6738443,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.69369439999997,
+        "current_time": 395.6836944,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.7026069,
+        "current_time": 395.6926069,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.71271099999996,
+        "current_time": 395.70271099999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.72374219999995,
+        "current_time": 395.71374219999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.73413509999995,
+        "current_time": 395.72413509999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.7437692,
+        "current_time": 395.7337692,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.75289829999997,
+        "current_time": 395.7428983,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.7635191,
+        "current_time": 395.7535191,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.77355279999995,
+        "current_time": 395.76355279999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.7826098,
+        "current_time": 395.7726098,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.79307709999995,
+        "current_time": 395.78307709999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.80291109999996,
+        "current_time": 395.79291109999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.81298869999995,
+        "current_time": 395.80298869999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8244021,
+        "current_time": 395.8144021,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.83313719999995,
+        "current_time": 395.82313719999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8436832,
+        "current_time": 395.8336832,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8534578,
+        "current_time": 395.8434578,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.86354339999997,
+        "current_time": 395.8535434,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8725661,
+        "current_time": 395.8625661,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8836277,
+        "current_time": 395.8736277,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.8937282,
+        "current_time": 395.8837282,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9028509,
+        "current_time": 395.8928509,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.91359889999995,
+        "current_time": 395.90359889999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9236843,
+        "current_time": 395.9136843,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.93366119999996,
+        "current_time": 395.92366119999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.94371029999996,
+        "current_time": 395.9337103,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9538841,
+        "current_time": 395.9438841,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9635391,
+        "current_time": 395.9535391,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.97257979999995,
+        "current_time": 395.96257979999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9826568,
+        "current_time": 395.9726568,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 395.9937693,
+        "current_time": 395.9837693,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0038001,
+        "current_time": 395.9938001,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.01546809999996,
+        "current_time": 396.0054681,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.02251179999996,
+        "current_time": 396.01251179999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0325714,
+        "current_time": 396.0225714,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0426885,
+        "current_time": 396.0326885,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0527252,
+        "current_time": 396.0427252,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0634015,
+        "current_time": 396.0534015,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.07447299999995,
+        "current_time": 396.06447299999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.08252869999995,
+        "current_time": 396.07252869999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.0936455,
+        "current_time": 396.0836455,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.1026872,
+        "current_time": 396.0926872,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.11370739999995,
+        "current_time": 396.10370739999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.12285119999996,
+        "current_time": 396.11285119999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.1337226,
+        "current_time": 396.1237226,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.1430981,
+        "current_time": 396.1330981,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.153841,
+        "current_time": 396.143841,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.164477,
+        "current_time": 396.154477,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.17401359999997,
+        "current_time": 396.1640136,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.18353429999996,
+        "current_time": 396.1735343,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.192637,
+        "current_time": 396.182637,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2036675,
+        "current_time": 396.1936675,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2137792,
+        "current_time": 396.2037792,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2238104,
+        "current_time": 396.2138104,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.23376909999996,
+        "current_time": 396.22376909999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2438259,
+        "current_time": 396.2338259,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.253859,
+        "current_time": 396.243859,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2635539,
+        "current_time": 396.2535539,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2736197,
+        "current_time": 396.2636197,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.28365069999995,
+        "current_time": 396.27365069999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.2942429,
+        "current_time": 396.2842429,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.30378199999996,
+        "current_time": 396.29378199999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.3136719,
+        "current_time": 396.3036719,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.3227065,
+        "current_time": 396.3127065,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.3340839,
+        "current_time": 396.3240839,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.3436162,
+        "current_time": 396.3336162,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.353661,
+        "current_time": 396.343661,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.36377319999997,
+        "current_time": 396.3537732,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.37291209999995,
+        "current_time": 396.36291209999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.3830761,
+        "current_time": 396.3730761,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.39259059999995,
+        "current_time": 396.38259059999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4036397,
+        "current_time": 396.3936397,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.41270349999996,
+        "current_time": 396.4027035,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4235096,
+        "current_time": 396.4135096,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4335832,
+        "current_time": 396.4235832,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.44360309999996,
+        "current_time": 396.43360309999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4526873,
+        "current_time": 396.4426873,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4628542,
+        "current_time": 396.4528542,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4730974,
+        "current_time": 396.4630974,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.48289919999996,
+        "current_time": 396.4728992,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.4939705,
+        "current_time": 396.4839705,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.5039812,
+        "current_time": 396.4939812,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.5126219,
+        "current_time": 396.5026219,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.52266399999996,
+        "current_time": 396.512664,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.53275299999996,
+        "current_time": 396.52275299999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.5437796,
+        "current_time": 396.5337796,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.55386689999995,
+        "current_time": 396.54386689999995,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.56395,
+        "current_time": 396.55395,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.5739744,
+        "current_time": 396.5639744,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.5841154,
+        "current_time": 396.5741154,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.59265969999996,
+        "current_time": 396.58265969999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.60274899999996,
+        "current_time": 396.59274899999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.6138064,
+        "current_time": 396.6038064,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.62380329999996,
+        "current_time": 396.6138033,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.63392319999997,
+        "current_time": 396.6239232,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.64316799999995,
+        "current_time": 396.63316799999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.65376189999995,
+        "current_time": 396.64376189999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.6645187,
+        "current_time": 396.6545187,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.67253969999996,
+        "current_time": 396.66253969999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.6826041,
+        "current_time": 396.6726041,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.6938252,
+        "current_time": 396.6838252,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.70252669999996,
+        "current_time": 396.6925267,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.71360569999996,
+        "current_time": 396.70360569999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.72362449999997,
+        "current_time": 396.7136245,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.73370709999995,
+        "current_time": 396.72370709999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.74371859999997,
+        "current_time": 396.7337186,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.7536085,
+        "current_time": 396.7436085,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.76368529999996,
+        "current_time": 396.7536853,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.77276969999997,
+        "current_time": 396.7627697,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.78361689999997,
+        "current_time": 396.7736169,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.79397539999997,
+        "current_time": 396.7839754,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8026336,
+        "current_time": 396.7926336,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8126974,
+        "current_time": 396.8026974,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8227156,
+        "current_time": 396.8127156,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8328989,
+        "current_time": 396.8228989,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8425185,
+        "current_time": 396.8325185,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.85257279999996,
+        "current_time": 396.84257279999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.86267089999996,
+        "current_time": 396.85267089999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8736909,
+        "current_time": 396.8636909,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.8829161,
+        "current_time": 396.8729161,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.89448239999996,
+        "current_time": 396.88448239999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.9026955,
+        "current_time": 396.8926955,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.91374979999995,
+        "current_time": 396.90374979999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.92359589999995,
+        "current_time": 396.91359589999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.93265269999995,
+        "current_time": 396.92265269999996,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.9437162,
+        "current_time": 396.9337162,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.9541514,
+        "current_time": 396.9441514,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.9636837,
+        "current_time": 396.9536837,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.97436769999996,
+        "current_time": 396.96436769999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.982757,
+        "current_time": 396.972757,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 396.9929823,
+        "current_time": 396.9829823,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.0038184,
+        "current_time": 396.9938184,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.01355279999996,
+        "current_time": 397.00355279999997,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.0235929,
+        "current_time": 397.0135929,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.03263319999996,
+        "current_time": 397.0226332,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.043706,
+        "current_time": 397.033706,
+        "output_buffer_dac_time": 0.0
+      }
+    },
+    {
+      "frames": 480,
+      "timing": {
+        "input_buffer_adc_time": 397.0542504,
+        "current_time": 397.0442504,
+        "output_buffer_dac_time": 0.0
+      }
+    }
+  ],
+  "utc": "2026-12-22T08:39:31.239220+00:00",
+  "source_sha256": "44212d66e3e447dd8192a535966f28c35a4af041a2b00992a7332766f726dd84",
+  "sha256": "0704c0622dd3597a97878a25969606b563bc5812d27195c214adab182f35606b",
+  "frames": 278400,
+  "rate": 48000,
+  "format": "float32",
+  "channel_mask": "0x3",
+  "clipping_samples": 0,
+  "peak": 0.044355928897857666,
+  "state_label": "on2",
+  "render": {
+    "index": 18,
+    "structVersion": 2,
+    "name": "Speakers (7.1 Surround Sound)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "tools": {
+    "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "pyaudiowpatch": "0.2.12.9",
+    "numpy": "2.5.5",
+    "portaudio": "PortAudio V19.7.0-devel, revision unknown"
+  },
+  "warning": "Not yet qualified post-DSP; no microphone capture; volume and effects require environment record"
+}

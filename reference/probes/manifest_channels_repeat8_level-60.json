@@ -1,0 +1,22 @@
+{
+  "id": "route_lr_seed1532058_channels_repeat8_level-60",
+  "seed": 1532058,
+  "repeats": 8,
+  "period_frames": 336000,
+  "sha256": "2918cdbddcc31dd08df0f0fe4251dfebec949ef915293ff2565199175fe06c9b",
+  "rate": 48000,
+  "format": "float32",
+  "mask": "0x63f",
+  "channel_order": [
+    "FL",
+    "FR",
+    "FC",
+    "LFE",
+    "BL",
+    "BR",
+    "SL",
+    "SR"
+  ],
+  "purpose": "Preliminary route gate only; not the full spec corpus",
+  "peak_dbfs": -60.0
+}

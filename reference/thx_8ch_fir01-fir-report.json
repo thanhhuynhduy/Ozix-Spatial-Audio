@@ -1,0 +1,57 @@
+{
+  "capture_sha256": "dee26af77385aed7565b0287fcf1014d5dc5858b4f2b3ff1a8bc8301eae2ff0e",
+  "source_sha256": "f37538876d2207e5724cbcb7a4c5cd3f5ea1f1ded51d4741129913535d08a858",
+  "recorder_alignment_frames": 379,
+  "intentional_model_prefix_frames": 1024,
+  "full_capture_peak": 0.04894230514764786,
+  "schedule_peak": 0.016361357644200325,
+  "gate_checks": [
+    {
+      "name": "pre_gate",
+      "repeat_error": 0.00022976661197376426,
+      "error_vs_pre_gate": 0.0,
+      "cross_ear_ratios": [
+        0.4530245203452663,
+        0.45290970735823965
+      ],
+      "lfe_to_fl_ratio": 1.0031773734883733,
+      "accepted": true
+    },
+    {
+      "name": "middle_gate",
+      "repeat_error": 0.0035688429102786415,
+      "error_vs_pre_gate": 0.838904821509641,
+      "cross_ear_ratios": [
+        0.43436633572390787,
+        0.433150733229905
+      ],
+      "lfe_to_fl_ratio": 0.9249563379409603,
+      "accepted": false
+    },
+    {
+      "name": "final_gate",
+      "repeat_error": 0.003543301602087992,
+      "error_vs_pre_gate": 0.8388948066992665,
+      "cross_ear_ratios": [
+        0.4343709194277096,
+        0.43315221014458005
+      ],
+      "lfe_to_fl_ratio": 0.9249614655780918,
+      "accepted": false
+    }
+  ],
+  "tap_count": 16384,
+  "sample_rate": 48000,
+  "channel_names": [
+    "FL",
+    "FR",
+    "FC",
+    "LFE",
+    "RL",
+    "RR",
+    "SL",
+    "SR"
+  ],
+  "channel_mask": "0x63f",
+  "qualified": false
+}

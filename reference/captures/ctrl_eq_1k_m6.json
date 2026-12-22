@@ -1,0 +1,66 @@
+{
+  "label": "eq_1k_m6",
+  "mode": "eq",
+  "utc": "2026-12-22T10:15:31.006454+00:00",
+  "band_db": {
+    "31": 10.175746991922166,
+    "62": 11.919573484742827,
+    "125": 14.120214426608971,
+    "250": 15.26214663887676,
+    "500": 14.842830046750816,
+    "1000": 14.84753707198016,
+    "2000": 18.697427145354265,
+    "4000": 18.76076609715914,
+    "8000": 13.495111436494863,
+    "16000": 8.652493526524678
+  },
+  "active_rms_dbfs": -35.848472031962594,
+  "offset_frames": 923,
+  "sha256": "482af0aa0d88af0d0d00bd817781420cc66f5175f44d5db52b47d4938152819c",
+  "peak": 0.06248312070965767,
+  "clipping_samples": 0,
+  "flags": [],
+  "endpoints_unchanged": true,
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "delta_vs_baseline_eq": {
+    "band_delta_db": {
+      "31": -5.244,
+      "62": -3.501,
+      "125": -1.142,
+      "250": -0.326,
+      "500": -0.079,
+      "1000": -0.017,
+      "2000": -0.006,
+      "4000": 0.0,
+      "8000": -0.001,
+      "16000": 0.0
+    }
+  }
+}

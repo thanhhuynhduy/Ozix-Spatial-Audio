@@ -1,0 +1,109 @@
+{
+  "label": "bass_on_dyn",
+  "mode": "dynamics",
+  "utc": "2026-12-22T10:11:17.035967+00:00",
+  "level_steps": [
+    {
+      "level_dbfs": -60.0,
+      "in_rms_db": -64.77556945469563,
+      "out_rms_db": -59.75546747284341,
+      "gain_db": 5.020101981852228
+    },
+    {
+      "level_dbfs": -48.0,
+      "in_rms_db": -52.76420954635554,
+      "out_rms_db": -47.73719921163516,
+      "gain_db": 5.0270103347203765
+    },
+    {
+      "level_dbfs": -36.0,
+      "in_rms_db": -40.769464257565076,
+      "out_rms_db": -35.85948663245056,
+      "gain_db": 4.90997762511452
+    },
+    {
+      "level_dbfs": -36.0,
+      "in_rms_db": -40.78884080630129,
+      "out_rms_db": -35.78096888756542,
+      "gain_db": 5.007871918735869
+    }
+  ],
+  "band_db": {
+    "31": 17.253341998869615,
+    "62": 15.774160791883267,
+    "125": 15.233091544378164,
+    "250": 11.348573214069992,
+    "500": 10.938673734731694,
+    "1000": 11.216344805770216,
+    "2000": 14.676410370121125,
+    "4000": 14.8633511672923,
+    "8000": 9.724142522233125,
+    "16000": 4.924403167155417
+  },
+  "offset_frames": 923,
+  "sha256": "bf712237f1f75ee2551845de9c44063aa6becc850fce0074b1c559804fbfcc33",
+  "peak": 0.06699008494615555,
+  "clipping_samples": 0,
+  "flags": [],
+  "endpoints_unchanged": true,
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "delta_vs_baseline_dyn": {
+    "band_delta_db": {
+      "31": 5.074,
+      "62": 5.257,
+      "125": 3.656,
+      "250": -0.134,
+      "500": -0.193,
+      "1000": -0.044,
+      "2000": -0.015,
+      "4000": -0.003,
+      "8000": -0.0,
+      "16000": 0.002
+    },
+    "level_delta_db": [
+      {
+        "level_dbfs": -60.0,
+        "gain_delta_db": 0.084
+      },
+      {
+        "level_dbfs": -48.0,
+        "gain_delta_db": 0.073
+      },
+      {
+        "level_dbfs": -36.0,
+        "gain_delta_db": 0.064
+      },
+      {
+        "level_dbfs": -36.0,
+        "gain_delta_db": 0.059
+      }
+    ]
+  }
+}

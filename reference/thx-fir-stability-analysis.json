@@ -1,0 +1,143 @@
+{
+  "sessions": [
+    {
+      "label": "thx_fir01",
+      "capture_sha256": "4d1aec8a812d8fde7b3a9d377a0bbc4c54864b24921459e6577c0abb11a9a089",
+      "groups": [
+        {
+          "name": "pre_gate",
+          "source_start_frame": 578880,
+          "render_block_phase_480": 0
+        },
+        {
+          "name": "middle_gate",
+          "source_start_frame": 1941312,
+          "render_block_phase_480": 192
+        },
+        {
+          "name": "final_gate",
+          "source_start_frame": 2901312,
+          "render_block_phase_480": 192
+        }
+      ],
+      "comparisons": {
+        "middle_gate_vs_pre_gate": {
+          "delay_frames": -6.768187586129464e-07,
+          "integer_error": 0.007909226700717873,
+          "fractional_error": 0.007909226674398683,
+          "gain_vs_reference": 0.999985006777751,
+          "fractional_gain_corrected_error": 0.007909331049701648
+        },
+        "final_gate_vs_pre_gate": {
+          "delay_frames": -9.076585377266677e-07,
+          "integer_error": 0.007909164005108996,
+          "fractional_error": 0.007909163957223837,
+          "gain_vs_reference": 0.9999855478219319,
+          "fractional_gain_corrected_error": 0.00790926505930409
+        },
+        "final_gate_vs_middle_gate": {
+          "delay_frames": -2.34299942946658e-07,
+          "integer_error": 0.00023502043689365868,
+          "fractional_error": 0.00023502032905504093,
+          "gain_vs_reference": 1.0000005129132563,
+          "fractional_gain_corrected_error": 0.00023501964881339992
+        }
+      },
+      "qualified": false
+    },
+    {
+      "label": "thx_fir02",
+      "capture_sha256": "b25e495b103d1fd43fe31e9b0ec00093f19ef689b318763b7cffc738679cde6f",
+      "groups": [
+        {
+          "name": "pre_gate",
+          "source_start_frame": 3380832,
+          "render_block_phase_480": 192
+        },
+        {
+          "name": "middle_gate",
+          "source_start_frame": 4743264,
+          "render_block_phase_480": 384
+        },
+        {
+          "name": "final_gate",
+          "source_start_frame": 5703264,
+          "render_block_phase_480": 384
+        }
+      ],
+      "comparisons": {
+        "middle_gate_vs_pre_gate": {
+          "delay_frames": 1.0125416659167676e-06,
+          "integer_error": 0.00821264808189995,
+          "fractional_error": 0.00821264800020992,
+          "gain_vs_reference": 0.999933496679765,
+          "fractional_gain_corrected_error": 0.008212924921573352
+        },
+        "final_gate_vs_pre_gate": {
+          "delay_frames": -4.149763261517695e-06,
+          "integer_error": 0.008215164446897846,
+          "fractional_error": 0.008215163057390219,
+          "gain_vs_reference": 0.9999352620033649,
+          "fractional_gain_corrected_error": 0.008215439826942547
+        },
+        "final_gate_vs_middle_gate": {
+          "delay_frames": -5.174319481008502e-06,
+          "integer_error": 0.0002880478030442321,
+          "fractional_error": 0.0002879866246552741,
+          "gain_vs_reference": 1.000001744630989,
+          "fractional_gain_corrected_error": 0.0002879808376749452
+        }
+      },
+      "qualified": false
+    },
+    {
+      "label": "thx_fir03",
+      "capture_sha256": "a4df4660ff95f8138bebe3dcc04b6e335af7a82b25a878b32a822f0edb8baabd",
+      "groups": [
+        {
+          "name": "pre_gate",
+          "source_start_frame": 3475680,
+          "render_block_phase_480": 0
+        },
+        {
+          "name": "middle_gate",
+          "source_start_frame": 4788960,
+          "render_block_phase_480": 0
+        },
+        {
+          "name": "final_gate",
+          "source_start_frame": 5748960,
+          "render_block_phase_480": 0
+        }
+      ],
+      "comparisons": {
+        "middle_gate_vs_pre_gate": {
+          "delay_frames": 3.251754774657054e-06,
+          "integer_error": 0.0001975744139235762,
+          "fractional_error": 0.00019755021441279048,
+          "gain_vs_reference": 0.9999994859230578,
+          "fractional_gain_corrected_error": 0.00019754964708654718
+        },
+        "final_gate_vs_pre_gate": {
+          "delay_frames": 4.114118113616183e-06,
+          "integer_error": 0.00024290864546625698,
+          "fractional_error": 0.00024287701133335254,
+          "gain_vs_reference": 0.9999993424189434,
+          "fractional_gain_corrected_error": 0.0002428762808536487
+        },
+        "final_gate_vs_middle_gate": {
+          "delay_frames": 8.843069261474338e-07,
+          "integer_error": 0.00023669002042038127,
+          "fractional_error": 0.00023668857310284394,
+          "gain_vs_reference": 0.9999998384665909,
+          "fractional_gain_corrected_error": 0.00023668855621490368
+        }
+      },
+      "qualified": true
+    }
+  ],
+  "limits": [
+    "480 is the requested render callback size, not a proven internal THX processing block.",
+    "Fractional delay and gain fits are diagnostics only; they do not relax qualification or tune held-out predictions."
+  ]
+}

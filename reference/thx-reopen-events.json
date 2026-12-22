@@ -1,0 +1,50 @@
+﻿{
+    "events":  [
+                   {
+                       "stage":  "before",
+                       "observed_utc":  "2026-12-22T09:36:07.0064510Z",
+                       "process_snapshot":  "thx-reopen-process-before.json"
+                   },
+                   {
+                       "stage":  "closed",
+                       "observed_utc":  "2026-12-22T09:38:17.4515886Z",
+                       "process_snapshot":  "thx-reopen-process-closed.json"
+                   },
+                   {
+                       "stage":  "after",
+                       "observed_utc":  "2026-12-22T09:38:33.1819913Z",
+                       "process_snapshot":  "thx-reopen-process-after.json"
+                   },
+                   {
+                       "stage":  "app_restart_targets",
+                       "observed_utc":  "2026-12-22T09:41:02.7409431Z",
+                       "process_snapshot":  "thx-app-restart-targets.json"
+                   },
+                   {
+                       "stage":  "app_restart_stopped-settled",
+                       "observed_utc":  "2026-12-22T09:41:09.2110907Z",
+                       "process_snapshot":  "thx-app-restart-stopped-settled.json"
+                   },
+                   {
+                       "stage":  "app_restart_after",
+                       "observed_utc":  "2026-12-22T09:41:18.0103456Z",
+                       "process_snapshot":  "thx-app-restart-after.json"
+                   }
+               ],
+    "observations":  [
+                         "Closed visible window through Close button; subsequent list_windows was empty.",
+                         "Reopened via installed THX Spatial Audio app identifier.",
+                         "AppEngine, RZTHXHelper and RZTHXService process identities and creation times were unchanged.",
+                         "thx_fir04 preceded UI reopen; thx_fir05 follows UI reopen.",
+                         "After fir05, terminated only verified rzappengine.exe processes under C:/Program Files/Razer/RzAppEngine; waited until no AppEngine process remained.",
+                         "Relaunched installed THX app; new AppEngine PIDs and window appeared. RZTHXService PID 16012 and RZTHXHelper PID 16608 retained original creation times.",
+                         "Master, output target, Python assignment, Default flat EQ and disabled dynamics visually verified after AppEngine restart.",
+                         "thx_fir06 follows actual AppEngine process restart. No THX service, Windows Audio service, driver or hardware reset was performed."
+                     ],
+    "ui":  [
+               "Master on",
+               "Output Razer Hammerhead V3 (Headphones)",
+               "Python THX Spatial Audio",
+               "Default flat EQ; Bass Boost, Sound Normalization, Vocal Clarity off"
+           ]
+}

@@ -1,0 +1,508 @@
+{
+  "captures": {
+    "thx_channels_distance0_physical": {
+      "sha256": "77be7a4a61d412ad9dba7b57124f59a2df6486c966878b29d25b8a3e75a74ce5",
+      "source_sha256": "b50158a87e0b56ab700e4ee83b37b6905a733d69b06b04a34b45447f94cfdcc9",
+      "alignment_frames": 15983,
+      "peak": 0.03162195533514023,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "channels",
+      "period_errors_vs_first": [
+        0.0,
+        0.0
+      ],
+      "isolated_channel_output": [
+        {
+          "input": "FL",
+          "ear_rms": [
+            0.018223274662313996,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.900037359122916e-07,
+            null
+          ]
+        },
+        {
+          "input": "FR",
+          "ear_rms": [
+            0.0,
+            0.01822273512456846
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.630783743910478e-07
+          ]
+        },
+        {
+          "input": "FC",
+          "ear_rms": [
+            0.012919561559586774,
+            0.012919561559586774
+          ],
+          "ear_rms_relative_to_input_db": [
+            -3.010300875512508,
+            -3.010300875512508
+          ]
+        },
+        {
+          "input": "LFE",
+          "ear_rms": [
+            0.0,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            null
+          ]
+        },
+        {
+          "input": "RL",
+          "ear_rms": [
+            0.009102491317234219,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600602434581,
+            null
+          ]
+        },
+        {
+          "input": "RR",
+          "ear_rms": [
+            0.0,
+            0.009095091464805834
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.020600590051185
+          ]
+        },
+        {
+          "input": "SL",
+          "ear_rms": [
+            0.00913991836622034,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600582361836,
+            null
+          ]
+        },
+        {
+          "input": "SR",
+          "ear_rms": [
+            0.0,
+            0.00912695926483875
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.020600585768906
+          ]
+        }
+      ]
+    },
+    "thx_channels_spatial1_physical": {
+      "sha256": "ccd6e82195f330e4c4a83b46d59481e36e28c0198ede24180944e68b6343269d",
+      "source_sha256": "b50158a87e0b56ab700e4ee83b37b6905a733d69b06b04a34b45447f94cfdcc9",
+      "alignment_frames": 15983,
+      "peak": 0.03162195533514023,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "channels",
+      "period_errors_vs_first": [
+        0.0,
+        0.0
+      ],
+      "isolated_channel_output": [
+        {
+          "input": "FL",
+          "ear_rms": [
+            0.018223274662313996,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.900037359122916e-07,
+            null
+          ]
+        },
+        {
+          "input": "FR",
+          "ear_rms": [
+            0.0,
+            0.01822273512456846
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.630783743910478e-07
+          ]
+        },
+        {
+          "input": "FC",
+          "ear_rms": [
+            0.012919561559586774,
+            0.012919561559586774
+          ],
+          "ear_rms_relative_to_input_db": [
+            -3.010300875512508,
+            -3.010300875512508
+          ]
+        },
+        {
+          "input": "LFE",
+          "ear_rms": [
+            0.0,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            null
+          ]
+        },
+        {
+          "input": "RL",
+          "ear_rms": [
+            0.009102491317234219,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600602434581,
+            null
+          ]
+        },
+        {
+          "input": "RR",
+          "ear_rms": [
+            0.0,
+            0.009095091464805834
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.020600590051185
+          ]
+        },
+        {
+          "input": "SL",
+          "ear_rms": [
+            0.00913991836622034,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600582361836,
+            null
+          ]
+        },
+        {
+          "input": "SR",
+          "ear_rms": [
+            0.0,
+            0.00912695926483875
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.020600585768906
+          ]
+        }
+      ]
+    },
+    "thx_default1_physical": {
+      "sha256": "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+      "source_sha256": "f08e434166e56a0679db55b37f493a028ebec606f5b1f20f6c04f279cc502619",
+      "alignment_frames": 15983,
+      "peak": 0.03162276744842529,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "lr",
+      "error_vs_source_lr": 2.2290979706461089e-07,
+      "period2_vs_period1_error": 0.0
+    },
+    "thx_live_toggle_physical": {
+      "sha256": "c8b12fd0d6cb96e360d7622dd0408568a23e34768247e213064fb21b600166b3",
+      "source_sha256": "b4dcba59231c4c444dd40f48cc775d783e4cf992e155416cf03513eed3c13f95",
+      "alignment_frames": 15983,
+      "peak": 0.11027827113866806,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "channels",
+      "period_errors_vs_first": [
+        0.014933943680300146,
+        2.2975826429030873e-07,
+        2.2975826429030873e-07,
+        2.2975826429030873e-07,
+        0.00017551771300897758,
+        2.834692523586638,
+        2.8346931867799543
+      ],
+      "isolated_channel_output": [
+        {
+          "input": "FL",
+          "ear_rms": [
+            0.018223274662313996,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.900037359122916e-07,
+            null
+          ]
+        },
+        {
+          "input": "FR",
+          "ear_rms": [
+            0.0,
+            0.01822273512456846
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.630783743910478e-07
+          ]
+        },
+        {
+          "input": "FC",
+          "ear_rms": [
+            0.012919561559586774,
+            0.012919561559586774
+          ],
+          "ear_rms_relative_to_input_db": [
+            -3.010300875512508,
+            -3.010300875512508
+          ]
+        },
+        {
+          "input": "LFE",
+          "ear_rms": [
+            0.0,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            null
+          ]
+        },
+        {
+          "input": "RL",
+          "ear_rms": [
+            0.009102491317234219,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600602434581,
+            null
+          ]
+        },
+        {
+          "input": "RR",
+          "ear_rms": [
+            0.0,
+            0.009095091464805834
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.020600590051185
+          ]
+        },
+        {
+          "input": "SL",
+          "ear_rms": [
+            0.00913991836622034,
+            0.0
+          ],
+          "ear_rms_relative_to_input_db": [
+            -6.020600582361836,
+            null
+          ]
+        },
+        {
+          "input": "SR",
+          "ear_rms": [
+            0.0,
+            0.009088784653149056
+          ],
+          "ear_rms_relative_to_input_db": [
+            null,
+            -6.05700655974756
+          ]
+        }
+      ]
+    },
+    "thx_spatial_default1_physical": {
+      "sha256": "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+      "source_sha256": "f08e434166e56a0679db55b37f493a028ebec606f5b1f20f6c04f279cc502619",
+      "alignment_frames": 15983,
+      "peak": 0.03162276744842529,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "lr",
+      "error_vs_source_lr": 2.2290979706461089e-07,
+      "period2_vs_period1_error": 0.0
+    },
+    "thx_spatial_default2_physical": {
+      "sha256": "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+      "source_sha256": "f08e434166e56a0679db55b37f493a028ebec606f5b1f20f6c04f279cc502619",
+      "alignment_frames": 15983,
+      "peak": 0.03162276744842529,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "lr",
+      "error_vs_source_lr": 2.2290979706461089e-07,
+      "period2_vs_period1_error": 0.0
+    },
+    "thx_spatial_music1_physical": {
+      "sha256": "2dc4722c15e1f140acc055fb4552eca6d4b499e1eb6fd974e84944df36d65007",
+      "source_sha256": "f08e434166e56a0679db55b37f493a028ebec606f5b1f20f6c04f279cc502619",
+      "alignment_frames": 16283,
+      "peak": 0.08572280406951904,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "lr",
+      "error_vs_source_lr": 1.1362601406317505,
+      "period2_vs_period1_error": 0.000291686483474045
+    },
+    "thx_verified_channels1_physical": {
+      "sha256": "e06f6ef27ab8410c03db0cca492bcee11d2e3f74c528cbc245710573697e3bf5",
+      "source_sha256": "b50158a87e0b56ab700e4ee83b37b6905a733d69b06b04a34b45447f94cfdcc9",
+      "alignment_frames": 16282,
+      "peak": 0.11611317843198776,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "channels",
+      "period_errors_vs_first": [
+        9.37865259532542e-05,
+        5.105730039349574e-05
+      ],
+      "isolated_channel_output": [
+        {
+          "input": "FL",
+          "ear_rms": [
+            0.013236372499374816,
+            0.006543148091847539
+          ],
+          "ear_rms_relative_to_input_db": [
+            -2.77714949629178,
+            -8.896794111736071
+          ]
+        },
+        {
+          "input": "FR",
+          "ear_rms": [
+            0.006463035076939023,
+            0.013143481298341402
+          ],
+          "ear_rms_relative_to_input_db": [
+            -9.00354165457911,
+            -2.8380636837128685
+          ]
+        },
+        {
+          "input": "FC",
+          "ear_rms": [
+            0.04034391760682187,
+            0.0403433920761107
+          ],
+          "ear_rms_relative_to_input_db": [
+            6.8803049762224235,
+            6.880191830753163
+          ]
+        },
+        {
+          "input": "LFE",
+          "ear_rms": [
+            0.025692863201632044,
+            0.02569286281307049
+          ],
+          "ear_rms_relative_to_input_db": [
+            2.9484911859389777,
+            2.948491054579433
+          ]
+        },
+        {
+          "input": "RL",
+          "ear_rms": [
+            0.006416797701883384,
+            0.0026927995635347094
+          ],
+          "ear_rms_relative_to_input_db": [
+            -9.057439113313976,
+            -16.599725504410717
+          ]
+        },
+        {
+          "input": "RR",
+          "ear_rms": [
+            0.002604778562219367,
+            0.0063333260042885515
+          ],
+          "ear_rms_relative_to_input_db": [
+            -16.88132583005348,
+            -9.164105134954104
+          ]
+        },
+        {
+          "input": "SL",
+          "ear_rms": [
+            0.00559748285835421,
+            0.002491313439637372
+          ],
+          "ear_rms_relative_to_input_db": [
+            -10.279591473265913,
+            -17.310879501411254
+          ]
+        },
+        {
+          "input": "SR",
+          "ear_rms": [
+            0.0025120965751347177,
+            0.005625701652207885
+          ],
+          "ear_rms_relative_to_input_db": [
+            -17.22639620147713,
+            -10.22358889978541
+          ]
+        }
+      ]
+    },
+    "thx_verified_stereo1_physical": {
+      "sha256": "1c762da7b581ff16894795b7f88ec57ea1e4953dce91d79c9fba8f12f5df2e1a",
+      "source_sha256": "79de657971525c5ddcb027842e528fad3ad2a3248d70679cb02ef1d1bacd2c8d",
+      "alignment_frames": 15503,
+      "peak": 0.03162276744842529,
+      "flags": [],
+      "clipping_samples": 0,
+      "endpoint_snapshots_unchanged": true,
+      "corpus": "lr",
+      "error_vs_source_lr": 2.2290979706461089e-07,
+      "period2_vs_period1_error": 0.0
+    }
+  },
+  "comparisons": {
+    "thx_default1_physical_vs_spatial_default1": {
+      "relative_error": 0.0
+    },
+    "thx_spatial_default2_physical_vs_spatial_default1": {
+      "relative_error": 0.0
+    },
+    "thx_spatial_music1_physical_vs_spatial_default1": {
+      "relative_error": 1.1362602435046931
+    },
+    "thx_verified_stereo1_physical_vs_spatial_default1": {
+      "relative_error": 0.0
+    },
+    "thx_channels_distance0_physical_vs_channels_spatial1": {
+      "relative_error_first_three_periods": 0.0
+    },
+    "thx_live_toggle_physical_vs_channels_spatial1": {
+      "relative_error_first_three_periods": 0.008622116404904415
+    },
+    "thx_verified_channels1_physical_vs_channels_spatial1": {
+      "relative_error_first_three_periods": 2.0889767271919464
+    }
+  }
+}

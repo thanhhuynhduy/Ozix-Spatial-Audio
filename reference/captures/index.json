@@ -1,0 +1,259 @@
+﻿{
+    "captures":  [
+                     {
+                         "file":  "isolate_capture_1.wav",
+                         "sha256":  "27724d07c576b89f23c273f74772f4ff59fd70ab2cc3e24c452cf9835ab79bd4",
+                         "sidecar":  "isolate_capture_1.json"
+                     },
+                     {
+                         "file":  "isolate_capture_2.wav",
+                         "sha256":  "26ae32b75267d308223266d3b5dcb13740375a32f99e8375bc5fde8094dbe16a",
+                         "sidecar":  "isolate_capture_2.json"
+                     },
+                     {
+                         "file":  "isolate_render_1.wav",
+                         "sha256":  "0ce773b13169ef0a0d4be5ff1a794e72d9a7f399432e00870bde95c502ea2dc7",
+                         "sidecar":  "isolate_render_1.json"
+                     },
+                     {
+                         "file":  "isolate_render_2.wav",
+                         "sha256":  "b7da140fd4a25991e6e7c044a5936bb8768cd20cbae1b122017d73b9710bfd50",
+                         "sidecar":  "isolate_render_2.json"
+                     },
+                     {
+                         "file":  "off1_physical.wav",
+                         "sha256":  "351e14711dc400af2e872740e08a64e1fe4ebb08d44eb5c516dec9a1aac657b7",
+                         "sidecar":  "off1_physical.json"
+                     },
+                     {
+                         "file":  "off1_virtual.wav",
+                         "sha256":  "997811fdb495d258d0bcb57026c6e8e8d21c303aec9ccee1984fd4907e655b7a",
+                         "sidecar":  "off1_virtual.json"
+                     },
+                     {
+                         "file":  "off2_physical.wav",
+                         "sha256":  "104d15242a369a01d4da2c1bc696d0809f3d0589b979b4401898db4acbc7a787",
+                         "sidecar":  "off2_physical.json"
+                     },
+                     {
+                         "file":  "off2_virtual.wav",
+                         "sha256":  "699d80db0ce513a5a50402762e835fe2b21f3ba87bfed70472cda480354f096f",
+                         "sidecar":  "off2_virtual.json"
+                     },
+                     {
+                         "file":  "off3_physical.wav",
+                         "sha256":  "6763505b6c8d6d9c758448c085aaf2fb86f89ae89cb8af7c98681778d0fabc6e",
+                         "sidecar":  "off3_physical.json"
+                     },
+                     {
+                         "file":  "off3_virtual.wav",
+                         "sha256":  "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+                         "sidecar":  "off3_virtual.json"
+                     },
+                     {
+                         "file":  "on1_physical.wav",
+                         "sha256":  "891b8db5a7d53206540e0e985940a3a4fd2cee837ac0b0006886d867a74b2f0b",
+                         "sidecar":  "on1_physical.json"
+                     },
+                     {
+                         "file":  "on1_virtual.wav",
+                         "sha256":  "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+                         "sidecar":  "on1_virtual.json"
+                     },
+                     {
+                         "file":  "on2_physical.wav",
+                         "sha256":  "0704c0622dd3597a97878a25969606b563bc5812d27195c214adab182f35606b",
+                         "sidecar":  "on2_physical.json"
+                     },
+                     {
+                         "file":  "on2_virtual.wav",
+                         "sha256":  "75aea0dd51f3b536fee9fb0d652121037a54a63af7e537902d4e4a6400f743b3",
+                         "sidecar":  "on2_virtual.json"
+                     },
+                     {
+                         "file":  "on3_physical.wav",
+                         "sha256":  "acf83548d785ae6c00aa138342d5e3147b5a49acd6d407029be870a1d2757e94",
+                         "sidecar":  "on3_physical.json"
+                     },
+                     {
+                         "file":  "on3_virtual.wav",
+                         "sha256":  "997811fdb495d258d0bcb57026c6e8e8d21c303aec9ccee1984fd4907e655b7a",
+                         "sidecar":  "on3_virtual.json"
+                     },
+                     {
+                         "file":  "state_on_a_physical.wav",
+                         "sha256":  "e13f8a07a2ca91196447f7458cdc8d85d09322d0d333604e408851647b7771bb",
+                         "sidecar":  "state_on_a_physical.json"
+                     },
+                     {
+                         "file":  "state_on_a_virtual.wav",
+                         "sha256":  "82f6b27ddf4ec5001158a1bf4974f91bfef026dde5845b51fbec9f24ef148114",
+                         "sidecar":  "state_on_a_virtual.json"
+                     },
+                     {
+                         "file":  "state_on_b_physical.wav",
+                         "sha256":  "d67370140179d3bcb597580bdb356933ca8a3e5645a2f3b1e3e22ce1a926b823",
+                         "sidecar":  "state_on_b_physical.json"
+                     },
+                     {
+                         "file":  "state_on_b_virtual.wav",
+                         "sha256":  "065f73c808049f9c86cc7a03dbe9f72895a678ccf5645fdc71805648195e3398",
+                         "sidecar":  "state_on_b_virtual.json"
+                     },
+                     {
+                         "file":  "thx_channels_distance0_physical.wav",
+                         "sha256":  "77be7a4a61d412ad9dba7b57124f59a2df6486c966878b29d25b8a3e75a74ce5",
+                         "sidecar":  "thx_channels_distance0_physical.json"
+                     },
+                     {
+                         "file":  "thx_channels_distance0_virtual.wav",
+                         "sha256":  "19290620be3ac883b37a3da9f0188a27e1af0ac8b89b3101b1384d4d1e13acbe",
+                         "sidecar":  "thx_channels_distance0_virtual.json"
+                     },
+                     {
+                         "file":  "thx_channels_spatial1_physical.wav",
+                         "sha256":  "ccd6e82195f330e4c4a83b46d59481e36e28c0198ede24180944e68b6343269d",
+                         "sidecar":  "thx_channels_spatial1_physical.json"
+                     },
+                     {
+                         "file":  "thx_channels_spatial1_virtual.wav",
+                         "sha256":  "19290620be3ac883b37a3da9f0188a27e1af0ac8b89b3101b1384d4d1e13acbe",
+                         "sidecar":  "thx_channels_spatial1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_default1_physical.wav",
+                         "sha256":  "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+                         "sidecar":  "thx_default1_physical.json"
+                     },
+                     {
+                         "file":  "thx_default1_virtual.wav",
+                         "sha256":  "9d04d1e9fce1c4b9c3e95c4439405e11472999431ee3c5b008505f5b377d9599",
+                         "sidecar":  "thx_default1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_live_toggle_physical.wav",
+                         "sha256":  "c8b12fd0d6cb96e360d7622dd0408568a23e34768247e213064fb21b600166b3",
+                         "sidecar":  "thx_live_toggle_physical.json"
+                     },
+                     {
+                         "file":  "thx_live_toggle_virtual.wav",
+                         "sha256":  "0fa20f1e7fc13f01de51f0d083cc87725cafdeaafaf5890ea3fc74a1658455eb",
+                         "sidecar":  "thx_live_toggle_virtual.json"
+                     },
+                     {
+                         "file":  "thx_low_toggle1_physical.wav",
+                         "sha256":  "5dbeca7e2053f88648a5884f659fb372e0d44754e3fd209a024c23e905db777d",
+                         "sidecar":  "thx_low_toggle1_physical.json"
+                     },
+                     {
+                         "file":  "thx_low_toggle1_virtual.wav",
+                         "sha256":  "5dc29b1f12ff0df218ab5cbf45a84d14d5cba598872e431c64089402bff4a76d",
+                         "sidecar":  "thx_low_toggle1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_rear_positive1_physical.wav",
+                         "sha256":  "0257835ba9b59dd75b9fd2f62cf49bbe6be427d3004fd1c47769cdeb82c77795",
+                         "sidecar":  "thx_rear_positive1_physical.json"
+                     },
+                     {
+                         "file":  "thx_rear_positive1_virtual.wav",
+                         "sha256":  "0fa20f1e7fc13f01de51f0d083cc87725cafdeaafaf5890ea3fc74a1658455eb",
+                         "sidecar":  "thx_rear_positive1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_silence_toggle1_physical.wav",
+                         "sha256":  "4f25fecd8d39f409935d7f6cf47ceed2c0d6ebb6ebac0c2ecb5de9c5c459344a",
+                         "sidecar":  "thx_silence_toggle1_physical.json"
+                     },
+                     {
+                         "file":  "thx_silence_toggle1_virtual.wav",
+                         "sha256":  "7bc51da6a5b2f0a65f0cd8230414cf90bb2e004217e25eed213ad2121f059efd",
+                         "sidecar":  "thx_silence_toggle1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_spatial_default1_physical.wav",
+                         "sha256":  "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+                         "sidecar":  "thx_spatial_default1_physical.json"
+                     },
+                     {
+                         "file":  "thx_spatial_default1_virtual.wav",
+                         "sha256":  "9d04d1e9fce1c4b9c3e95c4439405e11472999431ee3c5b008505f5b377d9599",
+                         "sidecar":  "thx_spatial_default1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_spatial_default2_physical.wav",
+                         "sha256":  "b18a701473dbb8698a7abd5c432f6e528e95526d8462fe62641b648a2c5c0f4e",
+                         "sidecar":  "thx_spatial_default2_physical.json"
+                     },
+                     {
+                         "file":  "thx_spatial_default2_virtual.wav",
+                         "sha256":  "9d04d1e9fce1c4b9c3e95c4439405e11472999431ee3c5b008505f5b377d9599",
+                         "sidecar":  "thx_spatial_default2_virtual.json"
+                     },
+                     {
+                         "file":  "thx_spatial_music1_physical.wav",
+                         "sha256":  "2dc4722c15e1f140acc055fb4552eca6d4b499e1eb6fd974e84944df36d65007",
+                         "sidecar":  "thx_spatial_music1_physical.json"
+                     },
+                     {
+                         "file":  "thx_spatial_music1_virtual.wav",
+                         "sha256":  "9d04d1e9fce1c4b9c3e95c4439405e11472999431ee3c5b008505f5b377d9599",
+                         "sidecar":  "thx_spatial_music1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_stereo_live1_physical.wav",
+                         "sha256":  "eb01f518a21620f1b898d02638d2734dccf555934be72e5858c9a79ac8482e22",
+                         "sidecar":  "thx_stereo_live1_physical.json"
+                     },
+                     {
+                         "file":  "thx_stereo_live1_virtual.wav",
+                         "sha256":  "ab636da5e5cdd13bf1bb5b7d55b10a450e4a2e94db281929073373123289d712",
+                         "sidecar":  "thx_stereo_live1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_stereo_rear_live1_physical.wav",
+                         "sha256":  "956c0299c2e4ae4e3053458f9879f0a9e8989452809e4b433ba90d342f4953ad",
+                         "sidecar":  "thx_stereo_rear_live1_physical.json"
+                     },
+                     {
+                         "file":  "thx_stereo_rear_live1_virtual.wav",
+                         "sha256":  "bfe6475c0484091b9c7182ca638b09359b893b098e18d415e25fd677eb83ab07",
+                         "sidecar":  "thx_stereo_rear_live1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_verified_channels1_physical.wav",
+                         "sha256":  "e06f6ef27ab8410c03db0cca492bcee11d2e3f74c528cbc245710573697e3bf5",
+                         "sidecar":  "thx_verified_channels1_physical.json"
+                     },
+                     {
+                         "file":  "thx_verified_channels1_virtual.wav",
+                         "sha256":  "19290620be3ac883b37a3da9f0188a27e1af0ac8b89b3101b1384d4d1e13acbe",
+                         "sidecar":  "thx_verified_channels1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_verified_stereo1_physical.wav",
+                         "sha256":  "1c762da7b581ff16894795b7f88ec57ea1e4953dce91d79c9fba8f12f5df2e1a",
+                         "sidecar":  "thx_verified_stereo1_physical.json"
+                     },
+                     {
+                         "file":  "thx_verified_stereo1_virtual.wav",
+                         "sha256":  "6aa30154ad5d79cd5a8f01f8a687b99978463e96b0b70bd57eb36276548cbd83",
+                         "sidecar":  "thx_verified_stereo1_virtual.json"
+                     },
+                     {
+                         "file":  "thx_fir01_physical.wav",
+                         "sha256":  "4d1aec8a812d8fde7b3a9d377a0bbc4c54864b24921459e6577c0abb11a9a089",
+                         "sidecar":  "thx_fir01_physical.json"
+                     },
+                     {
+                         "file":  "thx_fir02_physical.wav",
+                         "sha256":  "b25e495b103d1fd43fe31e9b0ec00093f19ef689b318763b7cffc738679cde6f",
+                         "sidecar":  "thx_fir02_physical.json"
+                     },
+                     {
+                         "file":  "thx_fir03_physical.wav",
+                         "sha256":  "a4df4660ff95f8138bebe3dcc04b6e335af7a82b25a878b32a822f0edb8baabd",
+                         "sidecar":  "thx_fir03_physical.json"
+                     }
+                 ]
+}

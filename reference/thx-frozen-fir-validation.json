@@ -1,0 +1,319 @@
+{
+  "model": {
+    "file": "models\\thx_fir03_2x2.npz",
+    "sha256": "7f77d68184740c8ff5926a88eccb7e914de7c2460d46adc5e5ddb2bb894d0131",
+    "array_order": "tap, output ear [L,R], input [L,R]"
+  },
+  "sessions": [
+    {
+      "label": "thx_fir03",
+      "capture_sha256": "a4df4660ff95f8138bebe3dcc04b6e335af7a82b25a878b32a822f0edb8baabd",
+      "source_sha256": "edb8e738896b50000c7d8e5e43c462aeb670a647a65ef8c716f64e253d937f56",
+      "recorder_alignment_frames": -101,
+      "gate_checks": [
+        {
+          "name": "pre_gate",
+          "repeat_error": 0.00022627880845626553,
+          "error_vs_pre_gate": 0.0,
+          "cross_ear_ratios": [
+            0.46920515149366454,
+            0.4731712590478363
+          ],
+          "accepted": true
+        },
+        {
+          "name": "middle_gate",
+          "repeat_error": 0.0002268278092168488,
+          "error_vs_pre_gate": 0.0001975744139235762,
+          "cross_ear_ratios": [
+            0.4692047627772897,
+            0.4731719964189449
+          ],
+          "accepted": true
+        },
+        {
+          "name": "final_gate",
+          "repeat_error": 0.0002010692165920328,
+          "error_vs_pre_gate": 0.00024290864546625698,
+          "cross_ear_ratios": [
+            0.4692059415493427,
+            0.47317095536255677
+          ],
+          "accepted": true
+        }
+      ],
+      "qualified": true,
+      "gate_vs_fir03_diagnostic": {
+        "delay_frames": 1.4292466103297522e-08,
+        "integer_error": 0.0,
+        "fractional_error": 1.3640809357220237e-08,
+        "gain_vs_reference": 1.0,
+        "fractional_gain_corrected_error": 1.3640809357220237e-08
+      },
+      "peak": 0.004570881836116314,
+      "flags": [],
+      "endpoints_unchanged": true,
+      "heldout": [
+        {
+          "name": "heldout_noise",
+          "relative_error": 0.004467948706586641,
+          "per_ear_relative_error": [
+            0.004464430731078989,
+            0.004471486270140463
+          ],
+          "maximum_absolute_error": 1.9791255056809454e-05
+        },
+        {
+          "name": "heldout_sweep",
+          "relative_error": 0.012505406515649626,
+          "per_ear_relative_error": [
+            0.011551469013290456,
+            0.013760231672208306
+          ],
+          "maximum_absolute_error": 8.31884506178977e-05
+        }
+      ]
+    },
+    {
+      "label": "thx_fir04",
+      "capture_sha256": "9a64708c8d101d15e6447a6d696d26474b0637fc28589b2f81e636950a803236",
+      "source_sha256": "ad792853a383e2a199aea100bf04dcf3c56da2390a5a1f26a3c978de2c335ead",
+      "recorder_alignment_frames": -101,
+      "gate_checks": [
+        {
+          "name": "pre_gate",
+          "repeat_error": 0.00022131998988933997,
+          "error_vs_pre_gate": 0.0,
+          "cross_ear_ratios": [
+            0.4693256119386209,
+            0.47310836760641767
+          ],
+          "accepted": true
+        },
+        {
+          "name": "middle_gate",
+          "repeat_error": 0.00022118700148020666,
+          "error_vs_pre_gate": 0.00019268814033171803,
+          "cross_ear_ratios": [
+            0.4693260758042913,
+            0.47310826680826873
+          ],
+          "accepted": true
+        },
+        {
+          "name": "final_gate",
+          "repeat_error": 0.00022119316700582156,
+          "error_vs_pre_gate": 0.0002420702828195686,
+          "cross_ear_ratios": [
+            0.46932532659233706,
+            0.4731083239511712
+          ],
+          "accepted": true
+        }
+      ],
+      "qualified": true,
+      "gate_vs_fir03_diagnostic": {
+        "delay_frames": 2.5235119772004714e-05,
+        "integer_error": 0.014237193705762598,
+        "fractional_error": 0.014237173367220699,
+        "gain_vs_reference": 0.999873540181801,
+        "fractional_gain_corrected_error": 0.014238412311831225
+      },
+      "peak": 0.004569795913994312,
+      "flags": [],
+      "endpoints_unchanged": true,
+      "heldout": [
+        {
+          "name": "heldout_noise",
+          "relative_error": 0.014954909111063444,
+          "per_ear_relative_error": [
+            0.01520399349053032,
+            0.014700017008334327
+          ],
+          "maximum_absolute_error": 7.501492940669764e-05
+        },
+        {
+          "name": "heldout_sweep",
+          "relative_error": 0.01797048262730138,
+          "per_ear_relative_error": [
+            0.017053517299778987,
+            0.019211221351772396
+          ],
+          "maximum_absolute_error": 0.00012287364927502428
+        }
+      ]
+    },
+    {
+      "label": "thx_fir05",
+      "capture_sha256": "d8a4574fe8304054160fda5feaf4fd98d7f3e1653b5b1d7eb585bfd6008ab665",
+      "source_sha256": "2de4e2ee9344be9fafa9cf6f299a06ccaf6117e18021fc37a5b3109afb1fe453",
+      "recorder_alignment_frames": -101,
+      "gate_checks": [
+        {
+          "name": "pre_gate",
+          "repeat_error": 0.0002208587324384922,
+          "error_vs_pre_gate": 0.0,
+          "cross_ear_ratios": [
+            0.4692252317512096,
+            0.4732144660407307
+          ],
+          "accepted": true
+        },
+        {
+          "name": "middle_gate",
+          "repeat_error": 0.00022236271072161623,
+          "error_vs_pre_gate": 0.0001922141111753241,
+          "cross_ear_ratios": [
+            0.46922504582474295,
+            0.47321484378975814
+          ],
+          "accepted": true
+        },
+        {
+          "name": "final_gate",
+          "repeat_error": 0.00022109465693944397,
+          "error_vs_pre_gate": 0.00024129678899277034,
+          "cross_ear_ratios": [
+            0.46922377579135877,
+            0.4732154563411645
+          ],
+          "accepted": true
+        }
+      ],
+      "qualified": true,
+      "gate_vs_fir03_diagnostic": {
+        "delay_frames": 2.2383961659109937e-06,
+        "integer_error": 0.013192350434881584,
+        "fractional_error": 0.01319235026364515,
+        "gain_vs_reference": 0.9999472748793794,
+        "fractional_gain_corrected_error": 0.013192940500848967
+      },
+      "peak": 0.004565162118524313,
+      "flags": [],
+      "endpoints_unchanged": true,
+      "heldout": [
+        {
+          "name": "heldout_noise",
+          "relative_error": 0.013939176183192186,
+          "per_ear_relative_error": [
+            0.013963908226616986,
+            0.013914242732693429
+          ],
+          "maximum_absolute_error": 6.701248509981755e-05
+        },
+        {
+          "name": "heldout_sweep",
+          "relative_error": 0.017459819941306395,
+          "per_ear_relative_error": [
+            0.016186578267712623,
+            0.019140922808603
+          ],
+          "maximum_absolute_error": 0.00011410059300810986
+        }
+      ]
+    },
+    {
+      "label": "thx_fir06",
+      "capture_sha256": "82ef7bcf652648de234b788619708cd1f53443570787035db9b1ee904001d89f",
+      "source_sha256": "ad792853a383e2a199aea100bf04dcf3c56da2390a5a1f26a3c978de2c335ead",
+      "recorder_alignment_frames": -101,
+      "gate_checks": [
+        {
+          "name": "pre_gate",
+          "repeat_error": 0.0002268767429024896,
+          "error_vs_pre_gate": 0.0,
+          "cross_ear_ratios": [
+            0.4692249350149203,
+            0.47321534282753847
+          ],
+          "accepted": true
+        },
+        {
+          "name": "middle_gate",
+          "repeat_error": 0.00021731724922050287,
+          "error_vs_pre_gate": 0.00018871485223568074,
+          "cross_ear_ratios": [
+            0.4692254553761994,
+            0.47321499386202837
+          ],
+          "accepted": true
+        },
+        {
+          "name": "final_gate",
+          "repeat_error": 0.00022688284032473246,
+          "error_vs_pre_gate": 0.0002437817398689449,
+          "cross_ear_ratios": [
+            0.46922439458947396,
+            0.47321492265626536
+          ],
+          "accepted": true
+        }
+      ],
+      "qualified": true,
+      "gate_vs_fir03_diagnostic": {
+        "delay_frames": 2.6317941340837996e-06,
+        "integer_error": 0.013192957768823062,
+        "fractional_error": 0.013192957530433858,
+        "gain_vs_reference": 0.9999470019461992,
+        "fractional_gain_corrected_error": 0.01319355031199913
+      },
+      "peak": 0.004564986564218998,
+      "flags": [],
+      "endpoints_unchanged": true,
+      "heldout": [
+        {
+          "name": "heldout_noise",
+          "relative_error": 0.013939260080764434,
+          "per_ear_relative_error": [
+            0.013964078184278658,
+            0.013914239717456707
+          ],
+          "maximum_absolute_error": 6.693026677877728e-05
+        },
+        {
+          "name": "heldout_sweep",
+          "relative_error": 0.01745797572166742,
+          "per_ear_relative_error": [
+            0.016183968832184398,
+            0.019139998136075413
+          ],
+          "maximum_absolute_error": 0.00011381840226800137
+        }
+      ]
+    }
+  ],
+  "pairwise_gate_errors": [
+    {
+      "session": "thx_fir04",
+      "reference": "thx_fir03",
+      "relative_error": 0.014237193705762598
+    },
+    {
+      "session": "thx_fir05",
+      "reference": "thx_fir03",
+      "relative_error": 0.013192350434881584
+    },
+    {
+      "session": "thx_fir05",
+      "reference": "thx_fir04",
+      "relative_error": 0.011226017848290845
+    },
+    {
+      "session": "thx_fir06",
+      "reference": "thx_fir03",
+      "relative_error": 0.013192957768823062
+    },
+    {
+      "session": "thx_fir06",
+      "reference": "thx_fir04",
+      "relative_error": 0.011226544885592367
+    },
+    {
+      "session": "thx_fir06",
+      "reference": "thx_fir05",
+      "relative_error": 0.00011198506722803265
+    }
+  ],
+  "policy": "Frozen fir03 coefficients. Integer recorder alignment from initial gate only. No gain/fractional-delay/validation-specific optimization. Gate fractional fits are diagnostic only.",
+  "limits": "Same held-out corpus repeated in independent sessions; validation independent of training but not a newly randomized corpus. Predictions on failed gates are diagnostic, not qualified validation."
+}

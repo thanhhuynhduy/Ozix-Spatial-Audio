@@ -1,0 +1,275 @@
+{
+  "sha256": "eb01f518a21620f1b898d02638d2734dccf555934be72e5858c9a79ac8482e22",
+  "source_sha256": "c867baaf8116c4e9fab2fba3fcea141b30852fb90662155f645c9b35a092a37d",
+  "requested_input_channels": 2,
+  "source_mask": "0x3",
+  "alignment_frames": 15322,
+  "events": [
+    {
+      "utc": "2026-12-22T09:05:54.099Z",
+      "action": "master_off",
+      "source_seconds": 13.335164
+    },
+    {
+      "utc": "2026-12-22T09:06:12.614Z",
+      "action": "master_on_restored",
+      "source_seconds": 31.850164
+    }
+  ],
+  "periods": [
+    {
+      "period": 1,
+      "source_start_seconds": 0,
+      "state": "initial_on",
+      "error_vs_source": 0.8528261856395895,
+      "peak": 0.04449146240949631,
+      "left_burst_ear_rms": [
+        0.013194424521530643,
+        0.0065081478711671355
+      ],
+      "right_burst_ear_rms": [
+        0.006535006146910888,
+        0.013222076933382391
+      ],
+      "left_burst_opposite_peak": 0.0194719098508358,
+      "right_burst_opposite_peak": 0.01926334947347641
+    },
+    {
+      "period": 2,
+      "source_start_seconds": 5,
+      "state": "initial_on",
+      "error_vs_source": 0.8528275750789135,
+      "peak": 0.044491466134786606,
+      "left_burst_ear_rms": [
+        0.013194419247522914,
+        0.006508142156333742
+      ],
+      "right_burst_ear_rms": [
+        0.006535006140875529,
+        0.013222084480838989
+      ],
+      "left_burst_opposite_peak": 0.0194719098508358,
+      "right_burst_opposite_peak": 0.01926335133612156
+    },
+    {
+      "period": 3,
+      "source_start_seconds": 10,
+      "state": "transition_or_guard",
+      "error_vs_source": 0.8528259745384417,
+      "peak": 0.04449146240949631,
+      "left_burst_ear_rms": [
+        0.013194409271515613,
+        0.006508142159022572
+      ],
+      "right_burst_ear_rms": [
+        0.006535006142172908,
+        0.013222074539488208
+      ],
+      "left_burst_opposite_peak": 0.0194719098508358,
+      "right_burst_opposite_peak": 0.01926334947347641
+    },
+    {
+      "period": 4,
+      "source_start_seconds": 15,
+      "state": "off",
+      "error_vs_source": 0.8528263348907509,
+      "peak": 0.04449146240949631,
+      "left_burst_ear_rms": [
+        0.013194420964660432,
+        0.006508142158167795
+      ],
+      "right_burst_ear_rms": [
+        0.006535006143435649,
+        0.013222081755777878
+      ],
+      "left_burst_opposite_peak": 0.0194719098508358,
+      "right_burst_opposite_peak": 0.01926335133612156
+    },
+    {
+      "period": 5,
+      "source_start_seconds": 20,
+      "state": "off",
+      "error_vs_source": 0.8528278247484659,
+      "peak": 0.04449266567826271,
+      "left_burst_ear_rms": [
+        0.013194419894908818,
+        0.006508142158854115
+      ],
+      "right_burst_ear_rms": [
+        0.006535006130668797,
+        0.013222083691214411
+      ],
+      "left_burst_opposite_peak": 0.0194719098508358,
+      "right_burst_opposite_peak": 0.01926334947347641
+    },
+    {
+      "period": 6,
+      "source_start_seconds": 25,
+      "state": "off",
+      "error_vs_source": 0.8528260858856859,
+      "peak": 0.044491466134786606,
+      "left_burst_ear_rms": [
+        0.01319440669075112,
+        0.006508142165954837
+      ],
+      "right_burst_ear_rms": [
+        0.006535006140287669,
+        0.013222072294044634
+      ],
+      "left_burst_opposite_peak": 0.01947190798819065,
+      "right_burst_opposite_peak": 0.01926334947347641
+    },
+    {
+      "period": 7,
+      "source_start_seconds": 30,
+      "state": "transition_or_guard",
+      "error_vs_source": 2.3309027624558647,
+      "peak": 0.9850465059280396,
+      "left_burst_ear_rms": [
+        0.013124431726944724,
+        0.0064698363115745505
+      ],
+      "right_burst_ear_rms": [
+        0.013765434540960294,
+        0.029169430689768985
+      ],
+      "left_burst_opposite_peak": 0.01947190798819065,
+      "right_burst_opposite_peak": 0.037821006029844284
+    },
+    {
+      "period": 8,
+      "source_start_seconds": 35,
+      "state": "restored_on",
+      "error_vs_source": 1.5468997068981865,
+      "peak": 0.10876932740211487,
+      "left_burst_ear_rms": [
+        0.02914252130997455,
+        0.013732227001512368
+      ],
+      "right_burst_ear_rms": [
+        0.01376543520567301,
+        0.029169440410886267
+      ],
+      "left_burst_opposite_peak": 0.03922472521662712,
+      "right_burst_opposite_peak": 0.0378182977437973
+    },
+    {
+      "period": 9,
+      "source_start_seconds": 40,
+      "state": "restored_on",
+      "error_vs_source": 1.5468982045381774,
+      "peak": 0.10876964777708054,
+      "left_burst_ear_rms": [
+        0.029142503951443542,
+        0.013732225686245754
+      ],
+      "right_burst_ear_rms": [
+        0.013765429219377212,
+        0.029169430402879296
+      ],
+      "left_burst_opposite_peak": 0.039224814623594284,
+      "right_burst_opposite_peak": 0.03781697899103165
+    },
+    {
+      "period": 10,
+      "source_start_seconds": 45,
+      "state": "restored_on",
+      "error_vs_source": 1.5468995531693261,
+      "peak": 0.10876829922199249,
+      "left_burst_ear_rms": [
+        0.029142499921200004,
+        0.01373223273357539
+      ],
+      "right_burst_ear_rms": [
+        0.013765435756735651,
+        0.02916944265825439
+      ],
+      "left_burst_opposite_peak": 0.03922443464398384,
+      "right_burst_opposite_peak": 0.03781818971037865
+    },
+    {
+      "period": 11,
+      "source_start_seconds": 50,
+      "state": "restored_on",
+      "error_vs_source": 1.54689957067707,
+      "peak": 0.10877081751823425,
+      "left_burst_ear_rms": [
+        0.02914251076751963,
+        0.013732229479360102
+      ],
+      "right_burst_ear_rms": [
+        0.01376543428903322,
+        0.02916944762457423
+      ],
+      "left_burst_opposite_peak": 0.0392245277762413,
+      "right_burst_opposite_peak": 0.037819284945726395
+    },
+    {
+      "period": 12,
+      "source_start_seconds": 55,
+      "state": "restored_on",
+      "error_vs_source": 1.5468988743145002,
+      "peak": 0.10877162218093872,
+      "left_burst_ear_rms": [
+        0.02914252099063064,
+        0.013732224205976189
+      ],
+      "right_burst_ear_rms": [
+        0.013765435005170776,
+        0.029169442048041495
+      ],
+      "left_burst_opposite_peak": 0.03922287002205849,
+      "right_burst_opposite_peak": 0.0378185510635376
+    }
+  ],
+  "endpoint_snapshots_unchanged": true,
+  "statuses": [],
+  "clipping_samples": 0,
+  "state_labels_are_ui_observations_not_effective_dsp_state": true,
+  "state_groups": {
+    "initial_on": [
+      0,
+      1
+    ],
+    "off": [
+      3,
+      4,
+      5
+    ],
+    "restored_on": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "restored_on_vs_off_errors": [
+    1.2421394868206737,
+    1.2421387420646366,
+    1.2421393789010433,
+    1.242139543211974,
+    1.242139303614833
+  ],
+  "restored_on_repeat_errors": [
+    0.00023129468511236322,
+    0.0002318875334789815,
+    0.00012671857544230598,
+    0.00023351409255195976
+  ],
+  "instantaneous_stereo_matrix_control": {
+    "held_out_error": 0.8713127033557624,
+    "interpretation": "Rejecting an instantaneous matrix does not distinguish filtered crossfeed from a virtual-speaker renderer."
+  },
+  "transition_peak": {
+    "amplitude": 0.9850465059280396,
+    "source_seconds": 31.9538125,
+    "ear_index": 0,
+    "samples_above_0_25": 368
+  },
+  "limits": [
+    "State labels exclude one second around UTC UI events; transition timings are not sample-accurate.",
+    "No acoustic measurement. A null stereo transform here does not prove every app or licensed THX mode has no stereo expansion.",
+    "Source and render client request two channels; no independent driver-boundary channel-mask instrumentation."
+  ]
+}

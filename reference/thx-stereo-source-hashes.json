@@ -1,0 +1,54 @@
+[
+  {
+    "file": "reference/scripts/analyze_route.py",
+    "sha256": "c52e0568e9272b20fafcc2fa2d0e7e84f92e14cf4e3ba2525bdbab728aadd473"
+  },
+  {
+    "file": "reference/scripts/analyze_state_train.py",
+    "sha256": "435fb54b1ded05cedc82138ee0a1fd0870aa75a9b686092e9acabd504505fa7a"
+  },
+  {
+    "file": "reference/scripts/analyze_thx.py",
+    "sha256": "c08b2f79dac8bc0457d7dbd7dc884226a593379d829a280831ac958f16668ad9"
+  },
+  {
+    "file": "reference/scripts/analyze_thx_activation.py",
+    "sha256": "fe73bab7d7877daa541fbde2de2d0d2fcf5fa2712226674bd5b9d57dde5b7cff"
+  },
+  {
+    "file": "reference/scripts/analyze_thx_stereo_toggle.py",
+    "sha256": "72e94d347a57f5bb310fcdb8f820f37f8848879c4477e362b31687af82458144"
+  },
+  {
+    "file": "reference/scripts/compare_state_streams.py",
+    "sha256": "881e562bd049d5be268b772cfbbc890ad8ab8c4b6d785e81a891c19fbb82cc2e"
+  },
+  {
+    "file": "reference/scripts/inspect_environment.py",
+    "sha256": "fbccea5be60b2a5d82097063ead4c0ec85d6f5c64e42709dec112059be46f404"
+  },
+  {
+    "file": "reference/scripts/investigate_repeatability.py",
+    "sha256": "ac547a2b2de27b6e2eb0598ec0d57b74869bde6bb2a25aa2bdc1bb949cd85066"
+  },
+  {
+    "file": "reference/scripts/isolate_session_state.py",
+    "sha256": "d367b98006077754a14616cd0e6a38644eeaab5d090838bed4d5a13ce3ffda07"
+  },
+  {
+    "file": "reference/scripts/route_probe.py",
+    "sha256": "dc0dbae3a3764a9cfbac8c7aef6801934338233bab81a6438164b09dd62071c4"
+  },
+  {
+    "file": "reference/scripts/validate_timing_analysis.py",
+    "sha256": "5649175ff0af70169bc91bfd047cedeeba6e41524a46330538d5f395d1b4eb99"
+  },
+  {
+    "file": "reference/thx-stereo-findings.md",
+    "sha256": "f8b946c328dcf9862c9808a55e1eb21498d9934c037ba9f8482b6d4e56e07021"
+  },
+  {
+    "file": "reference/thx-findings.md",
+    "sha256": "0379a3ffb443150e8e2cbc1be568241f2db3ed1f8d691304946598c35e3afdb1"
+  }
+]

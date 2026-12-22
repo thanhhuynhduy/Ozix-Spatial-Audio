@@ -1,0 +1,59 @@
+{
+  "profile": "thx_hammerhead",
+  "label": "THX Hammerhead V3 8ch (measured)",
+  "source_model": "reference/models/thx_8ch_fir02_8x2.npz",
+  "source_model_sha256": "4dbf8061554c2e4328be3e3cb62ff67e9a0a4102ce54efcda9b9a6b22c2b6492",
+  "notes": "Measured digital loopback IR from THX Spatial Audio 2.0.1.21 with wired Razer Hammerhead V3 (1532:058c). LFE is +21.97 dB louder than the BlackShark V3 X reference; SL/SR are wider (ITD +/-23 vs +/-13 frames).",
+  "sample_rate": 48000,
+  "channels": 8,
+  "channels_by_index": [
+    {
+      "index": 0,
+      "pipewire_position": "FL",
+      "ir_file": "ir_thx_hammerhead/FL.wav",
+      "ir_sha256": "fc8ff0d90689433b1853f4173ff54a86c6d65167c448d8f696d305a3061d58f6"
+    },
+    {
+      "index": 1,
+      "pipewire_position": "FR",
+      "ir_file": "ir_thx_hammerhead/FR.wav",
+      "ir_sha256": "02004f20bdeef40047d82d8160ee158385d098fa662a3b790f82ad96859aee21"
+    },
+    {
+      "index": 2,
+      "pipewire_position": "FC",
+      "ir_file": "ir_thx_hammerhead/FC.wav",
+      "ir_sha256": "2e446a8e1ac7ec1d6a046589fbc8fb515ff5452b73a8b3f9c878dddbe4d7443d"
+    },
+    {
+      "index": 3,
+      "pipewire_position": "LFE",
+      "ir_file": "ir_thx_hammerhead/LFE.wav",
+      "ir_sha256": "91ef402a6373cd35a01f48cc15364fb77993a041ef3bc6ea8be28ad3b8c44628"
+    },
+    {
+      "index": 4,
+      "pipewire_position": "RL",
+      "ir_file": "ir_thx_hammerhead/BL.wav",
+      "ir_sha256": "3da92af6353b6e718389a6fab33621a1ec85acaaaea036e23884b7dbf371700f"
+    },
+    {
+      "index": 5,
+      "pipewire_position": "RR",
+      "ir_file": "ir_thx_hammerhead/BR.wav",
+      "ir_sha256": "c2550f581abb0d7e9dbeac45761585477c059fed0ff774dcccf6e93a3043c9f9"
+    },
+    {
+      "index": 6,
+      "pipewire_position": "SL",
+      "ir_file": "ir_thx_hammerhead/SL.wav",
+      "ir_sha256": "a163c4d0462901494738424a5ff1977eaa726b59e25396070295011ffb9509a6"
+    },
+    {
+      "index": 7,
+      "pipewire_position": "SR",
+      "ir_file": "ir_thx_hammerhead/SR.wav",
+      "ir_sha256": "6db2749c878ddd62a93c7b85fdfc5a54cedd965d7a7b5f90e871207802deef97"
+    }
+  ]
+}

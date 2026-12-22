@@ -1,0 +1,27 @@
+﻿{
+    "utc":  "2026-12-22T09:00:27.4417404Z",
+    "os":  {
+               "Caption":  "Microsoft Windows 11 Pro",
+               "Version":  "10.0.26200",
+               "BuildNumber":  "26200",
+               "OSArchitecture":  "64-bit"
+           },
+    "software":  [
+                     {
+                         "DisplayName":  "THX Spatial Audio",
+                         "DisplayVersion":  "2.0.1.21"
+                     }
+                 ],
+    "drivers":  [
+                    {
+                        "DeviceName":  "THX Spatial",
+                        "DriverVersion":  "21.13.12.850",
+                        "DriverProviderName":  "Razer"
+                    },
+                    {
+                        "DeviceName":  "Razer Hammerhead V3 Wired Earbuds - LWI Wizard",
+                        "DriverVersion":  "2.3.0.809",
+                        "DriverProviderName":  "Razer Inc"
+                    }
+                ]
+}

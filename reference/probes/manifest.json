@@ -1,0 +1,20 @@
+{
+  "id": "route_lr_seed1532058",
+  "seed": 1532058,
+  "sha256": "44212d66e3e447dd8192a535966f28c35a4af041a2b00992a7332766f726dd84",
+  "rate": 48000,
+  "format": "float32",
+  "mask": "0x63f",
+  "channel_order": [
+    "FL",
+    "FR",
+    "FC",
+    "LFE",
+    "BL",
+    "BR",
+    "SL",
+    "SR"
+  ],
+  "purpose": "Preliminary route gate only; not the full spec corpus",
+  "peak_dbfs": -30
+}

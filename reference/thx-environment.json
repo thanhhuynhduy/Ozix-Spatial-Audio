@@ -1,0 +1,89 @@
+{
+  "utc": "2026-12-22T09:04:25.577130+00:00",
+  "system": {
+    "utc": "2026-12-22T09:00:27.4417404Z",
+    "os": {
+      "Caption": "Microsoft Windows 11 Pro",
+      "Version": "10.0.26200",
+      "BuildNumber": "26200",
+      "OSArchitecture": "64-bit"
+    },
+    "software": [
+      {
+        "DisplayName": "THX Spatial Audio",
+        "DisplayVersion": "2.0.1.21"
+      }
+    ],
+    "drivers": [
+      {
+        "DeviceName": "THX Spatial",
+        "DriverVersion": "21.13.12.850",
+        "DriverProviderName": "Razer"
+      },
+      {
+        "DeviceName": "Razer Hammerhead V3 Wired Earbuds - LWI Wizard",
+        "DriverVersion": "2.3.0.809",
+        "DriverProviderName": "Razer Inc"
+      }
+    ]
+  },
+  "razer_app_name": "THX Spatial Audio",
+  "razer_app_version": "2.0.1.21",
+  "license_or_trial_state": "Unverified; UI counter displays 15",
+  "headset_model": "Razer Hammerhead V3",
+  "usb_vid_pid": "1532:058C",
+  "dac_firmware": null,
+  "usb_connection": "USB-A to USB-C female adapter; user confirmed previously; model unknown",
+  "render_endpoint": "Speakers (THX Spatial)",
+  "capture_endpoint": "Headphones (Razer Hammerhead V3) [Loopback]",
+  "endpoints": [
+    {
+      "name": "Speakers (THX Spatial)",
+      "id": "{0.0.0.00000000}.{0a093511-57ae-41ad-943a-0c928e2b4e9a}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.918092727661133,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.313016891479492,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "eq": "Default restored after temporary Music test",
+  "virtual_speakers": "Positions unchanged; gain fields 0; distance restored to 53",
+  "mic_controls": "Not measured; no microphone streams opened",
+  "system_volume": "See endpoint snapshots; not changed by scripts",
+  "app_volume": "Not independently logged",
+  "razer_volume": "No separate volume control changed",
+  "razer_mode": "Master on; Python explicitly assigned THX Spatial Audio",
+  "capture_qualification": "Physical loopback verified post-EQ and post-spatial after live master toggle; initial UI-on captures were downmix only",
+  "driver_and_capture_tools": {
+    "Razer device setup wizard": "2.3.0.809 (not DAC firmware)",
+    "python": "3.15.2",
+    "PyAudioWPatch": "0.2.12.9",
+    "numpy": "2.5.5",
+    "pycaw": "20260927",
+    "comtypes": "1.5.0",
+    "PortAudio": "19.7.0-devel",
+    "THX Spatial driver": "21.13.12.850"
+  }
+}

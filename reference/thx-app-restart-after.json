@@ -1,0 +1,44 @@
+﻿[
+    {
+        "Name":  "RZTHXService.exe",
+        "ProcessId":  16012,
+        "CreationDate":  "\/Date(1797929475863)\/",
+        "ExecutablePath":  null
+    },
+    {
+        "Name":  "RZTHXHelper.exe",
+        "ProcessId":  16608,
+        "CreationDate":  "\/Date(1797929477232)\/",
+        "ExecutablePath":  "C:\\WINDOWS\\system32\\RZTHXHelper.exe"
+    },
+    {
+        "Name":  "rzappengine.exe",
+        "ProcessId":  11048,
+        "CreationDate":  "\/Date(1797932469351)\/",
+        "ExecutablePath":  "C:\\Program Files\\Razer\\RzAppEngine\\rzappengine.exe"
+    },
+    {
+        "Name":  "rzappengine.exe",
+        "ProcessId":  10176,
+        "CreationDate":  "\/Date(1797932469487)\/",
+        "ExecutablePath":  "C:\\Program Files\\Razer\\RzAppEngine\\rzappengine.exe"
+    },
+    {
+        "Name":  "rzappengine.exe",
+        "ProcessId":  15172,
+        "CreationDate":  "\/Date(1797932469571)\/",
+        "ExecutablePath":  "C:\\Program Files\\Razer\\RzAppEngine\\rzappengine.exe"
+    },
+    {
+        "Name":  "rzappengine.exe",
+        "ProcessId":  10108,
+        "CreationDate":  "\/Date(1797932469576)\/",
+        "ExecutablePath":  "C:\\Program Files\\Razer\\RzAppEngine\\rzappengine.exe"
+    },
+    {
+        "Name":  "rzappengine.exe",
+        "ProcessId":  8496,
+        "CreationDate":  "\/Date(1797932470824)\/",
+        "ExecutablePath":  "C:\\Program Files\\Razer\\RzAppEngine\\rzappengine.exe"
+    }
+]

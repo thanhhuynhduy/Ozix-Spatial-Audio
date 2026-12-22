@@ -1,0 +1,105 @@
+{
+  "before": [
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -23.625,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Speakers (7.1 Surround Sound)",
+      "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -24.302555084228516,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "after": [
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -23.625,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Speakers (7.1 Surround Sound)",
+      "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -24.302555084228516,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "flags": [],
+  "comparisons": {
+    "reopen_capture_only": {
+      "delay_frames": 2.748132792691963e-07,
+      "integer_error": 0.00028589461988833925,
+      "fractional_error": 0.00028589444097848764,
+      "gain_vs_reference": 0.9999998706454291,
+      "fractional_gain_corrected_error": 0.000285894448696633
+    },
+    "reopen_render_only": {
+      "delay_frames": -2.91006775345484e-06,
+      "integer_error": 0.01860128446062246,
+      "fractional_error": 0.01860128417375204,
+      "gain_vs_reference": 0.9999494858277405,
+      "fractional_gain_corrected_error": 0.018602155257244762
+    }
+  },
+  "alignment": {
+    "isolate_capture_1": {
+      "source_period_start": 1402,
+      "analysis_start": 246202,
+      "analysis_end": 476602
+    },
+    "isolate_capture_2": {
+      "source_period_start": 192922,
+      "analysis_start": 197722,
+      "analysis_end": 428122
+    },
+    "isolate_render_1": {
+      "source_period_start": 1882,
+      "analysis_start": 246682,
+      "analysis_end": 477082
+    },
+    "isolate_render_2": {
+      "source_period_start": 1882,
+      "analysis_start": 246682,
+      "analysis_end": 477082
+    }
+  }
+}

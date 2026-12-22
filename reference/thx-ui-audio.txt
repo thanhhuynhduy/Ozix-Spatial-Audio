@@ -1,0 +1,58 @@
+Window: "THX SPATIAL AUDIO - Razer AppEngine", App: rzappengine.exe.
+	0 pane THX SPATIAL AUDIO - Razer AppEngine Secondary Actions: Raise
+		1 document THX SPATIAL AUDIO Value: https://apps.razer.com/sophie/ ID: 1931531760
+			2 text AUDIO
+			3 text EQ
+			4 text CALIBRATION
+			5 text DEMO
+			62 text 15
+			88 text THX SPATIAL AUDIO
+			89 text OUTPUT DEVICE
+			90 text Razer Hammerhead V3 (Headphones)
+			91 text Open Windows Sound Properties
+			92 text SPATIALIZATION MODES
+			93 text THX Spatial Audio
+			94 text -
+			95 text 
+			96 text accurate positional audio with 8 virtual speakers.
+			97 text Game Profile
+			98 text -
+			99 text 
+			100 text custom-tuned audio settings that optimize your audio experience for an ever-growing list of games.
+			101 text 
+			102 text Learn More
+			103 text Stereo
+			104 text -
+			105 text 
+			106 text native sound without any processing.
+			107 text TEST STEREO
+			108 text TEST THX SPATIAL AUDIO
+			109 text GAME PROFILES & APPLICATION MIXER
+			110 text Name
+			111 text Output
+			112 image
+			113 text Python
+			114 text THX Spatial Audio
+			115 hyperlink (link) Supported Games
+			116 image THX Icon
+		35 pane (disabled)
+		36 pane Razer AppEngine
+			37 title bar
+				38 button Settings
+				39 button Minimize
+				40 button Close
+				41 menu item (disabled)
+					42 image
+					43 text (disabled)
+			44 pane
+				45 pane
+				46 pane
+					47 tab
+						48 tab item (selectable) THX SPATIAL AUDIO
+							49 text THX SPATIAL AUDIO
+							50 pane
+				51 pane
+
+Document text: ```
+AUDIO EQ CALIBRATION DEMO 15        THX SPATIAL AUDIO    OUTPUT DEVICE Razer Hammerhead V3 (Headphones)      Open Windows Sound Properties  SPATIALIZATION MODES THX Spatial Audio - accurate positional audio with 8 virtual speakers. Game Profile - custom-tuned audio settings that optimize your audio experience for an ever-growing list of games. Learn More Stereo - native sound without any processing.   TEST STEREO  TEST THX SPATIAL AUDIO  GAME PROFILES & APPLICATION MIXER  Name Output   Python THX Spatial Audio       Supported Games THX Icon
+```

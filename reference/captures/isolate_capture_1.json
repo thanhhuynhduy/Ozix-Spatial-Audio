@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-22T08:48:43.902139+00:00",
+  "sha256": "27724d07c576b89f23c273f74772f4ff59fd70ab2cc3e24c452cf9835ab79bd4",
+  "source_sha256": "44212d66e3e447dd8192a535966f28c35a4af041a2b00992a7332766f726dd84",
+  "rate": 48000,
+  "format": "float32",
+  "channel_mask": "0x3",
+  "frames": 528000,
+  "peak": 0.07074935734272003,
+  "clipping_samples": 0,
+  "flags_entire_experiment": [],
+  "render": {
+    "index": 18,
+    "structVersion": 2,
+    "name": "Speakers (7.1 Surround Sound)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "surround": "UI verified enabled; unchanged",
+  "endpoints_before": [
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -23.625,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Speakers (7.1 Surround Sound)",
+      "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -24.302555084228516,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "endpoints_after": [
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -23.625,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Speakers (7.1 Surround Sound)",
+      "id": "{0.0.0.00000000}.{91bdb591-dbc9-4b4e-bf36-d57a5518558d}",
+      "volume_scalar": 0.20068992674350739,
+      "volume_db": -24.302555084228516,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ]
+}

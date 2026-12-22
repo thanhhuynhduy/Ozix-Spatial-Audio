@@ -1,0 +1,16 @@
+{
+  "id": "route_lr_seed1532058_repeat8_stereo_silence_level-60",
+  "seed": 1532058,
+  "repeats": 8,
+  "period_frames": 240000,
+  "sha256": "cb71b39b775d21b6cce0747a4fdd7bcdb11abcfc91a0cf5e1517d3515fe31150",
+  "rate": 48000,
+  "format": "float32",
+  "mask": "0x3",
+  "channel_order": [
+    "FL",
+    "FR"
+  ],
+  "purpose": "Preliminary route gate only; not the full spec corpus",
+  "peak_dbfs": -60.0
+}

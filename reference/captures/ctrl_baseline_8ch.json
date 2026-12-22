@@ -1,0 +1,97 @@
+{
+  "label": "baseline_8ch",
+  "mode": "8ch",
+  "utc": "2026-12-22T10:09:15.242034+00:00",
+  "channels": [
+    {
+      "channel": 0,
+      "name": "FL",
+      "left_db": -36.78571855550261,
+      "right_db": -43.302730228137946,
+      "ild_db": 6.517011672635331
+    },
+    {
+      "channel": 1,
+      "name": "FR",
+      "left_db": -43.26354132080344,
+      "right_db": -36.74523932252596,
+      "ild_db": -6.518301998277487
+    },
+    {
+      "channel": 2,
+      "name": "FC",
+      "left_db": -31.143230687110496,
+      "right_db": -31.141988901721195,
+      "ild_db": -0.0012417853893009413
+    },
+    {
+      "channel": 3,
+      "name": "LFE",
+      "left_db": -35.744199510735456,
+      "right_db": -35.74418662534929,
+      "ild_db": -1.2885386161146823e-05
+    },
+    {
+      "channel": 4,
+      "name": "RL",
+      "left_db": -37.52143292734359,
+      "right_db": -48.72975354559537,
+      "ild_db": 11.20832061825178
+    },
+    {
+      "channel": 5,
+      "name": "RR",
+      "left_db": -48.74029137645401,
+      "right_db": -37.48340690310091,
+      "ild_db": -11.256884473353102
+    },
+    {
+      "channel": 6,
+      "name": "SL",
+      "left_db": -36.96742189280944,
+      "right_db": -48.400379931207276,
+      "ild_db": 11.432958038397839
+    },
+    {
+      "channel": 7,
+      "name": "SR",
+      "left_db": -48.42987729563547,
+      "right_db": -36.939551310379464,
+      "ild_db": -11.490325985256016
+    }
+  ],
+  "offset_frames": 1403,
+  "sha256": "ec3d90c62f3def69e7a4254e1baed51b70913538e7a527a85b89da3dc96683da",
+  "peak": 0.0831456333398819,
+  "clipping_samples": 0,
+  "flags": [],
+  "endpoints_unchanged": true,
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  }
+}

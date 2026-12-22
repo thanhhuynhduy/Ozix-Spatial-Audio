@@ -1,0 +1,77 @@
+{
+  "label": "baseline_dyn",
+  "mode": "dynamics",
+  "utc": "2026-12-22T10:09:08.085611+00:00",
+  "level_steps": [
+    {
+      "level_dbfs": -60.0,
+      "in_rms_db": -64.77556945469563,
+      "out_rms_db": -59.83992594316359,
+      "gain_db": 4.935643511532035
+    },
+    {
+      "level_dbfs": -48.0,
+      "in_rms_db": -52.76420954635554,
+      "out_rms_db": -47.809867452080596,
+      "gain_db": 4.954342094274946
+    },
+    {
+      "level_dbfs": -36.0,
+      "in_rms_db": -40.769464257565076,
+      "out_rms_db": -35.92350009585341,
+      "gain_db": 4.845964161711665
+    },
+    {
+      "level_dbfs": -36.0,
+      "in_rms_db": -40.78884080630129,
+      "out_rms_db": -35.84046853738524,
+      "gain_db": 4.948372268916048
+    }
+  ],
+  "band_db": {
+    "31": 12.179205729829029,
+    "62": 10.517334223261708,
+    "125": 11.57736178496123,
+    "250": 11.482232758960063,
+    "500": 11.131380658645336,
+    "1000": 11.260036836450931,
+    "2000": 14.691654398246019,
+    "4000": 14.866531924896687,
+    "8000": 9.724548113305321,
+    "16000": 4.922872372529092
+  },
+  "offset_frames": 1403,
+  "sha256": "386db925405bb534587cb53ecb619f747555967d2cefa7a08b27e0761f897a22",
+  "peak": 0.06637667119503021,
+  "clipping_samples": 0,
+  "flags": [],
+  "endpoints_unchanged": true,
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  }
+}

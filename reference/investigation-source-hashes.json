@@ -1,0 +1,38 @@
+[
+  {
+    "file": "reference/scripts/analyze_route.py",
+    "sha256": "c52e0568e9272b20fafcc2fa2d0e7e84f92e14cf4e3ba2525bdbab728aadd473"
+  },
+  {
+    "file": "reference/scripts/analyze_state_train.py",
+    "sha256": "79b5dfdf4c9d8692fe3222c8e9c61073ce89a8afdc284cbab1462a0452ba24b7"
+  },
+  {
+    "file": "reference/scripts/compare_state_streams.py",
+    "sha256": "881e562bd049d5be268b772cfbbc890ad8ab8c4b6d785e81a891c19fbb82cc2e"
+  },
+  {
+    "file": "reference/scripts/inspect_environment.py",
+    "sha256": "e9f405fbc92a12fa6367b48619f3df9484aff0d367bc0486e9a50207389e1b8f"
+  },
+  {
+    "file": "reference/scripts/investigate_repeatability.py",
+    "sha256": "ac547a2b2de27b6e2eb0598ec0d57b74869bde6bb2a25aa2bdc1bb949cd85066"
+  },
+  {
+    "file": "reference/scripts/isolate_session_state.py",
+    "sha256": "d367b98006077754a14616cd0e6a38644eeaab5d090838bed4d5a13ce3ffda07"
+  },
+  {
+    "file": "reference/scripts/route_probe.py",
+    "sha256": "196f27e0c5ce3b1ce786ec7c6fa57982406d3d85c8dcd54a484e1aa14e4b5bcf"
+  },
+  {
+    "file": "reference/scripts/validate_timing_analysis.py",
+    "sha256": "5649175ff0af70169bc91bfd047cedeeba6e41524a46330538d5f395d1b4eb99"
+  },
+  {
+    "file": "reference/repeatability-findings.md",
+    "sha256": "d3882ee14f9d5cc39bf4d8ebc255564f49330b4ecee8cfa47517ff9854ce5d8e"
+  }
+]

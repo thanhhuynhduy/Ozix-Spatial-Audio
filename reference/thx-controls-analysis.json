@@ -1,0 +1,127 @@
+{
+  "captures": {
+    "thx_stereo_live1": {
+      "sha256": "eb01f518a21620f1b898d02638d2734dccf555934be72e5858c9a79ac8482e22",
+      "source_sha256": "c867baaf8116c4e9fab2fba3fcea141b30852fb90662155f645c9b35a092a37d",
+      "source_peak": 0.03162277117371559,
+      "capture_peak": 0.9850465059280396,
+      "peak_ear": 0,
+      "peak_capture_seconds": 32.273020833333334,
+      "alignment_frames": 15322,
+      "peak_source_seconds": 31.9538125,
+      "samples_above_0_25": 368,
+      "exact_absolute_peak_sample_count": 14,
+      "longest_exact_absolute_peak_run_per_ear": [
+        14,
+        0
+      ],
+      "peak_per_ear": [
+        0.9850465059280396,
+        0.1073446124792099
+      ],
+      "clipping_samples_at_unity": 0,
+      "status_flags": [],
+      "endpoints_unchanged": true,
+      "period_peaks": [
+        0.04449146240949631,
+        0.044491466134786606,
+        0.04449146240949631,
+        0.04449146240949631,
+        0.04449266567826271,
+        0.044491466134786606,
+        0.9850465059280396,
+        0.10876932740211487,
+        0.10876964777708054,
+        0.10876829922199249,
+        0.10877081751823425,
+        0.10877162218093872
+      ]
+    },
+    "thx_silence_toggle1": {
+      "sha256": "4f25fecd8d39f409935d7f6cf47ceed2c0d6ebb6ebac0c2ecb5de9c5c459344a",
+      "source_sha256": "cb71b39b775d21b6cce0747a4fdd7bcdb11abcfc91a0cf5e1517d3515fe31150",
+      "source_peak": 0.0,
+      "capture_peak": 5.345386398403207e-06,
+      "peak_ear": 0,
+      "peak_capture_seconds": 39.606625,
+      "alignment_frames": null,
+      "peak_source_seconds": null,
+      "samples_above_0_25": 0,
+      "exact_absolute_peak_sample_count": 1,
+      "longest_exact_absolute_peak_run_per_ear": [
+        1,
+        0
+      ],
+      "peak_per_ear": [
+        5.345386398403207e-06,
+        5.312610937835416e-06
+      ],
+      "clipping_samples_at_unity": 0,
+      "status_flags": [],
+      "endpoints_unchanged": true
+    },
+    "thx_low_toggle1": {
+      "sha256": "5dbeca7e2053f88648a5884f659fb372e0d44754e3fd209a024c23e905db777d",
+      "source_sha256": "ddf29ba5ead125282c988bcc01261dbf8e266bb6f4cf19bb8a2246e390b84612",
+      "source_peak": 0.0009999998146668077,
+      "capture_peak": 0.030129078775644302,
+      "peak_ear": 0,
+      "peak_capture_seconds": 31.313604166666668,
+      "alignment_frames": 15802,
+      "peak_source_seconds": 30.984395833333334,
+      "samples_above_0_25": 0,
+      "exact_absolute_peak_sample_count": 1,
+      "longest_exact_absolute_peak_run_per_ear": [
+        1,
+        0
+      ],
+      "peak_per_ear": [
+        0.030129078775644302,
+        0.003398967208340764
+      ],
+      "clipping_samples_at_unity": 0,
+      "status_flags": [],
+      "endpoints_unchanged": true,
+      "period_peaks": [
+        0.001411535544320941,
+        0.00141155906021595,
+        0.0014115588273853064,
+        0.0014115588273853064,
+        0.0014115981757640839,
+        0.0009999998146668077,
+        0.030129078775644302,
+        0.0034333865623921156,
+        0.003433370962738991,
+        0.003433415200561285,
+        0.0034333406947553158,
+        0.00343323964625597
+      ]
+    }
+  },
+  "events": [
+    {
+      "utc": "2026-12-22T09:10:53.133Z",
+      "action": "master_off",
+      "capture": "thx_silence_toggle1"
+    },
+    {
+      "utc": "2026-12-22T09:11:13.898Z",
+      "action": "master_on_restored",
+      "capture": "thx_silence_toggle1"
+    },
+    {
+      "utc": "2026-12-22T09:11:56.397Z",
+      "action": "master_off",
+      "capture": "thx_low_toggle1"
+    },
+    {
+      "utc": "2026-12-22T09:12:02.680Z",
+      "action": "master_on_restored",
+      "capture": "thx_low_toggle1"
+    }
+  ],
+  "limits": [
+    "One silence control and one low-level toggle sequence; not matched state or sample-accurate switch-phase repetitions.",
+    "Repeated peak plateaus suggest saturation but do not identify a limiter or internal numeric cause."
+  ]
+}

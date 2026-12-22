@@ -1,0 +1,302 @@
+{
+  "utc": "2026-12-22T10:01:14.391336+00:00",
+  "sha256": "dee26af77385aed7565b0287fcf1014d5dc5858b4f2b3ff1a8bc8301eae2ff0e",
+  "source_file": "thx_8ch_fir01_source.wav",
+  "source_sha256": "f37538876d2207e5724cbcb7a4c5cd3f5ea1f1ded51d4741129913535d08a858",
+  "rate": 48000,
+  "format": "float32",
+  "channel_mask": "0x63f",
+  "channel_names": [
+    "FL",
+    "FR",
+    "FC",
+    "LFE",
+    "RL",
+    "RR",
+    "SL",
+    "SR"
+  ],
+  "requested_input_channels": 8,
+  "source_peak": 0.0010000000474974513,
+  "peak": 0.04894230514764786,
+  "clipping_samples": 0,
+  "flags": [],
+  "render": {
+    "index": 16,
+    "structVersion": 2,
+    "name": "Speakers (THX Spatial)",
+    "hostApi": 2,
+    "maxInputChannels": 0,
+    "maxOutputChannels": 8,
+    "defaultLowInputLatency": 0.0,
+    "defaultLowOutputLatency": 0.003,
+    "defaultHighInputLatency": 0.0,
+    "defaultHighOutputLatency": 0.01,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  },
+  "capture": {
+    "index": 23,
+    "structVersion": 2,
+    "name": "Headphones (Razer Hammerhead V3) [Loopback]",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": true
+  },
+  "endpoints_before": [
+    {
+      "name": "Speakers (THX Spatial)",
+      "id": "{0.0.0.00000000}.{0a093511-57ae-41ad-943a-0c928e2b4e9a}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.918092727661133,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.313016891479492,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "endpoints_after": [
+    {
+      "name": "Speakers (THX Spatial)",
+      "id": "{0.0.0.00000000}.{0a093511-57ae-41ad-943a-0c928e2b4e9a}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.918092727661133,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 8,
+        "bits": 16,
+        "channel_mask": "0x63f",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    },
+    {
+      "name": "Headphones (Razer Hammerhead V3)",
+      "id": "{0.0.0.00000000}.{3264b65d-923d-4e5f-8f54-56560837141d}",
+      "volume_scalar": 0.2199999988079071,
+      "volume_db": -22.313016891479492,
+      "mute": false,
+      "registry_endpoint_format": {
+        "rate": 48000,
+        "channels": 2,
+        "bits": 16,
+        "channel_mask": "0x3",
+        "subformat_tag": 1,
+        "note": "Registry shared format; capture client uses float32 conversion"
+      }
+    }
+  ],
+  "initial_qualification": {
+    "phase": "qualification",
+    "gate": {
+      "accepted": true,
+      "repeat_errors": [
+        0.00023147395404521376,
+        0.0002110092027578503
+      ],
+      "cross_ear_ratios": [
+        0.4540165066719055,
+        0.4547148644924164
+      ],
+      "lfe_to_fl_ratio": 1.0076043605804443,
+      "offset": 142523,
+      "thresholds": {
+        "minimum_cross_ear_ratio": 0.03,
+        "minimum_lfe_to_fl_ratio": 0.01,
+        "maximum_repeat_error": 0.005,
+        "maximum_peak": 0.05
+      }
+    },
+    "flags": []
+  },
+  "schedule_start_output_frame": 1302720,
+  "segments": [
+    {
+      "name": "pre_gate",
+      "start": 0,
+      "frames": 864000,
+      "period": 288000
+    },
+    {
+      "name": "settle_before_train",
+      "start": 864000,
+      "frames": 48000
+    },
+    {
+      "name": "train_0",
+      "start": 912000,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 0,
+      "channel_name": "FL"
+    },
+    {
+      "name": "train_tail_0",
+      "start": 1219200,
+      "frames": 24000
+    },
+    {
+      "name": "train_1",
+      "start": 1243200,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 1,
+      "channel_name": "FR"
+    },
+    {
+      "name": "train_tail_1",
+      "start": 1550400,
+      "frames": 24000
+    },
+    {
+      "name": "train_2",
+      "start": 1574400,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 2,
+      "channel_name": "FC"
+    },
+    {
+      "name": "train_tail_2",
+      "start": 1881600,
+      "frames": 24000
+    },
+    {
+      "name": "train_3",
+      "start": 1905600,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 3,
+      "channel_name": "LFE"
+    },
+    {
+      "name": "train_tail_3",
+      "start": 2212800,
+      "frames": 24000
+    },
+    {
+      "name": "train_4",
+      "start": 2236800,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 4,
+      "channel_name": "RL"
+    },
+    {
+      "name": "train_tail_4",
+      "start": 2544000,
+      "frames": 24000
+    },
+    {
+      "name": "train_5",
+      "start": 2568000,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 5,
+      "channel_name": "RR"
+    },
+    {
+      "name": "train_tail_5",
+      "start": 2875200,
+      "frames": 24000
+    },
+    {
+      "name": "train_6",
+      "start": 2899200,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 6,
+      "channel_name": "SL"
+    },
+    {
+      "name": "train_tail_6",
+      "start": 3206400,
+      "frames": 24000
+    },
+    {
+      "name": "train_7",
+      "start": 3230400,
+      "frames": 307200,
+      "period": 61440,
+      "repeats": 5,
+      "input_channel": 7,
+      "channel_name": "SR"
+    },
+    {
+      "name": "train_tail_7",
+      "start": 3537600,
+      "frames": 24000
+    },
+    {
+      "name": "middle_gate",
+      "start": 3561600,
+      "frames": 864000,
+      "period": 288000
+    },
+    {
+      "name": "settle_before_validation",
+      "start": 4425600,
+      "frames": 48000
+    },
+    {
+      "name": "heldout_noise_8ch",
+      "start": 4473600,
+      "frames": 240000,
+      "seed": 990183
+    },
+    {
+      "name": "heldout_sweep_8ch",
+      "start": 4713600,
+      "frames": 240000
+    },
+    {
+      "name": "final_gate",
+      "start": 4953600,
+      "frames": 864000,
+      "period": 288000
+    },
+    {
+      "name": "final_tail",
+      "start": 5817600,
+      "frames": 48000
+    }
+  ],
+  "warmup_frames": 0,
+  "training_seed": 73192,
+  "gate_seed": 20261223,
+  "heldout_noise_seed": 990183
+}

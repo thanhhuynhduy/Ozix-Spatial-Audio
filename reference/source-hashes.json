@@ -1,0 +1,170 @@
+﻿[
+    {
+        "file":  "teknik/Application.py",
+        "sha256":  "44db31ff2e9f36da008a540bdddfd41b726c8262d58ddb3d499f5a1616c9c5aa"
+    },
+    {
+        "file":  "teknik/CalibrationGraph.py",
+        "sha256":  "373f9cf46c451537a868073889cc9eca9a10b93308b3e67a12e6329c4b309a36"
+    },
+    {
+        "file":  "teknik/Device.py",
+        "sha256":  "9b0a0d47d0db840cbbd85b11dfe1a1ffab8c6f97f161b12442565b32f9edcd29"
+    },
+    {
+        "file":  "teknik/EQControl.py",
+        "sha256":  "73f34239088098614c83034809518b684f697c56c95e4d6704f27bb5c65f4062"
+    },
+    {
+        "file":  "teknik/GameCapture.py",
+        "sha256":  "61d4544f51382b3e390360c496706cbaf1f51085977618b10d455261ff3f2ddd"
+    },
+    {
+        "file":  "teknik/Graph.py",
+        "sha256":  "f09fa43bfffc575f49e43753bea6997b8b73940cabdfd929004de0fc4c2d8507"
+    },
+    {
+        "file":  "teknik/Instance.py",
+        "sha256":  "5937efbdcc38fb0386d3477e93e10edb7d3649b3f46b7092b4c75955327f7551"
+    },
+    {
+        "file":  "teknik/LabAudio.py",
+        "sha256":  "13c95ed52278322683022cc340831d09852e03866135e3f5e98cdec3e99fb113"
+    },
+    {
+        "file":  "teknik/Listen.py",
+        "sha256":  "98248cedfc0e4a022139314840d302d265a5bf791f7ba428ebc202a216854c45"
+    },
+    {
+        "file":  "teknik/Locale.py",
+        "sha256":  "975cca074ec3586d7ba626a5cd2e405702f1fa0ec85c0b9c836f5345a0c3b798"
+    },
+    {
+        "file":  "teknik/MANIFEST.json",
+        "sha256":  "fbb27410443fe92cdb1ce0517c0bb1aebd7c6b90de5317cc9134786a1c4fe924"
+    },
+    {
+        "file":  "teknik/Measure.py",
+        "sha256":  "1aaec11635969b9fb2b744fd765aee260086afc47bd14f9444abe7917bac3666"
+    },
+    {
+        "file":  "teknik/MusicEQ.py",
+        "sha256":  "caf085d174c74314381a13c68cce2da65028e09a2b21d9795906fec921faef77"
+    },
+    {
+        "file":  "teknik/NativeRoutes.py",
+        "sha256":  "e54fbbe0cedbc7bd3b1c06056a2612797f40553a60a7b28b43b46a9dfd3636e2"
+    },
+    {
+        "file":  "teknik/OutputGuard.py",
+        "sha256":  "0c5135c7a685d12e22830e1c59c05463ff2545dd0ae6c8ab0fce1162756b0d69"
+    },
+    {
+        "file":  "teknik/OutputRouting.py",
+        "sha256":  "f1e04fc14c9a56278c83cd30a31f2326edee34e85e4c7391566fd6218c0be0c5"
+    },
+    {
+        "file":  "teknik/package.json",
+        "sha256":  "7d5d46a8a8ca6c2e0bc07392709abfd432dfa5870f69e60dd0a314fa2eb6482c"
+    },
+    {
+        "file":  "teknik/QtApplication.py",
+        "sha256":  "8d9c95aa40ce21765c92b8b4e3a7c17b06022bf7efa706a445e45ee63dac3178"
+    },
+    {
+        "file":  "teknik/RollingCapture.py",
+        "sha256":  "7ffafcc6417582784e8932121bbcc5e1e4f2c772c486fdb624f52ddf9f816b13"
+    },
+    {
+        "file":  "teknik/translations.json",
+        "sha256":  "4e221dd28a93847478fdfce3b07041fd9f36d04d4c22562ba037ea3e353f34c0"
+    },
+    {
+        "file":  "teknik/Tray.py",
+        "sha256":  "19f8cd7beefb14aadcc990101f4b12bdfb61f481c3f8a1e4307ec376646d634f"
+    },
+    {
+        "file":  "teknik/UserEQ.py",
+        "sha256":  "583b4f30a13952d7161168283b11cee100c98938072eae4c3c3d399af3ef0456"
+    },
+    {
+        "file":  "teknik/model/channel-contract.json",
+        "sha256":  "c659c0faf0332a5e138cdc957ec04b0476e972b007839f9674adee98e2805539"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261221-093102-109201/session.json",
+        "sha256":  "30c977e6daf14f27d1647a0bdec83fe29ff7f61a8577f2fe68fac753c07a35e0"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261221-093409-759467/session.json",
+        "sha256":  "ea9ba6af903c2d02d1a9a10724e35e0c82c68cb0725da8c0539c0e53ee9fd8ee"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261221-093418-729874/session.json",
+        "sha256":  "81800be0ecb5a3d1d3b54870739e23980d1957e7963d6ff387155ec3150480b6"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261221-093503-670286/session.json",
+        "sha256":  "76a4736eb11e428e7092d880e95eb3c395043ed91a2e72634720a363be98a846"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261221-093808-984294/session.json",
+        "sha256":  "1c9d71c1a80232cbd6ebfe709540771521b00a54dbf0d7900e38593a8b1ff616"
+    },
+    {
+        "file":  "teknik/sessions/listen-20261222-093852-353894/session.json",
+        "sha256":  "f032032989b803431099d3e7b5cd82fcd933dcb8ab8b27a8d9d55d1be7cca114"
+    },
+    {
+        "file":  "teknik/source/ozix_limiter.c",
+        "sha256":  "a9ec2e11869e2ec0e5eb595f3913fefd92e6f572806895225939763e1d2e4edd"
+    },
+    {
+        "file":  "teknik/source/ozix_music_limiter.c",
+        "sha256":  "59325ade25913eeffa1c1a1b153ef6cb7d6977c379b91de124722ac3e6a90db4"
+    },
+    {
+        "file":  "tests/test_interface.py",
+        "sha256":  "39c87a1ab2b23d27f3c8e27d1545acf9e5804c207dabe6cf8d4c14b4f2da735d"
+    },
+    {
+        "file":  "tests/test_music.py",
+        "sha256":  "e5d76a998e6a9e9074201f72c2736dcdd9fd52ffd6ab70c36b36767523cdcbdd"
+    },
+    {
+        "file":  "tests/test_pipewire.py",
+        "sha256":  "38a9b0275c055561aeb51be53b30b09d592cd3c1e1af8517942ed9d80bb46c3f"
+    },
+    {
+        "file":  "tests/test_runtime.py",
+        "sha256":  "4392cd6e24892e4902c74121b14d874afd850d1be59172e07a62e96ea62cc1a3"
+    },
+    {
+        "file":  "run.py",
+        "sha256":  "2f1e77298103a435dcdc5238f8b36b1d4d7961f175cd352f81835672c8b49f56"
+    },
+    {
+        "file":  "build.py",
+        "sha256":  "da150ca3a2014f9f6d6b620ec77326c2092c7f1e85a1427a8df2719f8980b25f"
+    },
+    {
+        "file":  "README.md",
+        "sha256":  "68a6e44b22c194cc5ecac89610085991dfd2c04544bb7aceadaa0520f8c77db8"
+    },
+    {
+        "file":  "docs/windows-razer-reference-port-spec.md",
+        "sha256":  "c7afef557177de23d61e0f72d2938a3dbeb8bc5981303875fbc78ab0ad188dbd"
+    },
+    {
+        "file":  "reference/scripts/analyze_route.py",
+        "sha256":  "f96d57ae61a41b2aa385a774393c8d3cda5da58e5870cd254ae4953edf85a620"
+    },
+    {
+        "file":  "reference/scripts/inspect_environment.py",
+        "sha256":  "e9f405fbc92a12fa6367b48619f3df9484aff0d367bc0486e9a50207389e1b8f"
+    },
+    {
+        "file":  "reference/scripts/route_probe.py",
+        "sha256":  "29e37b09708c7cdc52b9cb0e4fa76e25e29d9ce929158a9518a93d7238f105b7"
+    }
+]

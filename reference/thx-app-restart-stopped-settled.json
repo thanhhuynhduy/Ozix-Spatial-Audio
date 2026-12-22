@@ -1,0 +1,14 @@
+﻿[
+    {
+        "Name":  "RZTHXService.exe",
+        "ProcessId":  16012,
+        "CreationDate":  "\/Date(1797929475863)\/",
+        "ExecutablePath":  null
+    },
+    {
+        "Name":  "RZTHXHelper.exe",
+        "ProcessId":  16608,
+        "CreationDate":  "\/Date(1797929477232)\/",
+        "ExecutablePath":  "C:\\WINDOWS\\system32\\RZTHXHelper.exe"
+    }
+]

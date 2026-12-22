@@ -1,0 +1,25 @@
+{
+  "label": "mic_raw",
+  "mode": "mic",
+  "utc": "2026-12-22T10:15:35.125345+00:00",
+  "sha256": "0c5d0b30af82a6cd13d3c62431bb36cdd0a826750ac88be122a2fc522f975aaf",
+  "rate": 48000,
+  "channels": 2,
+  "peak": 0.058180876076221466,
+  "rms_dbfs": -53.77692498833216,
+  "flags": [],
+  "mic": {
+    "index": 20,
+    "structVersion": 2,
+    "name": "Microphone (Razer Hammerhead V3)",
+    "hostApi": 2,
+    "maxInputChannels": 2,
+    "maxOutputChannels": 0,
+    "defaultLowInputLatency": 0.003,
+    "defaultLowOutputLatency": 0.0,
+    "defaultHighInputLatency": 0.01,
+    "defaultHighOutputLatency": 0.0,
+    "defaultSampleRate": 48000.0,
+    "isLoopbackDevice": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "capture_sha256": "b25e495b103d1fd43fe31e9b0ec00093f19ef689b318763b7cffc738679cde6f",
+  "source_sha256": "437036a199880c1db148f07c0b8d55cf7d3509dfbaa605525269e7b4adb81880",
+  "recorder_alignment_frames": -102,
+  "intentional_model_prefix_frames": 1024,
+  "gate_checks": [
+    {
+      "name": "pre_gate",
+      "repeat_error": 0.0002764579118324512,
+      "error_vs_pre_gate": 0.0,
+      "cross_ear_ratios": [
+        0.48167189183693027,
+        0.4850744850332438
+      ],
+      "accepted": true
+    },
+    {
+      "name": "middle_gate",
+      "repeat_error": 0.00024199250544121095,
+      "error_vs_pre_gate": 0.00821264808189995,
+      "cross_ear_ratios": [
+        0.48164904014589077,
+        0.48503832319628115
+      ],
+      "accepted": false
+    },
+    {
+      "name": "final_gate",
+      "repeat_error": 0.0002811585181991279,
+      "error_vs_pre_gate": 0.008215164446897846,
+      "cross_ear_ratios": [
+        0.4816470703077121,
+        0.48503868593829674
+      ],
+      "accepted": false
+    }
+  ],
+  "tap_count": 16384,
+  "sample_rate": 48000,
+  "scope": "Only this unchanged stereo session at -60 dBFS; no perceptual or universal equivalence claim.",
+  "qualified": false,
+  "frequency_boundary_policy": "DC/Nyquist unexcited; cubic smooth extrapolation from neighboring measured bins. No accuracy claim at those boundaries."
+}

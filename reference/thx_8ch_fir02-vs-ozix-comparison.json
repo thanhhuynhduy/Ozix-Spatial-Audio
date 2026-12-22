@@ -1,0 +1,150 @@
+{
+  "label": "thx_8ch_fir02",
+  "ozix_reference": "teknik/model/ir/*.wav (BlackShark V3 X)",
+  "channels": [
+    {
+      "channel": 0,
+      "name": "FL",
+      "ozix_rms": [
+        0.012209324897634193,
+        0.005790761602205983
+      ],
+      "thx_rms": [
+        0.008703982611508482,
+        0.004214063208087264
+      ],
+      "ozix_ild_db": 6.479119294882894,
+      "thx_ild_db": 6.300339385886798,
+      "ozix_itd_frames": 12,
+      "thx_itd_frames": 13,
+      "level_diff_db_100_8k": -3.7492405391742833,
+      "mean_centered_mag_rms_diff_db": 0.5040029548664139
+    },
+    {
+      "channel": 1,
+      "name": "FR",
+      "ozix_rms": [
+        0.005790774861956787,
+        0.012208825114176501
+      ],
+      "thx_rms": [
+        0.004215818135440679,
+        0.008705260550841289
+      ],
+      "ozix_ild_db": -6.4787438454284025,
+      "thx_ild_db": -6.297998129107587,
+      "ozix_itd_frames": -12,
+      "thx_itd_frames": -13,
+      "level_diff_db_100_8k": -3.7501731171364705,
+      "mean_centered_mag_rms_diff_db": 0.5023404292975008
+    },
+    {
+      "channel": 2,
+      "name": "FC",
+      "ozix_rms": [
+        0.01427045438652949,
+        0.01427057660188891
+      ],
+      "thx_rms": [
+        0.010876823500872759,
+        0.010876750127115949
+      ],
+      "ozix_ild_db": -7.438758077364747e-05,
+      "thx_ild_db": 5.8594175365498695e-05,
+      "ozix_itd_frames": 0,
+      "thx_itd_frames": 0,
+      "level_diff_db_100_8k": -3.739734253343669,
+      "mean_centered_mag_rms_diff_db": 0.5025493344868363
+    },
+    {
+      "channel": 3,
+      "name": "LFE",
+      "ozix_rms": [
+        0.0009145596122097096,
+        0.000914552918345672
+      ],
+      "thx_rms": [
+        0.011036978091452532,
+        0.011036988523049107
+      ],
+      "ozix_ild_db": 6.35741796214632e-05,
+      "thx_ild_db": -8.209462139562933e-06,
+      "ozix_itd_frames": 0,
+      "thx_itd_frames": 0,
+      "level_diff_db_100_8k": 21.967887939811128,
+      "mean_centered_mag_rms_diff_db": 11.578553671354362
+    },
+    {
+      "channel": 4,
+      "name": "RL",
+      "ozix_rms": [
+        0.011012421403424734,
+        0.0030887705853897243
+      ],
+      "thx_rms": [
+        0.00811916075571257,
+        0.002208855609110627
+      ],
+      "ozix_ild_db": 11.041943380411084,
+      "thx_ild_db": 11.306876259247273,
+      "ozix_itd_frames": 28,
+      "thx_itd_frames": 28,
+      "level_diff_db_100_8k": -3.6419090576594164,
+      "mean_centered_mag_rms_diff_db": 0.5044397140382657
+    },
+    {
+      "channel": 5,
+      "name": "RR",
+      "ozix_rms": [
+        0.0030884687651904674,
+        0.011013510956836978
+      ],
+      "thx_rms": [
+        0.0022123602737236835,
+        0.008119651009552666
+      ],
+      "ozix_ild_db": -11.043651493484859,
+      "thx_ild_db": -11.293630235863983,
+      "ozix_itd_frames": -28,
+      "thx_itd_frames": -28,
+      "level_diff_db_100_8k": -3.643110923489719,
+      "mean_centered_mag_rms_diff_db": 0.5028581427608193
+    },
+    {
+      "channel": 6,
+      "name": "SL",
+      "ozix_rms": [
+        0.009016761367540815,
+        0.003954240857620947
+      ],
+      "thx_rms": [
+        0.008801475634384945,
+        0.0022856541041560226
+      ],
+      "ozix_ild_db": 7.159749136974601,
+      "thx_ild_db": 11.710899665321747,
+      "ozix_itd_frames": 13,
+      "thx_itd_frames": 23,
+      "level_diff_db_100_8k": -2.49513434620483,
+      "mean_centered_mag_rms_diff_db": 2.4166339003001127
+    },
+    {
+      "channel": 7,
+      "name": "SR",
+      "ozix_rms": [
+        0.003954919133660386,
+        0.009017058553414099
+      ],
+      "thx_rms": [
+        0.002286991189674024,
+        0.00880290424544177
+      ],
+      "ozix_ild_db": -7.158545638743722,
+      "thx_ild_db": -11.707229724942675,
+      "ozix_itd_frames": -13,
+      "thx_itd_frames": -23,
+      "level_diff_db_100_8k": -2.4954203855105526,
+      "mean_centered_mag_rms_diff_db": 2.4159566226468967
+    }
+  ]
+}
