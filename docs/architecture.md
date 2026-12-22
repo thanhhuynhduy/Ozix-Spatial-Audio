@@ -103,16 +103,18 @@ The DSP core is deliberately simple and self-contained: **partitioned FFT convol
 2. `teknik/source/ozix_limiter.c` and `ozix_music_limiter.c` (strip the LADSPA descriptor wrapper and call the process function directly inside your audio callback).
 3. `UserEQ.py` parameter schema (`schema: 5`), RBJ peaking coefficients, THX enhancement curves, auto-headroom calculation, and distance trim curve.
 
-### Android Port Blueprint
-- **Audio I/O:** Use **Oboe** (`AAudio` backend, 48 kHz, `PerformanceMode::LowLatency`, `SharingMode::Shared`).
-- **System-wide vs App-local:**
-  - *System-wide:* implement an `AudioEffect` / `DynamicsProcessing`-style service where allowed, or capture playback via `AudioPlaybackCaptureConfiguration` (API 29+, excludes DRM/restricted apps).
-  - *In-app player:* process decoded PCM buffers directly in C++ via JNI/NDK before writing to Oboe.
-- **DSP implementation (C++17 NDK):**
-  - Partitioned uniform FFT convolution (`pffft` or `kissfft`, block size `256` or `512`) for the 16 FIR paths (8×2). Skip inactive zero channels (e.g., only run `FL`/`FR` when input is stereo — cuts CPU by **75%**!).
-  - 10 cascaded RBJ peaking biquads per ear (exact formula in `UserEQ.coefficients`), smoothing gain changes over ~10 ms to avoid zipper noise.
-  - Reuse `ozix_limiter.c` / `ozix_music_limiter.c` directly.
-- **Persistence & UI:** Store `schema: 5` JSON in `SharedPreferences` / app files dir; render the exact 3 tabs (`AUDIO`, `EQ`, `CALIBRATION`) in Jetpack Compose.
+### Android Port (Implemented in `native/ozix-dsp/` + `android/`)
+- **Targets:** Android 10+ (`minSdk = 29`, `compileSdk = 35`, `arm64-v8a` with NEON + `x86_64`).
+- **Audio I/O & Routing:**
+  - **System EQ (`SystemEqEngine.kt`):** Android `DynamicsProcessing` (API 28+) attaching via global `session 0` (when permitted), `ACTION_OPEN_AUDIO_EFFECT_CONTROL_SESSION`, and optional `DUMP`-based `dumpsys audio` polling (works on YouTube and DRM players without `MediaProjection`).
+  - **In-App Player (`Media3PlayerController.kt` + `OzixAudioProcessor.kt`):** Media3/ExoPlayer decoding mono/stereo/5.1/7.1 WAV/FLAC/MP3 with automatic `44.1 → 48 kHz` linear resampling into `ozix-dsp`.
+  - **System Capture (`PlaybackCaptureService.kt`):** API 29+ `AudioPlaybackCaptureConfiguration` pushing stereo float PCM into **Oboe** (`AAudio`, 48 kHz, `LowLatency`, `Shared`) via a lock-free SPSC ring buffer, with >3 s silence DRM warnings.
+  - **Device Monitoring (`AudioDeviceMonitor.kt`):** Dynamic detection for USB-C DAC, wired 3.5 mm, Bluetooth A2DP/LE, and speaker with auto-bypass synced across Oboe and Media3, plus USB Audio Class (`1/1`) auto-launch.
+- **DSP Core (`native/ozix-dsp/`):**
+  - Partitioned uniform overlap-save FFT convolution (`block_size = 256`, 16 × 16,384 taps) with ARM64 NEON SIMD complex MAC (`vld2q_f32` / `vmlaq_f32` / `vmlsq_f32`) and `skip_silent_channels` (75% block savings on stereo).
+  - 10 cascaded RBJ peaking biquads per ear with ~10 ms gain smoothing; Classic (`31..16k`, `Q=1.4`) and Music (`37/64..16k`, 2-octave Q).
+  - Reuses `teknik/source/ozix_limiter.c` and `ozix_music_limiter.c` directly via C shims (`classic_limiter_shim.c`, `music_limiter_shim.c`).
+- **Persistence & UI:** `schema: 5` JSON (`settings-v4.json`) in `filesDir`; Jetpack Compose 3 tabs (`AUDIO`, `EQ`, `CALIBRATION`) with retro Razer-green theme (`#FFFBF1` / `#44D62C`), custom `RetroSwitch` / `RetroSlider`, and bundled fonts (`American Captain`, `Space Grotesk`, `Space Mono`).
 
 ### iOS Port Blueprint
 - **Audio I/O:** Use **`AVAudioEngine`** (in-app) or an **Audio Unit v3 (`AUAudioUnit`)** extension (for host apps like AUM/Logic/players supporting AUv3). iOS does **not** allow third-party apps to apply system-wide EQ/virtual surround over arbitrary apps like Apple Music/Spotify without root/private APIs.

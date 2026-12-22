@@ -2,101 +2,78 @@
 
 # Ozix Spatial Audio
 
-Spatial headphone audio, measured THX 2.0.1.21 enhancements, and a 10-band equalizer for Linux, built on PipeWire.
+Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and a 10-band equalizer for **Linux (PipeWire)** and **Android 10+ (API 29+)**, powered by a shared portable **C++17 DSP core (`native/ozix-dsp/`)**.
 
-Ozix exposes a virtual 7.1 output (`blackshark.spatial.app`) and renders it to stereo headphones using a measured **THX Hammerhead V3 8-channel FIR** response model, live PipeWire EQ and enhancement filters, per-channel calibration, linked stereo peak limiting, and a clean English-only Qt settings interface.
+> **Credits:** Originally created by **[Phalcon132](https://github.com/Phalcon132/Ozix-Spatial-Audio)**. This fork adds dynamic stereo device detection on Linux, RPM packaging fixes, a standalone C++17 DSP library, and a full Android 10+ app with Poweramp-style `DynamicsProcessing` System EQ, Media3 7.1 playback, `AudioPlaybackCapture`, and a retro Razer-green UI.
 
-> **Credits:** Originally created by **[Phalcon132](https://github.com/Phalcon132/Ozix-Spatial-Audio)**. This fork focuses on English-only UX, a Razer-green visual identity, the measured wired Razer Hammerhead V3 (`1532:058c`) 8-channel IR profile, live enhancement/bypass controls, and PipeWire verification improvements.
+---
 
 ## Features
 
+### Core DSP (Shared C++17 & Linux PipeWire)
 - **8-channel FIR spatial renderer** at 48 kHz using sixteen 16,384-tap paths from the measured **THX Hammerhead V3 8ch** loopback model (`teknik/model/ir_thx_hammerhead/`).
-- **Live Spatial ON/OFF bypass** directly inside the PipeWire graph (`preMixL/R`), switching seamlessly between 7.1 virtual surround and clean stereo dry signal.
-- **Measured THX 2.0.1.21 enhancement curves** composed into the live EQ graph:
-  - **Bass Boost** (low-band lift across 31–125 Hz)
-  - **Sound Normalization** (mild loudness contour & makeup gain)
-  - **Vocal Clarity** (2 kHz presence boost with flanking dips)
-- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom saved presets (up to 30), manual preamp attenuation, output attenuation, and automatic EQ headroom (clamped cleanly to PipeWire's `[-20, +20] dB` `bq_peaking` limit).
-- **7.1 per-channel calibration** (`FL`, `FR`, `FC`, `LFE`, `RL`, `RR`, `SL`, `SR`), optional **Center Reference Boost (+4 dB)**, and **Distance** surround trim (`0..100`).
-- **Two processing engines**:
-  - **Classic (7.1 FIR)** — 10-band `Q=1.4` EQ with linked stereo look-ahead limiter (~1.65 ms delay, 0.95 ceiling).
-  - **Music candidate (experimental)** — two-octave EQ (`37/64 Hz` low bands) with streaming peak guard (222-frame delay, ±0.92 clamp).
-- **Optional headless systemd user service** toggled straight from the GUI or via `install_service.py`.
+- **Live Spatial ON/OFF bypass** switching cleanly between 7.1 virtual surround and dry stereo `FL/FR`.
+- **Measured THX 2.0.1.21 enhancement curves**: Bass Boost, Sound Normalization, and Vocal Clarity (linearly scaled by `level / 55.0`).
+- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and Auto EQ Headroom.
+- **7.1 per-channel calibration** (`FL`, `FR`, `FC`, `LFE`, `RL`, `RR`, `SL`, `SR`), **Center Reference Boost (+4 dB)**, and **Distance** surround trim (`0..100`).
+- **Two processing modes**:
+  - **Classic (7.1 FIR)** — `Q=1.4`, linked stereo look-ahead limiter (~1.65 ms delay, `0.95` ceiling).
+  - **Music Mode** — two-octave EQ (`37/64 Hz` low bands), streaming peak guard (222-frame delay, `±0.92` clamp).
 
-## Interface Tabs
+### Linux (PipeWire + Qt)
+- Virtual 7.1 sink (`blackshark.spatial.app`) routing **all default desktop audio** through Ozix.
+- **Dynamic stereo device detection** in `teknik/Device.py` (prioritizes Razer USB `1532:057d / 057c / 058c`, automatically falls back to default/USB/PCI stereo ALSA outputs).
+- Systemd user service (`ozix-spatial-audio.service`) with clean timeout handling and `.deb` / `.rpm` packaging (`packaging/build_packages.py`).
+- Fixed RPM packaging to preserve `1777` on `/opt/ozix-spatial-audio/teknik/sessions` and preserve SHA-256 binary integrity against `MANIFEST.json`.
 
-- **AUDIO** — Spatial ON/OFF bypass, Processing Engine selector, IR Response Profile info, THX enhancements (Bass Boost / Sound Normalization / Vocal Clarity), Preamp / Output Attenuation / Auto EQ Headroom, and Background Service toggle.
-- **EQ** — 10-band vertical EQ sliders, EQ enable switch, preset selector (`Default (Flat)`, `Music (THX Measured)`, and custom presets), Save As, Flat, and Delete.
-- **CALIBRATION** — Per-channel 7.1 gain sliders (`-12` to `+12 dB`), Center Reference Boost (+4 dB on `FC`), Virtual Speaker Distance Trim (`53` neutral, `0` = `+2 dB` surround, `100` = `-3 dB` surround), and Reset.
+### Android 10+ (API 29+ · Kotlin / Compose / NDK / Oboe)
+- **System EQ (All Apps, incl. DRM)** via Android `DynamicsProcessing` — supports `session 0` (when ROM permits), broadcast session tracking, and **Advanced Player Tracking (`DUMP` permission)** verified live on **YouTube** (`AudioFlinger`).
+- **In-App Media3 Player** supporting stereo, 5.1, and 7.1 WAV/FLAC/MP3 with an automatic `44.1 → 48 kHz` resampler.
+- **`AudioPlaybackCapture` Service** (Android 10+) with `MediaProjection` and DRM silence detection warnings.
+- **USB Audio Auto-Launch** (`USB_DEVICE_ATTACHED` for USB Audio Class `1/1`, not hardcoded to any vendor).
+- **Dynamic Audio Routing** (`AudioDeviceMonitor`) with automatic speaker bypass on both Oboe and Media3.
+- **Battery & Performance**: skip-silent-channels (75% fewer FFT channel blocks on stereo) and ARM64 NEON SIMD complex MAC.
+- **Retro Razer-Green UI**: neobrutalist cream paper (`#FFFBF1`) + Razer green (`#44D62C`), hard offset shadows, custom `RetroSwitch` & hardware-fader `RetroSlider`, bundled `American Captain` + `Space Grotesk` + `Space Mono` fonts, and Ozix launcher icons.
 
-## Requirements
+---
 
-- x86-64 Linux with glibc, PipeWire, and PulseAudio compatibility (`pipewire-pulse`).
-- Python 3.11+, `PySide6` (`QtWidgets`), and a C compiler (`cc`).
-- Required CLI tools on `PATH`:
+## Quick Start
 
-```text
-pipewire  pactl  pacat  pw-dump  pw-cli  pw-metadata
-```
-
-Optional tools: `parec` (for diagnostics/loopback checks) and `amixer` (for hardware PCM logging).
-
-## Build and Run
-
+### Linux
 ```sh
-# 1. Build the C LADSPA limiters and generate runtime manifests
 python3 -B build.py
-
-# 2. Verify package files
 python3 -B run.py --check-files
-
-# 3. Install PySide6 if not installed globally
-python3 -m venv .venv
-.venv/bin/pip install PySide6-Essentials
-
-# 4. Launch the Qt GUI
 .venv/bin/python -B run.py
 ```
 
-Click **Start Engine**, then select **Ozix Spatial Audio** in your desktop sound settings (or route specific apps to it). Start at a comfortable listening level—note that the measured THX Hammerhead V3 `LFE` response is louder than older reference models.
-
-### Headless & Analog Setup
-
-- **Headless user service (USB headset):**
-  ```sh
-  python3 -B install_service.py
-  ```
-  Installs to `~/.local/share/ozix-spatial-audio` and enables `ozix-spatial-audio.service`.
-- **3.5 mm PCI analog headset:**
-  ```sh
-  python3 -B setup_analog.py
-  python3 -B setup_analog.py --sink <SINK_NAME>
-  ```
-- **Desktop launcher / tray install:**
-  ```sh
-  python3 -B install.py
-  ```
-
-## Supported Devices
-
-Auto-detection accepts Razer USB stereo outputs (`1532:057d`, `1532:057c`, `1532:058c`). Analog PCI stereo outputs can be explicitly selected via `OZIX_ANALOG_SINK=<SINK_NAME>` or `setup_analog.py`.
-
-## Verification
-
+Build `.deb` and `.rpm` packages:
 ```sh
-# Unit tests
-python3 -B -m unittest tests/test_runtime.py tests/test_music.py -v
-
-# Language check (English only)
-python3 -B -m unittest tests/test_interface.py -k LanguageChecks -v
-
-# Isolated PipeWire graph control schema check
-OZIX_TEST_PIPEWIRE=1 python3 -B -m unittest tests/test_pipewire.py -v
+python3 -B packaging/build_packages.py
 ```
 
-## Documentation
+### Core C++17 DSP (`native/ozix-dsp`)
+```sh
+cmake -S native/ozix-dsp -B native/ozix-dsp/build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build native/ozix-dsp/build
+ctest --test-dir native/ozix-dsp/build --output-on-failure
+```
 
-- [Audio architecture](docs/architecture.md)
+### Android 10+ (`android/`)
+```sh
+cd android
+gradle assembleDebug --no-daemon
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+
+# Optional: enable Advanced Player Tracking (YouTube & non-broadcasting apps)
+adb shell pm grant com.ozix.spatial android.permission.DUMP
+```
+See [android/README.md](android/README.md) for full details and Android 10 compatibility notes.
+
+---
+
+## Documentation
+- [Audio architecture & porting guide](docs/architecture.md)
+- [Android 10+ app guide](android/README.md)
 - [Response model notes](docs/model.md)
 - [Experimental Music processor](docs/music-candidate.md)
 - [Diagnostics](docs/diagnostics.md)
@@ -104,8 +81,7 @@ OZIX_TEST_PIPEWIRE=1 python3 -B -m unittest tests/test_pipewire.py -v
 - [Windows Razer reference port spec](docs/windows-razer-reference-port-spec.md)
 
 ## Disclaimer & Credits
-
-- **Original repository & author:** [Phalcon132/Ozix-Spatial-Audio](https://github.com/Phalcon132/Ozix-Spatial-Audio) — core PipeWire filter-chain engine, C stereo limiters, runtime architecture, and original project concept.
-- Ozix is an independent project with no affiliation with or endorsement from Razer or THX.
-- Measured loopback IRs are digital transfer functions from a single reference configuration, not ear-coupler acoustic calibrations or claims of full THX equivalence.
-- See [THIRD_PARTY.md](THIRD_PARTY.md) for component origins. A project-wide license has not yet been selected.
+- **Original repository & author:** [Phalcon132/Ozix-Spatial-Audio](https://github.com/Phalcon132/Ozix-Spatial-Audio)
+- Independent project with no affiliation with or endorsement from Razer or THX.
+- Note: `android/app/src/main/res/font/american_captain.ttf` is licensed for **personal use** (replace before commercial distribution).
+- See [THIRD_PARTY.md](THIRD_PARTY.md) for component origins.

@@ -1,28 +1,22 @@
 # Changelog
 
-## Unreleased
+## Unreleased — Android 10+ Port & Linux Fixes
 
-- Added an opt-in streaming Music processor with a two-octave EQ and linked peak guard.
-- Added stopped-engine mode selection under Advanced, with unchanged audio profile values.
-- Kept the Classic graph configuration unchanged and placed Music output attenuation after protection.
+### Android 10+ (`android/` & `native/ozix-dsp/`)
+- **Phase 1 (`native/ozix-dsp`):** Extracted portable C++17 DSP core with standalone CMake build and unit tests (`ozix_dsp_tests`) reusing `teknik/source/ozix_limiter.c` and `ozix_music_limiter.c` directly via C shims. Verified exact parity against Python reference (`classic_headroom = -23.5 dB`, FFT convolver max error `8.25e-6`, 1 kHz EQ `6.0 dB`, limiter ceilings `0.95`/`0.92`, stereo skip ratio `0.75`, zero bypass leakage).
+- **Phase 2 (Android MVP):** Built Kotlin + Jetpack Compose 3-tab app (`AUDIO`, `EQ`, `CALIBRATION`, `minSdk = 29`) with Media3 (`OzixAudioProcessor` + linear resampler for 44.1 kHz and other rates) and Google Oboe (AAudio 48 kHz `LowLatency`, `Shared`, lock-free SPSC ring buffer).
+- **Phase 3 (`AudioPlaybackCapture`):** Added Android 10+ `PlaybackCaptureService` foreground service with DRM/silence detection warning.
+- **Phase 4 (Optimization & Routing):** Added `skip_silent_channels` toggle, ARM64 NEON SIMD complex MAC intrinsics, `AudioDeviceMonitor` (USB DAC / 3.5 mm / Bluetooth / speaker auto-bypass synced across Oboe & Media3), and USB Audio Class (`1/1`) auto-launch.
+- **System EQ (`DynamicsProcessing`):** Added Poweramp-style system-wide EQ with global `session 0` fallback, broadcast session tracking, and `DUMP`-based Advanced Player Tracking — verified live attached to YouTube (`AudioFlinger`) on Android 16 (MEIZU 21 Note).
+- **UI/UX:** Added retro-print neobrutalist theme (cream paper `#FFFBF1`, Razer green `#44D62C`, hard offset shadows), Android 16 edge-to-edge `systemBarsPadding()`, custom `RetroSwitch` & `RetroSlider` faders (zero Material ripple), Ozix launcher icons (`mipmap-*`), and bundled fonts (`American Captain`, `Space Grotesk`, `Space Mono`).
+- **Cleanup:** Removed unused `zero_buf_` field in `OzixEngine` and updated `.gitignore` for CMake/Gradle build outputs.
 
-- Replaced the Tk frontend with a Qt window, custom half-dB sliders and pill switches.
-- Consolidated engine controls and moved presets into the EQ card.
-- Removed the main scrollbar while retaining the existing audio process controller.
-
-- Added a compact dark settings layout with grouped EQ, levels, and profiles.
-- Added persistent Turkish and English interface languages with live tray translation.
-- Removed music measurement from the interface and moved game diagnostics under Advanced.
-- Kept preset names and audio preferences independent of the interface language.
+### Linux (`teknik/` & `packaging/`)
+- Fixed RPM packaging to preserve `chmod 1777` on `/opt/ozix-spatial-audio/teknik/sessions` and disabled RPM debuginfo/stripping (`__os_install_post`) so `libozix_limiter.so` and `libozix_music_limiter.so` pass `MANIFEST.json` SHA-256 integrity checks.
+- Added timeout fallback message in `Application.apply()` when the background service fails to confirm settings.
+- Fixed EQ preset dropdown matching in `QtApplication._refresh_presets()` by comparing quantized slider steps (`0.5 dB`) and displaying `Custom` placeholder instead of falling back to `Default (Flat)`.
+- Updated `Device.py` for dynamic stereo ALSA fallback (USB/default/PCI) when no Razer USB DAC (`1532:057d / 057c / 058c`) is connected.
 
 ## 0.1.0-dev
 
-Initial source export with the existing FIR renderer, ten-band EQ, linked stereo limiter, tray integration, and per-account installer.
-
-- Excluded recordings, reference music, proprietary binaries, and local research archives.
-- Disabled music measurement when its optional reference file is absent.
-- Required an explicit save request before retrospective diagnostics write audio.
-- Preserved the profile collection when saving a new profile fails validation.
-- Added a source build, offline regression checks, and component documentation.
-
-The separate music-processing experiment is not included in this version.
+Initial source export with the FIR renderer, ten-band EQ, linked stereo limiter, tray integration, and per-account installer.

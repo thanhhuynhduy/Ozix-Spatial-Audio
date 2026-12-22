@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dynamic match for any USB Audio Class device (class=1, subclass=1 Audio Control),
+         not hardcoded to a single vendor/model. Works with Razer USB DACs and any USB-C headset. -->
+    <usb-device class="1" subclass="1" />
+</resources>
