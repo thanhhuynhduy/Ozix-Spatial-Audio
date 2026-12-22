@@ -102,6 +102,7 @@ def main(argv=None):
     folder.mkdir(parents=True)
     report={'started_at':now(),'status':'preflight','platform':sys.platform,'launcher_revision':8,'stage':'preflight','audio_settings_written':False,'system_audio_settings_written':False,'owned_filter_eq':True,'audio_recorded':False,'fixed_output_gain_db':0,'guard':'80-sample ring look-ahead, shared attack/release gain, final .95 ceiling; 79-sample added delay; not true-peak limiting','log_directory':str(folder)}
     children=[];handles=[];prototype=None;code=1;previous_default_sink=None
+    previous_physical_sink=None;previous_physical_vol_pct=None
     def save():
         writej(folder/'session.json',report)
         if args.state:
@@ -159,6 +160,23 @@ def main(argv=None):
         report['audio_settings_written']=True
         report['eq_request_id']=0
         report['status']='ready';report['stage']='listening';report['ready_at']=now();report['startup_route']=route;save()
+        try:
+            # Transfer the physical sink's volume onto Ozix and set the hardware sink to 100%
+            # so there is no double-volume attenuation (e.g. 80% virtual * 40% USB DAC = very quiet).
+            sinks_now=Device.listing('sinks')
+            phys=next((s for s in sinks_now if s['name']==target['name']),None)
+            if phys and phys.get('volume'):
+                vals=[v.get('value',65536) for v in phys['volume'].values() if isinstance(v,dict)]
+                if vals:
+                    pct=max(0,min(100,round(max(vals)*100/65536)))
+                    if 0<pct<100:
+                        previous_physical_sink=target['name']
+                        previous_physical_vol_pct=pct
+                        Device.run(['pactl','set-sink-volume',SINK,f'{pct}%'])
+                        Device.run(['pactl','set-sink-volume',target['name'],'100%'])
+                        report['volume_transferred_pct']=pct
+        except Exception as vol_error:
+            report['volume_transfer_error']=str(vol_error)
         try:
             current_default=Device.run(['pactl','get-default-sink']).strip()
             if current_default and current_default!=SINK:
@@ -238,8 +256,21 @@ def main(argv=None):
         if isinstance(error,RouteError):
             print('Check: '+error.details['code']+'; expected='+str(error.details['expected'])+'; observed='+str(error.details['observed']),file=sys.stderr,flush=True)
     finally:
-        # Restore the original system default sink BEFORE stopping the virtual filter
-        # so PipeWire does not switch to an arbitrary fallback output on teardown.
+        # Restore the original system default sink and hardware volume BEFORE stopping the
+        # virtual filter so PipeWire does not leave the physical sink stuck at 100% or switch
+        # to an arbitrary fallback output on teardown.
+        if sys.platform=='linux' and previous_physical_sink and previous_physical_vol_pct is not None:
+            try:
+                sinks_exit=Device.listing('sinks')
+                if any(s['name']==previous_physical_sink for s in sinks_exit):
+                    restore_pct=previous_physical_vol_pct
+                    virt=next((s for s in sinks_exit if s['name']==SINK),None)
+                    if virt and virt.get('volume'):
+                        vals=[v.get('value',0) for v in virt['volume'].values() if isinstance(v,dict)]
+                        if vals:restore_pct=max(0,min(100,round(max(vals)*100/65536)))
+                    Device.run(['pactl','set-sink-volume',previous_physical_sink,f'{restore_pct}%'])
+            except Exception:
+                pass
         if sys.platform=='linux' and previous_default_sink:
             try:
                 cur_sinks={s['name'] for s in Device.listing('sinks')}
