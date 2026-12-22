@@ -348,6 +348,7 @@ class Window(QWidget, Controller):
         self._build_ui()
         self.fill(self.document['current'])
         self._refresh_presets()
+        self._refresh_headset_label()
         self._refresh_service_ui()
         self._update_engine_buttons()
 
@@ -505,7 +506,7 @@ class Window(QWidget, Controller):
         t = QLabel('Ozix Spatial Audio')
         t.setObjectName('title')
         title_col.addWidget(t)
-        self.headset_label = QLabel('Razer Hammerhead V3 USB DAC (1532:058c) · THX 8ch IR')
+        self.headset_label = QLabel('Detecting audio output… · THX 8ch IR')
         self.headset_label.setObjectName('muted')
         title_col.addWidget(self.headset_label)
         header.addLayout(title_col, 1)
@@ -966,6 +967,19 @@ class Window(QWidget, Controller):
             return
         self.ir_profile = self._ir_keys[index]
         self.dirty()
+
+    def _refresh_headset_label(self):
+        try:
+            import Device
+            sink = Device.physical()
+            desc = (sink.get('description') or sink.get('name') or 'Stereo Audio Output').strip()
+            props = sink.get('properties', {})
+            vid = str(props.get('device.vendor.id', '')).lower().removeprefix('0x')
+            pid = str(props.get('device.product.id', '')).lower().removeprefix('0x')
+            usb_id = f' ({vid}:{pid})' if vid and pid else ''
+            self.headset_label.setText(f'{desc}{usb_id} · THX 8ch IR')
+        except Exception:
+            self.headset_label.setText('No stereo output detected · THX 8ch IR')
 
     def _update_engine_buttons(self):
         child_running = bool(self.child and self.child.poll() is None)

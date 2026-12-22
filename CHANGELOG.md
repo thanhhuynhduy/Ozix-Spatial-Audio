@@ -12,6 +12,9 @@
 - **Cleanup:** Removed unused `zero_buf_` field in `OzixEngine` and updated `.gitignore` for CMake/Gradle build outputs.
 
 ### Linux (`teknik/` & `packaging/`)
+- Replaced the hardcoded `Razer Hammerhead V3 USB DAC (1532:058c)` header label in `QtApplication.py` with dynamic detection (`_refresh_headset_label()`) showing the real connected device name and USB VID:PID.
+- Updated `Device.py` to prefer any USB stereo ALSA output over built-in PCI speakers when no Razer USB DAC (`1532:057d / 057c / 058c`) is connected.
+- Added safe physical-to-virtual sink volume transfer in `Listen.py` on start (setting the physical sink to 100% and Ozix to the user's previous volume) and restoration on exit, eliminating double-volume attenuation.
 - Switched Auto Headroom across **Linux (`UserEQ.py`), C++ (`config.cpp`), and Android (`SystemEqEngine.kt`)** from worst-case sine peak (`-23.5 dB`) to loudness-matched mean EQ compensation (`-(mean 50 Hz–12 kHz) - 1.5 dB` = `-14.4 dB` on Music + Enhancements), matching bypass loudness and preventing sudden volume spikes when exiting or bypassing.
 - Auto-started the Linux audio engine when opening the Qt GUI (if the headless systemd service is inactive) and fixed `Listen.py` teardown to restore the original system default sink **before** stopping the virtual PipeWire filter.
 - Rebuilt `dist/ozix-spatial-audio_1.0.0_amd64.deb` and `dist/ozix-spatial-audio-1.0.0-1.fc44.x86_64.rpm`.

@@ -61,7 +61,7 @@ Implemented in [UserEQ.py](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/UserEQ
 - **Center reference boost:** adds `+4.0 dB` to `source2` (`FC`) when `center_reference=True`.
 - **Distance surround trim (`0..100`):** `53` = `0.0 dB`; `<53` interpolates linearly up to `+2.0 dB` at `0`; `>53` interpolates down to `-3.0 dB` at `100`. Applied to `RL, RR, SL, SR` (`source4..7`).
 - **Auto headroom (Loudness-Matched):** computes the mean composite EQ response across log-spaced `[50 Hz..12 kHz]` and applies `preamp_db - ceil((mean_db + 1.5)*10)/10` (avoiding severe `-23.5 dB` volume drops and loudness spikes on bypass/exit; linked stereo limiters protect against transient peaks).
-- **Linux default-sink lifecycle:** `QtApplication` auto-starts the engine on open when the systemd background service is inactive; `Listen.py` switches default sink to `blackshark.spatial.app` on ready and restores `previous_default_sink` **before** terminating the virtual PipeWire filter on exit.
+- **Linux default-sink lifecycle & volume safety:** `QtApplication` auto-starts the engine on open when the systemd background service is inactive and displays the active output device dynamically via `Device.physical()`; `Listen.py` transfers the physical sink volume to `blackshark.spatial.app` (setting hardware to 100% to avoid double attenuation), switches default sink to `blackshark.spatial.app`, and restores both hardware volume and `previous_default_sink` **before** terminating the virtual PipeWire filter on exit.
 - **Settings file:** `~/.config/blackshark-spatial/settings-v4.json` (`schema: 5`, atomic temp-file writes, max 30 user presets).
 
 ---

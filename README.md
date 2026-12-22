@@ -22,7 +22,7 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 
 ### Linux (PipeWire + Qt)
 - Virtual 7.1 sink (`blackshark.spatial.app`) routing **all default desktop audio** through Ozix — automatically starts & sets as default output when opening the GUI (when background service is disabled), and restores the original default sink **before** tearing down the filter on exit.
-- **Dynamic stereo device detection** in `teknik/Device.py` (prioritizes Razer USB `1532:057d / 057c / 058c`, automatically falls back to default/USB/PCI stereo ALSA outputs).
+- **Dynamic stereo device detection** in `teknik/Device.py` (prioritizes Razer USB `1532:057d / 057c / 058c`, automatically falls back to any stereo USB ALSA headset/DAC before built-in speakers/PCI), displays the real connected device name & USB VID:PID in the Qt header, and transfers/restores physical sink volume on start/exit to prevent double-volume attenuation.
 - Systemd user service (`ozix-spatial-audio.service`) with clean timeout handling and `.deb` / `.rpm` packaging (`packaging/build_packages.py`).
 - Fixed RPM packaging to preserve `1777` on `/opt/ozix-spatial-audio/teknik/sessions` and preserve SHA-256 binary integrity against `MANIFEST.json`.
 
