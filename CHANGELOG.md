@@ -12,6 +12,7 @@
 - **Cleanup:** Removed unused `zero_buf_` field in `OzixEngine` and updated `.gitignore` for CMake/Gradle build outputs.
 
 ### Linux (`teknik/` & `packaging/`)
+- Capped Loudness-Matched Auto Headroom at **`-4.0 dB`** across **Linux (`UserEQ.py`), C++ (`config.cpp`), and Android (`SystemEqEngine.kt`)** so midrange/vocal loudness stays full and punchy while linked stereo limiters catch transient peaks (stress-tested at `0 dBFS` with all enhancements at 100%: `Classic peak = 0.95`, `Music peak = 0.9199`, `0` NaN/Inf).
 - Replaced the hardcoded `Razer Hammerhead V3 USB DAC (1532:058c)` header label in `QtApplication.py` with dynamic detection (`_refresh_headset_label()`) showing the real connected device name and USB VID:PID.
 - Updated `Device.py` to prefer any USB stereo ALSA output over built-in PCI speakers when no Razer USB DAC (`1532:057d / 057c / 058c`) is connected.
 - Added safe physical-to-virtual sink volume transfer in `Listen.py` on start (setting the physical sink to 100% and Ozix to the user's previous volume) and restoration on exit, eliminating double-volume attenuation.

@@ -14,7 +14,7 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 - **8-channel FIR spatial renderer** at 48 kHz using sixteen 16,384-tap paths from the measured **THX Hammerhead V3 8ch** loopback model (`teknik/model/ir_thx_hammerhead/`).
 - **Live Spatial ON/OFF bypass** switching cleanly between 7.1 virtual surround and dry stereo `FL/FR`.
 - **Measured THX 2.0.1.21 enhancement curves**: Bass Boost, Sound Normalization, and Vocal Clarity (linearly scaled by `level / 55.0`).
-- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and **Loudness-Matched Auto EQ Headroom** (`-(mean 50 Hz–12 kHz) - 1.5 dB` so volume stays balanced when toggling/exiting).
+- **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and **Loudness-Matched Auto EQ Headroom** (mean `50 Hz–12 kHz + 1.5 dB`, capped at `-4.0 dB` so midrange stays full & punchy while limiters catch transient peaks).
 - **7.1 per-channel calibration** (`FL`, `FR`, `FC`, `LFE`, `RL`, `RR`, `SL`, `SR`), **Center Reference Boost (+4 dB)**, and **Distance** surround trim (`0..100`).
 - **Two processing modes**:
   - **Classic (7.1 FIR)** — `Q=1.4`, linked stereo look-ahead limiter (~1.65 ms delay, `0.95` ceiling).
