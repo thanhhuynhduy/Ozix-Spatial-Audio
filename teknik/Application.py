@@ -129,6 +129,7 @@ class Application:
                                 self.status.set('Applied · Running via background service.');return
                     except (OSError,ValueError,TypeError):pass
                     if attempts>0:self.root.after(150,lambda:confirm(attempts-1))
+                    else:self.status.set('Background service did not confirm settings. Check service logs.')
                 self.root.after(120,confirm)
             else:self.status.set('Saved. These settings will be used at the next start.')
             return True

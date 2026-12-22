@@ -192,7 +192,8 @@ def build_rpm(stage):
     tarball = rpm_top / 'SOURCES' / f'{PKG_NAME}-{VERSION}.tar.gz'
     with tarfile.open(tarball, 'w:gz') as tf:
         tf.add(prefix, arcname=f'{PKG_NAME}-{VERSION}')
-    spec = f"""Name:           {PKG_NAME}
+    spec = f"""%global debug_package %{{nil}}
+Name:           {PKG_NAME}
 Version:        {VERSION}
 Release:        {RELEASE}%{{?dist}}
 Summary:        Spatial headphone audio and 10-band EQ for Linux (PipeWire)
@@ -219,6 +220,7 @@ Originally created by Phalcon132.
 rm -rf %{{buildroot}}
 mkdir -p %{{buildroot}}
 cp -a opt usr %{{buildroot}}/
+chmod 1777 %{{buildroot}}/opt/{PKG_NAME}/teknik/sessions
 
 %post
 if command -v gtk-update-icon-cache >/dev/null 2>&1; then
