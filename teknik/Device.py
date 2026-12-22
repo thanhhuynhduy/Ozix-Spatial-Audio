@@ -69,10 +69,13 @@ def physical(data=None,current=None):
         else:raise SelectionError('ambiguous','Multiple BlackShark headsets found. Select the intended headset in sound settings.')
     if not candidates and current is None:
         stereo=[s for s in data['sinks'] if is_stereo_alsa(s)]
-        default_match=[s for s in stereo if s['name']==data.get('default_sink')]
         usb_stereo=[s for s in stereo if s.get('properties',{}).get('device.bus')=='usb']
-        if default_match:candidates=default_match
-        elif len(usb_stereo)==1:candidates=usb_stereo
+        default_match=[s for s in stereo if s['name']==data.get('default_sink')]
+        if len(usb_stereo)==1:candidates=usb_stereo
+        elif len(usb_stereo)>1:
+            usb_default=[s for s in usb_stereo if s['name']==data.get('default_sink')]
+            candidates=usb_default or [usb_stereo[0]]
+        elif default_match:candidates=default_match
         elif stereo:candidates=[stereo[0]]
     if not candidates:raise SelectionError('missing','No supported stereo audio output found.')
     wired=[s for s in candidates if usb_product(s)=='057c']
