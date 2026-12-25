@@ -1,17 +1,13 @@
 # Response model
 
-The included response files were estimated from digital input/output measurements of THX Spatial Audio with a BlackShark V3 X reference configuration. They represent one fixed rendering state. They are not a general HRTF dataset or a complete implementation of the reference product.
+The runtime uses a single 48 kHz, eight-input, two-ear FIR profile: `thx_hammerhead`. Its channel order, filenames, and SHA-256 checksums are in [`channel-contract-thx-hammerhead.json`](../teknik/model/channel-contract-thx-hammerhead.json). The eight stereo WAV files are in [`teknik/model/ir_thx_hammerhead/`](../teknik/model/ir_thx_hammerhead/). The RL/RR input files are named `BL.wav`/`BR.wav`; follow the contract's channel indices.
 
-Low-level isolated noise probes provided the estimation data. Separate higher-level and simultaneous-channel segments were used for validation. Subsequent low-band construction extends seven source responses below the reliably excited range. LFE retains the original response.
+The profile was estimated from digital loopback of THX Spatial Audio 2.0.1.21 with a wired Razer Hammerhead V3 USB DAC (`1532:058c`). It represents one measured rendering state, not an acoustic measurement at the ear or a general HRTF collection. Other stereo outputs can use the same software profile, but their acoustic response is not thereby calibrated.
 
-Below 40 Hz, the extension is an explicit approximation. A transition runs between 40 and 80 Hz. Calibration gains and source geometry are already represented in the FIR files. The optional center control adds 4 dB to a center response that already contains the earlier calibration gain.
+Stereo sources feed only FL and FR. The spatial switch selects the FIR path or dry FL/FR bypass; it does not create surround channels from stereo. A source must deliver additional channels to exercise the corresponding center, LFE, side, and rear filters.
 
-The included limiter is a numerical implementation developed from analysis and validation of the reference algorithm. Runtime source is available in `teknik/source/ozix_limiter.c`. Proprietary binaries are not required at runtime or included in this repository.
+The C limiter plugins are built from source by `build.py`; no proprietary binaries are required at runtime. Build manifests check local file consistency, not distribution authenticity. The original capture reports and measurement notes are in [`reference/`](../reference/).
 
-Response file checksums and the input channel order are recorded in `teknik/model/channel-contract.json`. Build manifests check local file consistency. They are not signatures from a trusted distribution service.
+## Validation limits
 
-## Validation scope
-
-An archived 7.1 reference comparison produced approximately 1.085% relative waveform error with the additional center gain disabled. A separate Linux music input/output comparison produced approximately 0.1324% prediction error. These results concern different comparisons. The latter checks that the Linux implementation follows its own model.
-
-Neither figure is a perceptual quality score or a measurement of sound pressure at the ear. They do not establish equivalence for all reference profiles, EQ settings, dynamics, game mixes, hardware modes, or input levels. A small full-band error also does not validate frequencies with little energy in the probe.
+Digital loopback comparisons establish behavior only for their recorded settings, signal levels, and device route. They do not establish acoustic equivalence, performance across every game or music source, or safe listening levels. Keep the linked limiter active when using the measured profile, especially with boosted EQ and LFE.

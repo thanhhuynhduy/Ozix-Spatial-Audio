@@ -14,6 +14,7 @@ teknik/reference-music.wav
 *.zip
 *.log
 build-pkg/
+dist/
 .DS_Store
 reference/tools/
 reference/captures/*.wav

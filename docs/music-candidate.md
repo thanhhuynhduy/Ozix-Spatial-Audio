@@ -5,13 +5,12 @@ Music mode is a separate rendering path for comparison with Classic processing. 
 ## Try the candidate
 
 1. Stop the audio engine.
-2. Open **Advanced / Gelişmiş**.
-3. Select **Music candidate (experimental)**.
-4. Return to the main window, choose the intended EQ preset, and start at a comfortable level.
+2. Open the **Audio** tab and select **Music candidate (experimental)** under Processing Engine.
+3. Choose the intended EQ preset and start at a comfortable level.
 
 To compare, stop the engine and select Classic. The mode control is disabled during playback because the processing graph and latency change. This preference is not saved. A regular application launch starts in Classic. The development command `python3 -B run.py --music-candidate` opens the candidate directly.
 
-The Music path can sound louder, particularly at lower virtual-output settings. Automatic EQ headroom is handled by the candidate protection, so its switch is disabled in this mode. Manual preamp attenuation and output attenuation remain available. No volume above 100% is requested. The application does not modify desktop volume, hardware PCM, or the default output.
+The Music path can sound louder, particularly at lower virtual-output settings. Automatic EQ headroom is handled by the candidate protection, so its switch is disabled in this mode. Manual preamp attenuation and output attenuation remain available. The normal Linux engine manages the default output and transfers physical and virtual sink levels during startup and shutdown.
 
 ## Scope
 

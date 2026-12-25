@@ -5,7 +5,6 @@ import json
 import UserEQ
 
 CATALOG = json.loads((Path(__file__).parent / 'translations.json').read_text(encoding='utf-8'))['en']
-ORDERED = sorted(CATALOG, key=len, reverse=True)
 LANGUAGES = {'English': 'en'}
 
 

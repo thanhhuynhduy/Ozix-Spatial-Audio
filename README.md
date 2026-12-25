@@ -11,7 +11,7 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 ## Features
 
 ### Core DSP (Shared C++17 & Linux PipeWire)
-- **8-channel FIR spatial renderer** at 48 kHz using sixteen 16,384-tap paths from the measured **THX Hammerhead V3 8ch** loopback model (`teknik/model/ir_thx_hammerhead/`).
+- **8-channel FIR spatial renderer** at 48 kHz using sixteen 16,384-tap paths from the measured **THX Hammerhead V3 8ch** digital loopback model (`teknik/model/ir_thx_hammerhead/`). Stereo input occupies FL/FR; Ozix does not upmix stereo into discrete surround channels.
 - **Live Spatial ON/OFF bypass** switching cleanly between 7.1 virtual surround and dry stereo `FL/FR`.
 - **Measured THX 2.0.1.21 enhancement curves**: Bass Boost, Sound Normalization, and Vocal Clarity (linearly scaled by `level / 55.0`).
 - **10-band peaking EQ** with built-in **Music (THX Measured)** preset, custom presets (up to 30 on Linux), manual preamp, output attenuation, and **Loudness-Matched Auto EQ Headroom** (mean `50 Hz–12 kHz + 1.5 dB`, capped at `-4.0 dB` so midrange stays full & punchy while limiters catch transient peaks).
@@ -24,7 +24,7 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 - Virtual 7.1 sink (`blackshark.spatial.app`) routing **all default desktop audio** through Ozix — automatically starts & sets as default output when opening the GUI (when background service is disabled), and restores the original default sink **before** tearing down the filter on exit.
 - **Dynamic stereo device detection** in `teknik/Device.py` (prioritizes Razer USB `1532:057d / 057c / 058c`, automatically falls back to any stereo USB ALSA headset/DAC before built-in speakers/PCI), displays the real connected device name & USB VID:PID in the Qt header, and transfers/restores physical sink volume on start/exit to prevent double-volume attenuation.
 - Systemd user service (`ozix-spatial-audio.service`) with clean timeout handling and `.deb` / `.rpm` packaging (`packaging/build_packages.py`).
-- Fixed RPM packaging to preserve `1777` on `/opt/ozix-spatial-audio/teknik/sessions` and preserve SHA-256 binary integrity against `MANIFEST.json`.
+- Generated Linux packages are written to `dist/`. They are build artifacts and are not stored in Git.
 
 ### Android 10+ (API 29+ · Kotlin / Compose / NDK / Oboe)
 - **System EQ (All Apps, incl. DRM)** via Android `DynamicsProcessing` — supports `session 0` (when ROM permits), broadcast session tracking, and **Advanced Player Tracking (`DUMP` permission)** verified live on **YouTube** (`AudioFlinger`).
@@ -42,14 +42,20 @@ Cross-platform spatial headphone audio, measured THX 2.0.1.21 enhancements, and 
 ### Linux
 ```sh
 python3 -B build.py
-python3 -B run.py --check-files
+python3 -m venv .venv
+.venv/bin/pip install PySide6-Essentials
+.venv/bin/python -B run.py --check-files
 .venv/bin/python -B run.py
 ```
+
+The GUI requires PySide6 (`PySide6-Essentials`). On launch, Ozix selects an available stereo output and exposes a virtual 7.1 sink. A 3.5 mm headset connected to an analog port cannot identify its model to the PC. See [troubleshooting](docs/troubleshooting.md) for routing and crackle checks.
 
 Build `.deb` and `.rpm` packages:
 ```sh
 python3 -B packaging/build_packages.py
 ```
+
+Install the resulting package for your distribution. The installed runtime lives under `/opt/ozix-spatial-audio`, so removing the source checkout will not remove the installed app. User settings are stored in `~/.config/blackshark-spatial/settings-v4.json`.
 
 ### Core C++17 DSP (`native/ozix-dsp`)
 ```sh
@@ -78,6 +84,7 @@ See [android/README.md](android/README.md) for full details and Android 10 compa
 - [Experimental Music processor](docs/music-candidate.md)
 - [Diagnostics](docs/diagnostics.md)
 - [Troubleshooting](docs/troubleshooting.md)
+- [Changelog](CHANGELOG.md)
 - [Windows Razer reference port spec](docs/windows-razer-reference-port-spec.md)
 
 ## Disclaimer & Credits

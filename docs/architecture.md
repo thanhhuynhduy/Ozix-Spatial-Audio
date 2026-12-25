@@ -27,7 +27,7 @@ In **Music candidate** mode (`processing="music"`), `outputL/R` attenuation is p
 
 ## 2. Channel & IR Contract (Platform-Independent)
 
-Defined in [channel-contract-thx-hammerhead.json](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/model/channel-contract-thx-hammerhead.json):
+Defined in [channel-contract-thx-hammerhead.json](../teknik/model/channel-contract-thx-hammerhead.json):
 
 | Index | Position | IR File | Format |
 |---:|---|---|---|
@@ -48,7 +48,7 @@ Defined in [channel-contract-thx-hammerhead.json](file:///home/thanhhd/Ozix-Spat
 
 ## 3. DSP Parameters & Measured Curves (`schema: 5`)
 
-Implemented in [UserEQ.py](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/UserEQ.py) and [MusicEQ.py](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/MusicEQ.py):
+Implemented in [UserEQ.py](../teknik/UserEQ.py) and [MusicEQ.py](../teknik/MusicEQ.py):
 
 - **EQ frequencies (Classic):** `[31, 63, 125, 250, 500, 1000, 2000, 4000, 8000, 16000]` Hz, `Q = 1.4`.
 - **EQ frequencies (Music):** `[37, 64, 125, 250, 500, 1000, 2000, 4000, 8000, 16000]` Hz, two-octave bandwidth Q.
@@ -69,8 +69,8 @@ Implemented in [UserEQ.py](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/UserEQ
 ## 4. C Limiter Implementations (Portable DSP Core)
 
 Both limiters are pure, lock-free, allocation-free C11 callbacks with zero Linux-specific audio deps:
-- [ozix_limiter.c](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/source/ozix_limiter.c) — Classic: 80-frame peak window, 79-frame look-ahead (~1.65 ms @ 48 kHz), attack/release smoothing, `0.95` ceiling.
-- [ozix_music_limiter.c](file:///home/thanhhd/Ozix-Spatial-Audio/teknik/source/ozix_music_limiter.c) — Music: 4-phase 32-tap interpolation estimate, centered 129-frame max, dual 64-frame moving averages, 222-frame delay (~4.63 ms @ 48 kHz), `±0.92` clamp, NaN/Inf/extreme-input sanitization.
+- [ozix_limiter.c](../teknik/source/ozix_limiter.c) — Classic: 80-frame peak window, 79-frame look-ahead (~1.65 ms @ 48 kHz), attack/release smoothing, `0.95` ceiling.
+- [ozix_music_limiter.c](../teknik/source/ozix_music_limiter.c) — Music: 4-phase 32-tap interpolation estimate, centered 129-frame max, dual 64-frame moving averages, 222-frame delay (~4.63 ms @ 48 kHz), `±0.92` clamp, NaN/Inf/extreme-input sanitization.
 
 ---
 
@@ -84,10 +84,10 @@ Both limiters are pure, lock-free, allocation-free C11 callbacks with zero Linux
 | `MusicEQ.py` | Experimental two-octave EQ curve and Q formula |
 | `OutputGuard.py` | LADSPA limiter plugin loader and final sample clamp nodes |
 | `EQControl.py` | PID/serial-verified live PipeWire parameter updates via `pw-dump` / `pw-cli` |
-| `Device.py` | Razer USB (`1532:057d`, `057c`, `058c`) & explicit PCI analog sink detection |
+| `Device.py` | Razer USB (`1532:057d`, `057c`, `058c`), other stereo USB ALSA, and PCI analog sink detection |
 | `OutputRouting.py` / `NativeRoutes.py` | Owned-output reconnection across USB mode switches without touching system defaults |
 | `Listen.py` | Headless PipeWire engine runner, route watchdog, request/state IPC |
-| `QtApplication.py` | English-only 3-tab Qt UI (`AUDIO`, `EQ`, `CALIBRATION`), systemd service toggle |
+| `QtApplication.py` | Three-tab Qt UI (`AUDIO`, `EQ`, `CALIBRATION`), systemd service toggle |
 | `Application.py` | Controller lifecycle (engine subprocess, request IDs, tray integration) |
 | `Tray.py` | Separate Qt system tray helper process with multi-size raster icons |
 | `Locale.py` | English-only helper keeping legacy translation lookup |

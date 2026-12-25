@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Temporary fixed-calibration PipeWire graph. Does not install or select defaults."""
-from pathlib import Path
 import json
 from LabAudio import ROOT,readj
 SINK='blackshark.calibration.check'
@@ -19,14 +18,14 @@ PROFILES={
 def config(target,ir_profile=DEFAULT_PROFILE):
     if ir_profile not in PROFILES:
         raise ValueError('Unknown IR profile: '+str(ir_profile))
-    package=readj(ROOT/'package.json');gain=package['fixed_output_gain'];nodes=[];links=[];inputs=[]
+    nodes=[];links=[];inputs=[]
     contract=readj(ROOT/PROFILES[ir_profile]['contract'])
     for i,row in enumerate(contract['channels_by_index']):
         if row['index']!=i or row['pipewire_position']!=POSITIONS[i]:raise ValueError('Channel contract mismatch')
         name='source'+str(i);nodes.append({'type':'builtin','name':name,'label':'copy'});inputs.append(name+':In')
         for ear in range(2):
             conv=name+'_ear'+str(ear)
-            nodes.append({'type':'builtin','name':conv,'label':'convolver','config':{'filename':str(ROOT/'model'/row['ir_file']),'channel':ear,'gain':gain,'blocksize':256,'tailsize':2048}})
+            nodes.append({'type':'builtin','name':conv,'label':'convolver','config':{'filename':str(ROOT/'model'/row['ir_file']),'channel':ear,'gain':1.0,'blocksize':256,'tailsize':2048}})
             links.extend([{'output':name+':Out','input':conv+':In'},{'output':conv+':Out','input':('mixL' if ear==0 else 'mixR')+':In '+str(i+1)}])
     for ear in ['L','R']:nodes.append({'type':'builtin','name':'mix'+ear,'label':'mixer','control':{'Gain '+str(i+1):1. for i in range(8)}})
     module={'name':'libpipewire-module-filter-chain','args':{'node.description':DESCRIPTION,'media.name':DESCRIPTION,'filter.graph':{'nodes':nodes,'links':links,'inputs':inputs,'outputs':['mixL:Out','mixR:Out']},'capture.props':{'node.name':SINK,'node.description':DESCRIPTION,'media.class':'Audio/Sink','node.virtual':True,'priority.session':1,'audio.rate':48000,'audio.channels':8,'audio.position':POSITIONS,'channelmix.upmix':False},'playback.props':{'node.name':OUTPUT,'target.object':target,'node.dont-fallback':True,'node.passive':True,'audio.rate':48000,'audio.channels':2,'audio.position':['FL','FR'],'stream.dont-remix':True}}}

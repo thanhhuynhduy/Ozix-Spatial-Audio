@@ -13,7 +13,7 @@ The upstream Ozix project is a Linux PipeWire filter chain. Its main path is eig
 Read these files before designing probes or changing code:
 
 - `README.md`, `docs/model.md`, `docs/architecture.md`, `docs/diagnostics.md`
-- `teknik/model/channel-contract.json`, `teknik/CalibrationGraph.py`, `teknik/Graph.py`
+- `teknik/model/channel-contract-thx-hammerhead.json`, `teknik/CalibrationGraph.py`, `teknik/Graph.py`
 - `teknik/UserEQ.py`, `teknik/MusicEQ.py`, `teknik/OutputGuard.py`
 - `teknik/Device.py`, `teknik/Listen.py`, `teknik/Application.py`, `teknik/QtApplication.py`
 - `tests/test_runtime.py`, `tests/test_pipewire.py`, `tests/test_music.py`
@@ -183,7 +183,7 @@ In the final Windows-agent report, list exactly what was measured, what was impl
 
 ## References
 
-- Ozix source: `README.md`, `docs/model.md`, `docs/architecture.md`, `teknik/model/channel-contract.json`.
+- Ozix source: `README.md`, `docs/model.md`, `docs/architecture.md`, `teknik/model/channel-contract-thx-hammerhead.json`.
 - [Razer Hammerhead V3 Wired product page](https://www.razer.com/mobile-earphones/razer-hammerhead-v3-wired-earbuds): advertised USB-C DAC, mic controls and PC customization.
 - [Razer THX Spatial Audio product page](https://www.razer.com/thx-spatial-audio): advertised stereo-source surround, virtual speaker calibration, EQ and other controls. Availability varies by app, license and device.
 - [Razer Synapse 4 page](https://www.razer.com/synapse-4): current platform and software information.

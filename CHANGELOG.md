@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased — Android 10+ Port & Linux Fixes
+## Unreleased
+
+### Repository cleanup
+- Removed committed Linux package binaries from `dist/`; packages remain reproducible with `packaging/build_packages.py` and are ignored by Git.
+- Removed unused package metadata and translation ordering from the runtime. The FIR convolver's fixed gain remains `1.0`.
+- Updated setup, model, diagnostics, and troubleshooting documentation to reflect the current Hammerhead V3 IR and Qt interface.
+- Replaced obsolete Qt interface test assumptions with coverage for the current tabs, presets, processing modes, and tray close behavior.
+
+- Documented how to separate PipeWire deadline misses from gain-related crackle and how to balance preamp, virtual sink, and physical DAC levels.
 
 ### Android 10+ (`android/` & `native/ozix-dsp/`)
 - **Phase 1 (`native/ozix-dsp`):** Extracted portable C++17 DSP core with standalone CMake build and unit tests (`ozix_dsp_tests`) reusing `teknik/source/ozix_limiter.c` and `ozix_music_limiter.c` directly via C shims. Verified exact parity against Python reference (`classic_headroom = -23.5 dB`, FFT convolver max error `8.25e-6`, 1 kHz EQ `6.0 dB`, limiter ceilings `0.95`/`0.92`, stereo skip ratio `0.75`, zero bypass leakage).

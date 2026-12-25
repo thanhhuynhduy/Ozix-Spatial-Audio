@@ -1,4 +1,4 @@
-"""Qt tray lives in an owned helper; Tk stays on its own event loop."""
+"""Qt tray lives in a separate helper process."""
 from pathlib import Path
 import json, os, queue, subprocess, sys, threading, time
 
@@ -93,7 +93,6 @@ def helper():
     label = menu.addAction('Ozix Spatial Audio'); label.setEnabled(False)
     menu.addSeparator()
     actions = {}
-    from Locale import CATALOG
     captions = {'show':'Open settings','start':'Start','stop':'Stop','quit':'Quit'}
     def emit(action):
         print(json.dumps({'action': action}), flush=True)

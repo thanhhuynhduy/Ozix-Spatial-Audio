@@ -6,7 +6,9 @@ Run the offline checks before submitting changes.
 
 ```sh
 python3 -B build.py
-python3 -B -m unittest discover -s tests -v
+python3 -m venv .venv
+.venv/bin/pip install PySide6-Essentials
+QT_QPA_PLATFORM=offscreen .venv/bin/python -B -m unittest discover -s tests -v
 ```
 
 Tests do not require a live sound server. Listening tests and hardware checks should be documented separately from synthetic tests. A successful route check does not establish that the output waveform is correct.
